@@ -1,4 +1,4 @@
-const CACHE_NAME = "social-study-prototype-v4";
+const CACHE_NAME = "social-study-prototype-v5";
 const ASSETS = [
   "./",
   "./index.html",
@@ -6,6 +6,8 @@ const ASSETS = [
   "./app.js",
   "./app-v2.js",
   "./manifest.json",
+  "./icons/icon-192.png",
+  "./icons/icon-512.png",
   "../data/catalog.json",
   "../data/periodic/2026-07-history/questions.json",
   "../data/entrance/social-history-core/questions.json",
