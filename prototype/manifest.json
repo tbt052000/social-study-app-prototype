@@ -1,0 +1,12 @@
+﻿{
+    "name":  "社会10問",
+    "short_name":  "社会10問",
+    "start_url":  "./index.html",
+    "display":  "standalone",
+    "background_color":  "#f6f3ee",
+    "theme_color":  "#f6f3ee",
+    "lang":  "ja",
+    "icons":  [
+
+              ]
+}

@@ -1,0 +1,1708 @@
+﻿{
+    "schema_version":  "0.1",
+    "title":  "中3社会 歴史 定期テスト対策 問題データ",
+    "generated_at":  "2026-07-09",
+    "target":  {
+                   "student":  "学習者",
+                   "grade":  "中3",
+                   "subject":  "社会",
+                   "field":  "歴史",
+                   "purpose":  "定期テスト対策"
+               },
+    "learning_settings":  {
+                              "daily_goal_questions":  10,
+                              "answer_modes":  [
+                                                   "text",
+                                                   "voice"
+                                               ],
+                              "grading_mode":  "show_answer_then_self_grade",
+                              "notification_rule":  "last_learning_finished_at_plus_24_hours",
+                              "review_buttons":  [
+                                                     {
+                                                         "label":  "正解",
+                                                         "next_interval_days":  3
+                                                     },
+                                                     {
+                                                         "label":  "自信なし",
+                                                         "next_interval_days":  1
+                                                     },
+                                                     {
+                                                         "label":  "不正解",
+                                                         "next_interval_days":  1,
+                                                         "repeat_same_day":  true
+                                                     }
+                                                 ]
+                          },
+    "stages":  [
+                   {
+                       "id":  "stage_01",
+                       "name":  "列強の侵略と条約改正",
+                       "order":  1,
+                       "goal":  "日清戦争・日露戦争・条約改正の基本語句を覚える"
+                   },
+                   {
+                       "id":  "stage_02",
+                       "name":  "産業革命と近代文化",
+                       "order":  2,
+                       "goal":  "産業革命、近代文化、教育の広がりを覚える"
+                   },
+                   {
+                       "id":  "stage_03",
+                       "name":  "第一次世界大戦",
+                       "order":  3,
+                       "goal":  "第一次世界大戦の原因、対立構造、日本の動きを覚える"
+                   },
+                   {
+                       "id":  "stage_04",
+                       "name":  "大正デモクラシー",
+                       "order":  4,
+                       "goal":  "民本主義、護憲運動、米騒動、政党内閣を覚える"
+                   },
+                   {
+                       "id":  "stage_05",
+                       "name":  "国際協調と民族運動",
+                       "order":  5,
+                       "goal":  "ベルサイユ条約、国際連盟、ワシントン会議、民族運動を覚える"
+                   },
+                   {
+                       "id":  "stage_06",
+                       "name":  "世界恐慌と政党政治",
+                       "order":  6,
+                       "goal":  "世界恐慌への各国の対応と日本の政党政治のゆらぎを覚える"
+                   },
+                   {
+                       "id":  "stage_07",
+                       "name":  "日中戦争と戦時体制",
+                       "order":  7,
+                       "goal":  "軍部の発言力、日中戦争、国家総動員法、大政翼賛会を覚える"
+                   },
+                   {
+                       "id":  "stage_08",
+                       "name":  "第二次世界大戦と日本",
+                       "order":  8,
+                       "goal":  "第二次世界大戦の拡大、枢軸国・連合国、太平洋戦争を覚える"
+                   }
+               ],
+    "questions":  [
+                      {
+                          "id":  "q001",
+                          "stage_id":  "stage_01",
+                          "type":  "short_answer",
+                          "prompt":  "1894年に始まり、日本と清が戦った戦争を何という？",
+                          "answer":  "日清戦争",
+                          "accepted_answers":  [
+                                                   "日清戦争",
+                                                   "にっしんせんそう"
+                                               ],
+                          "explanation":  "朝鮮をめぐる日本と清の対立から起こった戦争です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "日清戦争",
+                                       "年号",
+                                       "近代"
+                                   ],
+                          "source_refs":  [
+                                              "Image #13"
+                                          ]
+                      },
+                      {
+                          "id":  "q002",
+                          "stage_id":  "stage_01",
+                          "type":  "short_answer",
+                          "prompt":  "日清戦争の講和条約として1895年に結ばれた条約は？",
+                          "answer":  "下関条約",
+                          "accepted_answers":  [
+                                                   "下関条約",
+                                                   "しものせき条約",
+                                                   "しものせきじょうやく"
+                                               ],
+                          "explanation":  "日本は賠償金や台湾などを得ました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "日清戦争",
+                                       "条約"
+                                   ],
+                          "source_refs":  [
+                                              "Image #13"
+                                          ]
+                      },
+                      {
+                          "id":  "q003",
+                          "stage_id":  "stage_01",
+                          "type":  "short_answer",
+                          "prompt":  "下関条約の後、日本が返還させられた半島は？",
+                          "answer":  "遼東半島",
+                          "accepted_answers":  [
+                                                   "遼東半島",
+                                                   "りょうとう半島",
+                                                   "りょうとうはんとう"
+                                               ],
+                          "explanation":  "三国干渉により、日本は遼東半島を清へ返還しました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "下関条約",
+                                       "三国干渉"
+                                   ],
+                          "source_refs":  [
+                                              "Image #13"
+                                          ]
+                      },
+                      {
+                          "id":  "q004",
+                          "stage_id":  "stage_01",
+                          "type":  "short_answer",
+                          "prompt":  "下関条約後、ロシア・ドイツ・フランスが日本に遼東半島の返還を求めたことを何という？",
+                          "answer":  "三国干渉",
+                          "accepted_answers":  [
+                                                   "三国干渉",
+                                                   "さんごく干渉",
+                                                   "さんごくかんしょう"
+                                               ],
+                          "explanation":  "日本国内ではロシアへの反感が強まりました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "三国干渉",
+                                       "列強"
+                                   ],
+                          "source_refs":  [
+                                              "Image #13"
+                                          ]
+                      },
+                      {
+                          "id":  "q005",
+                          "stage_id":  "stage_01",
+                          "type":  "short_answer",
+                          "prompt":  "1904年に始まり、日本とロシアが戦った戦争は？",
+                          "answer":  "日露戦争",
+                          "accepted_answers":  [
+                                                   "日露戦争",
+                                                   "にちろせんそう"
+                                               ],
+                          "explanation":  "満州や朝鮮半島をめぐる対立から起こりました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "日露戦争",
+                                       "年号"
+                                   ],
+                          "source_refs":  [
+                                              "Image #9"
+                                          ]
+                      },
+                      {
+                          "id":  "q006",
+                          "stage_id":  "stage_01",
+                          "type":  "short_answer",
+                          "prompt":  "日露戦争後、1905年に結ばれた講和条約は？",
+                          "answer":  "ポーツマス条約",
+                          "accepted_answers":  [
+                                                   "ポーツマス条約",
+                                                   "ぽーつます条約",
+                                                   "ポーツマスじょうやく"
+                                               ],
+                          "explanation":  "日本は韓国での優越権や南樺太などを得ましたが、賠償金は得られませんでした。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "日露戦争",
+                                       "条約"
+                                   ],
+                          "source_refs":  [
+                                              "Image #9"
+                                          ]
+                      },
+                      {
+                          "id":  "q007",
+                          "stage_id":  "stage_01",
+                          "type":  "short_answer",
+                          "prompt":  "ポーツマス条約で日本が得られなかったものとして、国民の不満が高まった原因は？",
+                          "answer":  "賠償金",
+                          "accepted_answers":  [
+                                                   "賠償金",
+                                                   "ばいしょう金",
+                                                   "ばいしょうきん"
+                                               ],
+                          "explanation":  "多くの犠牲や増税があったのに賠償金が得られず、不満が高まりました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "ポーツマス条約",
+                                       "日比谷焼き打ち事件"
+                                   ],
+                          "source_refs":  [
+                                              "Image #9"
+                                          ]
+                      },
+                      {
+                          "id":  "q008",
+                          "stage_id":  "stage_01",
+                          "type":  "short_answer",
+                          "prompt":  "日露戦争後、ポーツマス条約に対する国民の不満から起こった事件は？",
+                          "answer":  "日比谷焼き打ち事件",
+                          "accepted_answers":  [
+                                                   "日比谷焼き打ち事件",
+                                                   "日比谷焼打ち事件",
+                                                   "ひびや焼き打ち事件"
+                                               ],
+                          "explanation":  "賠償金が得られなかったことなどへの不満から起こりました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "日露戦争",
+                                       "民衆運動"
+                                   ],
+                          "source_refs":  [
+                                              "Image #9"
+                                          ]
+                      },
+                      {
+                          "id":  "q009",
+                          "stage_id":  "stage_01",
+                          "type":  "short_answer",
+                          "prompt":  "1894年、陸奥宗光が撤廃に成功した不平等条約の内容は？",
+                          "answer":  "領事裁判権",
+                          "accepted_answers":  [
+                                                   "領事裁判権",
+                                                   "りょうじ裁判権",
+                                                   "治外法権"
+                                               ],
+                          "explanation":  "日英通商航海条約で領事裁判権の撤廃に成功しました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "条約改正",
+                                       "陸奥宗光"
+                                   ],
+                          "source_refs":  [
+                                              "Image #18"
+                                          ]
+                      },
+                      {
+                          "id":  "q010",
+                          "stage_id":  "stage_01",
+                          "type":  "short_answer",
+                          "prompt":  "1911年、小村寿太郎が完全回復に成功した不平等条約の内容は？",
+                          "answer":  "関税自主権",
+                          "accepted_answers":  [
+                                                   "関税自主権",
+                                                   "かんぜい自主権",
+                                                   "かんぜいじしゅけん"
+                                               ],
+                          "explanation":  "日米通商航海条約により関税自主権の完全回復に成功しました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "条約改正",
+                                       "小村寿太郎"
+                                   ],
+                          "source_refs":  [
+                                              "Image #18"
+                                          ]
+                      },
+                      {
+                          "id":  "q011",
+                          "stage_id":  "stage_01",
+                          "type":  "short_answer",
+                          "prompt":  "不平等条約の改正を求める世論が高まるきっかけになった、1886年のイギリス船沈没事件は？",
+                          "answer":  "ノルマントン号事件",
+                          "accepted_answers":  [
+                                                   "ノルマントン号事件",
+                                                   "ノルマントンごう事件"
+                                               ],
+                          "explanation":  "イギリス人船長への軽い判決に反発が広がりました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "条約改正",
+                                       "ノルマントン号事件"
+                                   ],
+                          "source_refs":  [
+                                              "Image #18"
+                                          ]
+                      },
+                      {
+                          "id":  "q012",
+                          "stage_id":  "stage_01",
+                          "type":  "short_answer",
+                          "prompt":  "1910年、日本が韓国を植民地化して置いた統治機関は？",
+                          "answer":  "朝鮮総督府",
+                          "accepted_answers":  [
+                                                   "朝鮮総督府",
+                                                   "ちょうせん総督府",
+                                                   "ちょうせんそうとくふ"
+                                               ],
+                          "explanation":  "日本は韓国併合後、朝鮮総督府を置いて支配しました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "韓国併合",
+                                       "植民地"
+                                   ],
+                          "source_refs":  [
+                                              "Image #25"
+                                          ]
+                      },
+                      {
+                          "id":  "q013",
+                          "stage_id":  "stage_02",
+                          "type":  "short_answer",
+                          "prompt":  "1901年に操業を始めた、官営の大規模な製鉄所は？",
+                          "answer":  "八幡製鉄所",
+                          "accepted_answers":  [
+                                                   "八幡製鉄所",
+                                                   "やはた製鉄所",
+                                                   "やはたせいてつしょ"
+                                               ],
+                          "explanation":  "重工業発展の中心となった官営製鉄所です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "産業革命",
+                                       "重工業"
+                                   ],
+                          "source_refs":  [
+                                              "Image #16",
+                                              "Image #24"
+                                          ]
+                      },
+                      {
+                          "id":  "q014",
+                          "stage_id":  "stage_02",
+                          "type":  "short_answer",
+                          "prompt":  "工場での機械生産などの技術向上による経済の大きな変化を何という？",
+                          "answer":  "産業革命",
+                          "accepted_answers":  [
+                                                   "産業革命",
+                                                   "さんぎょう革命",
+                                                   "さんぎょうかくめい"
+                                               ],
+                          "explanation":  "日本では軽工業から重工業へと発展していきました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "産業革命"
+                                   ],
+                          "source_refs":  [
+                                              "Image #16"
+                                          ]
+                      },
+                      {
+                          "id":  "q015",
+                          "stage_id":  "stage_02",
+                          "type":  "short_answer",
+                          "prompt":  "明治期の軽工業の中心となった、綿糸や生糸を作る産業は？",
+                          "answer":  "紡績業・製糸業",
+                          "accepted_answers":  [
+                                                   "紡績業",
+                                                   "製糸業",
+                                                   "紡績業と製糸業",
+                                                   "ぼうせき業",
+                                                   "せいし業"
+                                               ],
+                          "explanation":  "軽工業では紡績業や製糸業が中心でした。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "産業革命",
+                                       "軽工業"
+                                   ],
+                          "source_refs":  [
+                                              "Image #24"
+                                          ]
+                      },
+                      {
+                          "id":  "q016",
+                          "stage_id":  "stage_02",
+                          "type":  "short_answer",
+                          "prompt":  "工業が発展する中で、力をつけた資本家が成長した大企業集団を何という？",
+                          "answer":  "財閥",
+                          "accepted_answers":  [
+                                                   "財閥",
+                                                   "ざいばつ"
+                                               ],
+                          "explanation":  "三井・三菱などが代表例です。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "産業革命",
+                                       "財閥"
+                                   ],
+                          "source_refs":  [
+                                              "Image #24"
+                                          ]
+                      },
+                      {
+                          "id":  "q017",
+                          "stage_id":  "stage_02",
+                          "type":  "short_answer",
+                          "prompt":  "銅山からの鉱毒が社会問題となり、田中正造が解決を求めた事件は？",
+                          "answer":  "足尾銅山鉱毒事件",
+                          "accepted_answers":  [
+                                                   "足尾銅山鉱毒事件",
+                                                   "足尾鉱毒事件",
+                                                   "あしお銅山鉱毒事件"
+                                               ],
+                          "explanation":  "公害問題として重要な事件です。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "社会問題",
+                                       "田中正造"
+                                   ],
+                          "source_refs":  [
+                                              "Image #16",
+                                              "Image #24"
+                                          ]
+                      },
+                      {
+                          "id":  "q018",
+                          "stage_id":  "stage_02",
+                          "type":  "short_answer",
+                          "prompt":  "『たけくらべ』を書いた明治時代の文学者は？",
+                          "answer":  "樋口一葉",
+                          "accepted_answers":  [
+                                                   "樋口一葉",
+                                                   "ひぐち一葉",
+                                                   "ひぐちいちよう"
+                                               ],
+                          "explanation":  "近代文学を代表する作家の一人です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "近代文化",
+                                       "文学"
+                                   ],
+                          "source_refs":  [
+                                              "Image #22"
+                                          ]
+                      },
+                      {
+                          "id":  "q019",
+                          "stage_id":  "stage_02",
+                          "type":  "short_answer",
+                          "prompt":  "『吾輩は猫である』『坊っちゃん』を書いた文学者は？",
+                          "answer":  "夏目漱石",
+                          "accepted_answers":  [
+                                                   "夏目漱石",
+                                                   "なつめ漱石",
+                                                   "なつめそうせき"
+                                               ],
+                          "explanation":  "明治時代を代表する作家です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "近代文化",
+                                       "文学"
+                                   ],
+                          "source_refs":  [
+                                              "Image #22"
+                                          ]
+                      },
+                      {
+                          "id":  "q020",
+                          "stage_id":  "stage_02",
+                          "type":  "short_answer",
+                          "prompt":  "『舞姫』を書いた文学者は？",
+                          "answer":  "森鴎外",
+                          "accepted_answers":  [
+                                                   "森鴎外",
+                                                   "森鷗外",
+                                                   "もりおうがい"
+                                               ],
+                          "explanation":  "欧米留学経験をもつ明治の文学者です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "近代文化",
+                                       "文学"
+                                   ],
+                          "source_refs":  [
+                                              "Image #22"
+                                          ]
+                      },
+                      {
+                          "id":  "q021",
+                          "stage_id":  "stage_02",
+                          "type":  "short_answer",
+                          "prompt":  "破傷風の血清療法を発見した科学者は？",
+                          "answer":  "北里柴三郎",
+                          "accepted_answers":  [
+                                                   "北里柴三郎",
+                                                   "きたさと柴三郎",
+                                                   "きたさとしばさぶろう"
+                                               ],
+                          "explanation":  "日本の近代医学を代表する人物です。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "近代文化",
+                                       "科学"
+                                   ],
+                          "source_refs":  [
+                                              "Image #22"
+                                          ]
+                      },
+                      {
+                          "id":  "q022",
+                          "stage_id":  "stage_02",
+                          "type":  "short_answer",
+                          "prompt":  "黄熱病の研究で知られる科学者は？",
+                          "answer":  "野口英世",
+                          "accepted_answers":  [
+                                                   "野口英世",
+                                                   "のぐち英世",
+                                                   "のぐちひでよ"
+                                               ],
+                          "explanation":  "明治から昭和にかけて活躍した医学者です。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "近代文化",
+                                       "科学"
+                                   ],
+                          "source_refs":  [
+                                              "Image #22"
+                                          ]
+                      },
+                      {
+                          "id":  "q023",
+                          "stage_id":  "stage_03",
+                          "type":  "short_answer",
+                          "prompt":  "第一次世界大戦のきっかけとなった、1914年の事件は？",
+                          "answer":  "サラエボ事件",
+                          "accepted_answers":  [
+                                                   "サラエボ事件",
+                                                   "サライェボ事件",
+                                                   "サラエボじけん"
+                                               ],
+                          "explanation":  "オーストリア皇太子夫妻が暗殺された事件です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "第一次世界大戦",
+                                       "原因"
+                                   ],
+                          "source_refs":  [
+                                              "Image #21"
+                                          ]
+                      },
+                      {
+                          "id":  "q024",
+                          "stage_id":  "stage_03",
+                          "type":  "short_answer",
+                          "prompt":  "第一次世界大戦で、イギリス・フランス・ロシアなどの側を何という？",
+                          "answer":  "連合国側",
+                          "accepted_answers":  [
+                                                   "連合国側",
+                                                   "連合国",
+                                                   "れんごう国側"
+                                               ],
+                          "explanation":  "のちにアメリカや日本も連合国側に加わりました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "第一次世界大戦",
+                                       "連合国"
+                                   ],
+                          "source_refs":  [
+                                              "Image #21",
+                                              "Image #26"
+                                          ]
+                      },
+                      {
+                          "id":  "q025",
+                          "stage_id":  "stage_03",
+                          "type":  "short_answer",
+                          "prompt":  "第一次世界大戦で、ドイツ・オーストリアなどの側を何という？",
+                          "answer":  "同盟国側",
+                          "accepted_answers":  [
+                                                   "同盟国側",
+                                                   "同盟国",
+                                                   "どうめい国側"
+                                               ],
+                          "explanation":  "日本は日英同盟を理由にドイツへ宣戦布告しました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "第一次世界大戦",
+                                       "同盟国"
+                                   ],
+                          "source_refs":  [
+                                              "Image #21"
+                                          ]
+                      },
+                      {
+                          "id":  "q026",
+                          "stage_id":  "stage_03",
+                          "type":  "short_answer",
+                          "prompt":  "第一次世界大戦中に使われた新兵器の例を1つ答えよう。",
+                          "answer":  "飛行機",
+                          "accepted_answers":  [
+                                                   "飛行機",
+                                                   "戦車",
+                                                   "機関銃",
+                                                   "毒ガス",
+                                                   "防毒マスク",
+                                                   "潜水艦"
+                                               ],
+                          "explanation":  "第一次世界大戦では新兵器が使われ、総力戦となりました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "第一次世界大戦",
+                                       "新兵器"
+                                   ],
+                          "source_refs":  [
+                                              "Image #26"
+                                          ]
+                      },
+                      {
+                          "id":  "q027",
+                          "stage_id":  "stage_03",
+                          "type":  "short_answer",
+                          "prompt":  "第一次世界大戦は、国の人・物・お金を総動員する戦争になった。このような戦争を何という？",
+                          "answer":  "総力戦",
+                          "accepted_answers":  [
+                                                   "総力戦",
+                                                   "そうりょく戦",
+                                                   "そうりょくせん"
+                                               ],
+                          "explanation":  "戦場の兵士だけでなく、国民生活全体が戦争に巻き込まれました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "第一次世界大戦",
+                                       "総力戦"
+                                   ],
+                          "source_refs":  [
+                                              "Image #21",
+                                              "Image #26"
+                                          ]
+                      },
+                      {
+                          "id":  "q028",
+                          "stage_id":  "stage_03",
+                          "type":  "short_answer",
+                          "prompt":  "1915年、日本が中国に対して示した要求を何という？",
+                          "answer":  "二十一か条の要求",
+                          "accepted_answers":  [
+                                                   "二十一か条の要求",
+                                                   "二十一カ条の要求",
+                                                   "21か条の要求",
+                                                   "21カ条の要求"
+                                               ],
+                          "explanation":  "山東省の権益などをめぐり、中国に要求を出しました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "第一次世界大戦",
+                                       "中国"
+                                   ],
+                          "source_refs":  [
+                                              "Image #4",
+                                              "Image #20"
+                                          ]
+                      },
+                      {
+                          "id":  "q029",
+                          "stage_id":  "stage_03",
+                          "type":  "short_answer",
+                          "prompt":  "第一次世界大戦中、日本は日英同盟を理由にどの国へ宣戦布告した？",
+                          "answer":  "ドイツ",
+                          "accepted_answers":  [
+                                                   "ドイツ",
+                                                   "独"
+                                               ],
+                          "explanation":  "日本は中国の山東半島にあるドイツ権益を攻撃しました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "第一次世界大戦",
+                                       "日英同盟"
+                                   ],
+                          "source_refs":  [
+                                              "Image #4"
+                                          ]
+                      },
+                      {
+                          "id":  "q030",
+                          "stage_id":  "stage_03",
+                          "type":  "short_answer",
+                          "prompt":  "1917年にロシアで起こり、社会主義政権成立につながった出来事は？",
+                          "answer":  "ロシア革命",
+                          "accepted_answers":  [
+                                                   "ロシア革命",
+                                                   "ろしあ革命"
+                                               ],
+                          "explanation":  "第一次世界大戦中のロシアで起こりました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "ロシア革命",
+                                       "第一次世界大戦"
+                                   ],
+                          "source_refs":  [
+                                              "Image #3",
+                                              "Image #8"
+                                          ]
+                      },
+                      {
+                          "id":  "q031",
+                          "stage_id":  "stage_03",
+                          "type":  "short_answer",
+                          "prompt":  "ロシア革命後、日本などがロシアに兵を送った出来事を何という？",
+                          "answer":  "シベリア出兵",
+                          "accepted_answers":  [
+                                                   "シベリア出兵",
+                                                   "しべりあ出兵"
+                                               ],
+                          "explanation":  "社会主義の広がりを警戒した国々が兵を送りました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "ロシア革命",
+                                       "シベリア出兵"
+                                   ],
+                          "source_refs":  [
+                                              "Image #7",
+                                              "Image #8"
+                                          ]
+                      },
+                      {
+                          "id":  "q032",
+                          "stage_id":  "stage_04",
+                          "type":  "short_answer",
+                          "prompt":  "1912年に、憲法に基づく政治を求めて起こった運動は？",
+                          "answer":  "第一次護憲運動",
+                          "accepted_answers":  [
+                                                   "第一次護憲運動",
+                                                   "護憲運動",
+                                                   "だいいちじ護憲運動"
+                                               ],
+                          "explanation":  "藩閥政治への批判が背景にありました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "大正デモクラシー",
+                                       "護憲運動"
+                                   ],
+                          "source_refs":  [
+                                              "Image #3",
+                                              "Image #19"
+                                          ]
+                      },
+                      {
+                          "id":  "q033",
+                          "stage_id":  "stage_04",
+                          "type":  "short_answer",
+                          "prompt":  "『民本主義』を唱えた人物は？",
+                          "answer":  "吉野作造",
+                          "accepted_answers":  [
+                                                   "吉野作造",
+                                                   "よしの作造",
+                                                   "よしのさくぞう"
+                                               ],
+                          "explanation":  "大正デモクラシーを代表する思想家です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "大正デモクラシー",
+                                       "民本主義"
+                                   ],
+                          "source_refs":  [
+                                              "Image #3",
+                                              "Image #19"
+                                          ]
+                      },
+                      {
+                          "id":  "q034",
+                          "stage_id":  "stage_04",
+                          "type":  "short_answer",
+                          "prompt":  "1918年、米の価格高騰に対して全国に広がった民衆運動は？",
+                          "answer":  "米騒動",
+                          "accepted_answers":  [
+                                                   "米騒動",
+                                                   "こめ騒動",
+                                                   "こめそうどう"
+                                               ],
+                          "explanation":  "富山県から全国へ広がりました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "米騒動",
+                                       "大正デモクラシー"
+                                   ],
+                          "source_refs":  [
+                                              "Image #19",
+                                              "Image #20"
+                                          ]
+                      },
+                      {
+                          "id":  "q035",
+                          "stage_id":  "stage_04",
+                          "type":  "short_answer",
+                          "prompt":  "米騒動のあと、本格的な政党内閣を組織した首相は？",
+                          "answer":  "原敬",
+                          "accepted_answers":  [
+                                                   "原敬",
+                                                   "はら敬",
+                                                   "はらたかし"
+                                               ],
+                          "explanation":  "立憲政友会を中心とする本格的な政党内閣を組織しました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "政党内閣",
+                                       "原敬"
+                                   ],
+                          "source_refs":  [
+                                              "Image #3",
+                                              "Image #19",
+                                              "Image #20"
+                                          ]
+                      },
+                      {
+                          "id":  "q036",
+                          "stage_id":  "stage_04",
+                          "type":  "short_answer",
+                          "prompt":  "1925年に成立し、満25歳以上の男子に選挙権を認めた法律は？",
+                          "answer":  "普通選挙法",
+                          "accepted_answers":  [
+                                                   "普通選挙法",
+                                                   "ふつう選挙法",
+                                                   "ふつうせんきょほう"
+                                               ],
+                          "explanation":  "納税額による制限がなくなりましたが、女性にはまだ選挙権がありませんでした。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "普通選挙法",
+                                       "選挙"
+                                   ],
+                          "source_refs":  [
+                                              "Image #3",
+                                              "Image #14"
+                                          ]
+                      },
+                      {
+                          "id":  "q037",
+                          "stage_id":  "stage_04",
+                          "type":  "short_answer",
+                          "prompt":  "1925年に普通選挙法と同じ年に成立し、社会運動を取り締まるために使われた法律は？",
+                          "answer":  "治安維持法",
+                          "accepted_answers":  [
+                                                   "治安維持法",
+                                                   "ちあん維持法",
+                                                   "ちあんいじほう"
+                                               ],
+                          "explanation":  "社会主義運動などを取り締まる目的で制定されました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "治安維持法",
+                                       "大正デモクラシー"
+                                   ],
+                          "source_refs":  [
+                                              "Image #14"
+                                          ]
+                      },
+                      {
+                          "id":  "q038",
+                          "stage_id":  "stage_04",
+                          "type":  "short_answer",
+                          "prompt":  "平塚らいてうが創刊した、女性解放運動と関わりの深い雑誌は？",
+                          "answer":  "青鞜",
+                          "accepted_answers":  [
+                                                   "青鞜",
+                                                   "青踏",
+                                                   "せいとう"
+                                               ],
+                          "explanation":  "女性の地位向上を求める運動に影響を与えました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "女性運動",
+                                       "平塚らいてう"
+                                   ],
+                          "source_refs":  [
+                                              "Image #3"
+                                          ]
+                      },
+                      {
+                          "id":  "q039",
+                          "stage_id":  "stage_05",
+                          "type":  "short_answer",
+                          "prompt":  "第一次世界大戦後の1919年に結ばれ、ドイツに厳しい講和条件を課した条約は？",
+                          "answer":  "ベルサイユ条約",
+                          "accepted_answers":  [
+                                                   "ベルサイユ条約",
+                                                   "ヴェルサイユ条約",
+                                                   "べるさいゆ条約"
+                                               ],
+                          "explanation":  "ドイツの弱体化を目指す内容でした。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "ベルサイユ条約",
+                                       "第一次世界大戦後"
+                                   ],
+                          "source_refs":  [
+                                              "Image #4",
+                                              "Image #8"
+                                          ]
+                      },
+                      {
+                          "id":  "q040",
+                          "stage_id":  "stage_05",
+                          "type":  "short_answer",
+                          "prompt":  "ベルサイユ条約で重視され、東欧の多くの国の独立につながった考え方は？",
+                          "answer":  "民族自決",
+                          "accepted_answers":  [
+                                                   "民族自決",
+                                                   "みんぞく自決",
+                                                   "みんぞくじけつ"
+                                               ],
+                          "explanation":  "民族が自分たちの政治のあり方を決めるという考え方です。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "民族自決",
+                                       "ベルサイユ条約"
+                                   ],
+                          "source_refs":  [
+                                              "Image #4",
+                                              "Image #8",
+                                              "Image #15"
+                                          ]
+                      },
+                      {
+                          "id":  "q041",
+                          "stage_id":  "stage_05",
+                          "type":  "short_answer",
+                          "prompt":  "1920年に発足した、世界平和を目的とする国際組織は？",
+                          "answer":  "国際連盟",
+                          "accepted_answers":  [
+                                                   "国際連盟",
+                                                   "こくさい連盟",
+                                                   "こくさいれんめい"
+                                               ],
+                          "explanation":  "本部はジュネーブに置かれました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "国際連盟",
+                                       "国際協調"
+                                   ],
+                          "source_refs":  [
+                                              "Image #8",
+                                              "Image #15"
+                                          ]
+                      },
+                      {
+                          "id":  "q042",
+                          "stage_id":  "stage_05",
+                          "type":  "short_answer",
+                          "prompt":  "国際連盟の本部が置かれた都市は？",
+                          "answer":  "ジュネーブ",
+                          "accepted_answers":  [
+                                                   "ジュネーブ",
+                                                   "じゅねーぶ"
+                                               ],
+                          "explanation":  "スイスのジュネーブに本部が置かれました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "国際連盟",
+                                       "本部"
+                                   ],
+                          "source_refs":  [
+                                              "Image #8"
+                                          ]
+                      },
+                      {
+                          "id":  "q043",
+                          "stage_id":  "stage_05",
+                          "type":  "short_answer",
+                          "prompt":  "国際連盟を提案したアメリカ大統領は？",
+                          "answer":  "ウィルソン",
+                          "accepted_answers":  [
+                                                   "ウィルソン",
+                                                   "ウイルソン"
+                                               ],
+                          "explanation":  "ただし、提案国であるアメリカ自身は国際連盟に参加しませんでした。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "国際連盟",
+                                       "ウィルソン"
+                                   ],
+                          "source_refs":  [
+                                              "Image #8"
+                                          ]
+                      },
+                      {
+                          "id":  "q044",
+                          "stage_id":  "stage_05",
+                          "type":  "short_answer",
+                          "prompt":  "1921〜22年に開かれ、軍縮などが話し合われた国際会議は？",
+                          "answer":  "ワシントン会議",
+                          "accepted_answers":  [
+                                                   "ワシントン会議",
+                                                   "わしんとん会議"
+                                               ],
+                          "explanation":  "主力艦の保有制限などが話し合われました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "ワシントン会議",
+                                       "軍縮"
+                                   ],
+                          "source_refs":  [
+                                              "Image #15"
+                                          ]
+                      },
+                      {
+                          "id":  "q045",
+                          "stage_id":  "stage_05",
+                          "type":  "short_answer",
+                          "prompt":  "ワシントン会議で結ばれ、主力艦の保有を制限した条約は？",
+                          "answer":  "ワシントン海軍軍縮条約",
+                          "accepted_answers":  [
+                                                   "ワシントン海軍軍縮条約",
+                                                   "海軍軍縮条約",
+                                                   "ワシントン海軍条約"
+                                               ],
+                          "explanation":  "海軍力を制限するための条約です。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "ワシントン会議",
+                                       "軍縮"
+                                   ],
+                          "source_refs":  [
+                                              "Image #15"
+                                          ]
+                      },
+                      {
+                          "id":  "q046",
+                          "stage_id":  "stage_05",
+                          "type":  "short_answer",
+                          "prompt":  "1919年5月4日、中国でベルサイユ条約への不満から起こった運動は？",
+                          "answer":  "五・四運動",
+                          "accepted_answers":  [
+                                                   "五・四運動",
+                                                   "五四運動",
+                                                   "ごし運動",
+                                                   "ご・し運動"
+                                               ],
+                          "explanation":  "山東省の権益が日本に引き継がれることへの反発が背景にありました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "中国",
+                                       "民族運動"
+                                   ],
+                          "source_refs":  [
+                                              "Image #17",
+                                              "Image #20"
+                                          ]
+                      },
+                      {
+                          "id":  "q047",
+                          "stage_id":  "stage_05",
+                          "type":  "short_answer",
+                          "prompt":  "1919年3月1日、朝鮮で起こった独立運動は？",
+                          "answer":  "三・一独立運動",
+                          "accepted_answers":  [
+                                                   "三・一独立運動",
+                                                   "三一独立運動",
+                                                   "3・1独立運動",
+                                                   "三・一運動"
+                                               ],
+                          "explanation":  "日本の植民地支配に反対して起こりました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "朝鮮",
+                                       "民族運動"
+                                   ],
+                          "source_refs":  [
+                                              "Image #17",
+                                              "Image #20"
+                                          ]
+                      },
+                      {
+                          "id":  "q048",
+                          "stage_id":  "stage_05",
+                          "type":  "short_answer",
+                          "prompt":  "インドで非暴力・不服従の抵抗運動を指導した人物は？",
+                          "answer":  "ガンディー",
+                          "accepted_answers":  [
+                                                   "ガンディー",
+                                                   "ガンジー",
+                                                   "がんでぃー",
+                                                   "がんじー"
+                                               ],
+                          "explanation":  "イギリスの支配に対して非暴力・不服従を唱えました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "インド",
+                                       "民族運動"
+                                   ],
+                          "source_refs":  [
+                                              "Image #17",
+                                              "Image #20"
+                                          ]
+                      },
+                      {
+                          "id":  "q049",
+                          "stage_id":  "stage_05",
+                          "type":  "short_answer",
+                          "prompt":  "1922年に成立した、世界で最初の社会主義国は？",
+                          "answer":  "ソビエト社会主義共和国連邦",
+                          "accepted_answers":  [
+                                                   "ソビエト社会主義共和国連邦",
+                                                   "ソ連",
+                                                   "ソビエト連邦"
+                                               ],
+                          "explanation":  "ロシア革命後に成立しました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "ソ連",
+                                       "社会主義"
+                                   ],
+                          "source_refs":  [
+                                              "Image #7",
+                                              "Image #8"
+                                          ]
+                      },
+                      {
+                          "id":  "q050",
+                          "stage_id":  "stage_05",
+                          "type":  "short_answer",
+                          "prompt":  "レーニンの死後、ソ連で独裁を行った人物は？",
+                          "answer":  "スターリン",
+                          "accepted_answers":  [
+                                                   "スターリン",
+                                                   "すたーりん"
+                                               ],
+                          "explanation":  "五か年計画を進め、独裁体制を強めました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "ソ連",
+                                       "スターリン"
+                                   ],
+                          "source_refs":  [
+                                              "Image #7"
+                                          ]
+                      },
+                      {
+                          "id":  "q051",
+                          "stage_id":  "stage_05",
+                          "type":  "short_answer",
+                          "prompt":  "ソ連が1928年から始めた、5年間で共産主義的な工業化を目指す計画は？",
+                          "answer":  "五か年計画",
+                          "accepted_answers":  [
+                                                   "五か年計画",
+                                                   "五カ年計画",
+                                                   "5か年計画",
+                                                   "5カ年計画"
+                                               ],
+                          "explanation":  "重工業の発展などを目指しました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "ソ連",
+                                       "五か年計画"
+                                   ],
+                          "source_refs":  [
+                                              "Image #7",
+                                              "Image #8"
+                                          ]
+                      },
+                      {
+                          "id":  "q052",
+                          "stage_id":  "stage_06",
+                          "type":  "short_answer",
+                          "prompt":  "1929年、アメリカから始まり世界に広がった経済危機は？",
+                          "answer":  "世界恐慌",
+                          "accepted_answers":  [
+                                                   "世界恐慌",
+                                                   "せかい恐慌",
+                                                   "せかいきょうこう"
+                                               ],
+                          "explanation":  "ニューヨーク株式市場の株価大暴落がきっかけです。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "世界恐慌"
+                                   ],
+                          "source_refs":  [
+                                              "Image #2",
+                                              "Image #14"
+                                          ]
+                      },
+                      {
+                          "id":  "q053",
+                          "stage_id":  "stage_06",
+                          "type":  "short_answer",
+                          "prompt":  "世界恐慌に対して、アメリカのルーズベルト大統領が行った政策は？",
+                          "answer":  "ニューディール政策",
+                          "accepted_answers":  [
+                                                   "ニューディール政策",
+                                                   "ニュー・ディール政策"
+                                               ],
+                          "explanation":  "公共事業を起こして失業者に仕事を与えました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "世界恐慌",
+                                       "アメリカ"
+                                   ],
+                          "source_refs":  [
+                                              "Image #2",
+                                              "Image #14"
+                                          ]
+                      },
+                      {
+                          "id":  "q054",
+                          "stage_id":  "stage_06",
+                          "type":  "short_answer",
+                          "prompt":  "世界恐慌に対して、イギリスやフランスが自国や植民地を囲い込んだ経済政策は？",
+                          "answer":  "ブロック経済",
+                          "accepted_answers":  [
+                                                   "ブロック経済",
+                                                   "ぶろっく経済"
+                                               ],
+                          "explanation":  "自国と植民地の間で貿易を優先する政策です。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "世界恐慌",
+                                       "ブロック経済"
+                                   ],
+                          "source_refs":  [
+                                              "Image #10",
+                                              "Image #14"
+                                          ]
+                      },
+                      {
+                          "id":  "q055",
+                          "stage_id":  "stage_06",
+                          "type":  "short_answer",
+                          "prompt":  "イタリアでファシスト党を率いて独裁を行った人物は？",
+                          "answer":  "ムッソリーニ",
+                          "accepted_answers":  [
+                                                   "ムッソリーニ",
+                                                   "むっそりーに"
+                                               ],
+                          "explanation":  "ファシズムにより国民の自由を制限しました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "ファシズム",
+                                       "イタリア"
+                                   ],
+                          "source_refs":  [
+                                              "Image #10"
+                                          ]
+                      },
+                      {
+                          "id":  "q056",
+                          "stage_id":  "stage_06",
+                          "type":  "short_answer",
+                          "prompt":  "ドイツでナチスを率いて独裁を行った人物は？",
+                          "answer":  "ヒトラー",
+                          "accepted_answers":  [
+                                                   "ヒトラー",
+                                                   "ひとらー"
+                                               ],
+                          "explanation":  "ワイマール憲法を停止し、軍備を強めました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "ナチス",
+                                       "ドイツ"
+                                   ],
+                          "source_refs":  [
+                                              "Image #10"
+                                          ]
+                      },
+                      {
+                          "id":  "q057",
+                          "stage_id":  "stage_06",
+                          "type":  "short_answer",
+                          "prompt":  "イタリアやドイツのように、独裁と軍国主義で国民を統制する考え方を何という？",
+                          "answer":  "ファシズム",
+                          "accepted_answers":  [
+                                                   "ファシズム",
+                                                   "ファシズム体制"
+                                               ],
+                          "explanation":  "反民主主義・反自由主義的な政治の考え方です。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "ファシズム"
+                                   ],
+                          "source_refs":  [
+                                              "Image #10"
+                                          ]
+                      },
+                      {
+                          "id":  "q058",
+                          "stage_id":  "stage_06",
+                          "type":  "short_answer",
+                          "prompt":  "1923年に起こり、日本経済に大きな打撃を与えた大地震は？",
+                          "answer":  "関東大震災",
+                          "accepted_answers":  [
+                                                   "関東大震災",
+                                                   "かんとう大震災",
+                                                   "かんとうだいしんさい"
+                                               ],
+                          "explanation":  "東京や横浜を中心に大きな被害が出ました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "関東大震災",
+                                       "昭和恐慌"
+                                   ],
+                          "source_refs":  [
+                                              "Image #11",
+                                              "Image #12",
+                                              "Image #14"
+                                          ]
+                      },
+                      {
+                          "id":  "q059",
+                          "stage_id":  "stage_06",
+                          "type":  "short_answer",
+                          "prompt":  "1927年、多くの銀行が休業に追い込まれた日本の恐慌は？",
+                          "answer":  "金融恐慌",
+                          "accepted_answers":  [
+                                                   "金融恐慌",
+                                                   "きんゆう恐慌",
+                                                   "きんゆうきょうこう"
+                                               ],
+                          "explanation":  "銀行への取り付け騒ぎが起こりました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "金融恐慌",
+                                       "昭和初期"
+                                   ],
+                          "source_refs":  [
+                                              "Image #14"
+                                          ]
+                      },
+                      {
+                          "id":  "q060",
+                          "stage_id":  "stage_06",
+                          "type":  "short_answer",
+                          "prompt":  "1930年、世界恐慌が日本にも及んで起こった恐慌は？",
+                          "answer":  "昭和恐慌",
+                          "accepted_answers":  [
+                                                   "昭和恐慌",
+                                                   "しょうわ恐慌",
+                                                   "しょうわきょうこう"
+                                               ],
+                          "explanation":  "日本経済が悪化し、農村なども苦しみました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "昭和恐慌",
+                                       "世界恐慌"
+                                   ],
+                          "source_refs":  [
+                                              "Image #14"
+                                          ]
+                      },
+                      {
+                          "id":  "q061",
+                          "stage_id":  "stage_07",
+                          "type":  "short_answer",
+                          "prompt":  "1932年、海軍の青年将校らが犬養毅首相を暗殺した事件は？",
+                          "answer":  "五・一五事件",
+                          "accepted_answers":  [
+                                                   "五・一五事件",
+                                                   "五一五事件",
+                                                   "5・15事件",
+                                                   "ごいちご事件"
+                                               ],
+                          "explanation":  "軍部の発言力が高まるきっかけの一つになりました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "軍部",
+                                       "五・一五事件"
+                                   ],
+                          "source_refs":  [
+                                              "Image #6"
+                                          ]
+                      },
+                      {
+                          "id":  "q062",
+                          "stage_id":  "stage_07",
+                          "type":  "short_answer",
+                          "prompt":  "1936年、陸軍の青年将校らが政府要人を襲撃した事件は？",
+                          "answer":  "二・二六事件",
+                          "accepted_answers":  [
+                                                   "二・二六事件",
+                                                   "二二六事件",
+                                                   "2・26事件",
+                                                   "ににろく事件"
+                                               ],
+                          "explanation":  "この後、軍部の発言力がさらに強まりました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "軍部",
+                                       "二・二六事件"
+                                   ],
+                          "source_refs":  [
+                                              "Image #6"
+                                          ]
+                      },
+                      {
+                          "id":  "q063",
+                          "stage_id":  "stage_07",
+                          "type":  "short_answer",
+                          "prompt":  "1937年、盧溝橋事件をきっかけに始まった戦争は？",
+                          "answer":  "日中戦争",
+                          "accepted_answers":  [
+                                                   "日中戦争",
+                                                   "にっちゅう戦争",
+                                                   "にっちゅうせんそう"
+                                               ],
+                          "explanation":  "戦争は長期化し、中国との全面戦争へ拡大しました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "日中戦争",
+                                       "盧溝橋事件"
+                                   ],
+                          "source_refs":  [
+                                              "Image #6"
+                                          ]
+                      },
+                      {
+                          "id":  "q064",
+                          "stage_id":  "stage_07",
+                          "type":  "short_answer",
+                          "prompt":  "日中戦争のきっかけとなった1937年の事件は？",
+                          "answer":  "盧溝橋事件",
+                          "accepted_answers":  [
+                                                   "盧溝橋事件",
+                                                   "ろこう橋事件",
+                                                   "ろこうきょう事件"
+                                               ],
+                          "explanation":  "北京郊外の盧溝橋付近で起こりました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "日中戦争",
+                                       "盧溝橋事件"
+                                   ],
+                          "source_refs":  [
+                                              "Image #6"
+                                          ]
+                      },
+                      {
+                          "id":  "q065",
+                          "stage_id":  "stage_07",
+                          "type":  "short_answer",
+                          "prompt":  "1938年、議会の承認なしに労働力や物資を動員できるようにした法律は？",
+                          "answer":  "国家総動員法",
+                          "accepted_answers":  [
+                                                   "国家総動員法",
+                                                   "こっか総動員法",
+                                                   "こっかそうどういんほう"
+                                               ],
+                          "explanation":  "日本全体を戦時体制に変えていく法律でした。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "戦時体制",
+                                       "国家総動員法"
+                                   ],
+                          "source_refs":  [
+                                              "Image #6"
+                                          ]
+                      },
+                      {
+                          "id":  "q066",
+                          "stage_id":  "stage_07",
+                          "type":  "short_answer",
+                          "prompt":  "1940年に作られ、政党をまとめて戦争協力体制を強めた組織は？",
+                          "answer":  "大政翼賛会",
+                          "accepted_answers":  [
+                                                   "大政翼賛会",
+                                                   "たいせい翼賛会",
+                                                   "たいせいよくさんかい"
+                                               ],
+                          "explanation":  "政党政治は弱まり、戦争への協力体制が強まりました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "戦時体制",
+                                       "大政翼賛会"
+                                   ],
+                          "source_refs":  [
+                                              "Image #6"
+                                          ]
+                      },
+                      {
+                          "id":  "q067",
+                          "stage_id":  "stage_07",
+                          "type":  "short_answer",
+                          "prompt":  "日中戦争が長期化した理由として、中国側で国民党と共産党が協力して作ったものは？",
+                          "answer":  "抗日民族統一戦線",
+                          "accepted_answers":  [
+                                                   "抗日民族統一戦線",
+                                                   "抗日民族統一戦線",
+                                                   "こうにち民族統一戦線"
+                                               ],
+                          "explanation":  "蒋介石と毛沢東が日本に対抗するため協力しました。",
+                          "difficulty":  "advanced",
+                          "tags":  [
+                                       "日中戦争",
+                                       "中国"
+                                   ],
+                          "source_refs":  [
+                                              "Image #6"
+                                          ]
+                      },
+                      {
+                          "id":  "q068",
+                          "stage_id":  "stage_08",
+                          "type":  "short_answer",
+                          "prompt":  "1939年9月、ドイツが侵攻し、第二次世界大戦の始まりとなった国は？",
+                          "answer":  "ポーランド",
+                          "accepted_answers":  [
+                                                   "ポーランド",
+                                                   "ぽーらんど"
+                                               ],
+                          "explanation":  "ドイツのポーランド侵攻に対し、イギリスとフランスが宣戦布告しました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "第二次世界大戦",
+                                       "ポーランド"
+                                   ],
+                          "source_refs":  [
+                                              "Image #1",
+                                              "Image #5"
+                                          ]
+                      },
+                      {
+                          "id":  "q069",
+                          "stage_id":  "stage_08",
+                          "type":  "short_answer",
+                          "prompt":  "1940年、ドイツ・イタリア・日本が結んだ同盟は？",
+                          "answer":  "日独伊三国同盟",
+                          "accepted_answers":  [
+                                                   "日独伊三国同盟",
+                                                   "日独伊三国同盟",
+                                                   "にちどくい三国同盟"
+                                               ],
+                          "explanation":  "日本は枢軸国側に立つことになりました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "第二次世界大戦",
+                                       "三国同盟"
+                                   ],
+                          "source_refs":  [
+                                              "Image #1",
+                                              "Image #5"
+                                          ]
+                      },
+                      {
+                          "id":  "q070",
+                          "stage_id":  "stage_08",
+                          "type":  "short_answer",
+                          "prompt":  "第二次世界大戦で、日本・ドイツ・イタリアなどの側を何という？",
+                          "answer":  "枢軸国",
+                          "accepted_answers":  [
+                                                   "枢軸国",
+                                                   "すうじく国",
+                                                   "すうじくこく"
+                                               ],
+                          "explanation":  "ファシズム陣営として連合国と対立しました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "第二次世界大戦",
+                                       "枢軸国"
+                                   ],
+                          "source_refs":  [
+                                              "Image #5"
+                                          ]
+                      },
+                      {
+                          "id":  "q071",
+                          "stage_id":  "stage_08",
+                          "type":  "short_answer",
+                          "prompt":  "第二次世界大戦で、アメリカ・イギリス・ソ連などの側を何という？",
+                          "answer":  "連合国",
+                          "accepted_answers":  [
+                                                   "連合国",
+                                                   "れんごう国",
+                                                   "れんごうこく"
+                                               ],
+                          "explanation":  "反ファシズムの国々です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "第二次世界大戦",
+                                       "連合国"
+                                   ],
+                          "source_refs":  [
+                                              "Image #5"
+                                          ]
+                      },
+                      {
+                          "id":  "q072",
+                          "stage_id":  "stage_08",
+                          "type":  "short_answer",
+                          "prompt":  "1941年、日本がアメリカ・イギリスに対して始めた戦争は？",
+                          "answer":  "太平洋戦争",
+                          "accepted_answers":  [
+                                                   "太平洋戦争",
+                                                   "たいへいよう戦争",
+                                                   "たいへいようせんそう"
+                                               ],
+                          "explanation":  "日本がハワイの真珠湾を攻撃したことなどから始まりました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "太平洋戦争",
+                                       "第二次世界大戦"
+                                   ],
+                          "source_refs":  [
+                                              "Image #1"
+                                          ]
+                      },
+                      {
+                          "id":  "q073",
+                          "stage_id":  "stage_08",
+                          "type":  "short_answer",
+                          "prompt":  "1941年12月、日本が攻撃したアメリカの軍港は？",
+                          "answer":  "真珠湾",
+                          "accepted_answers":  [
+                                                   "真珠湾",
+                                                   "しんじゅ湾",
+                                                   "パールハーバー"
+                                               ],
+                          "explanation":  "真珠湾攻撃により、アメリカとの戦争が始まりました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "太平洋戦争",
+                                       "真珠湾"
+                                   ],
+                          "source_refs":  [
+                                              "Image #1"
+                                          ]
+                      },
+                      {
+                          "id":  "q074",
+                          "stage_id":  "stage_08",
+                          "type":  "short_answer",
+                          "prompt":  "アメリカが日本に対して、石油などの輸出を止めたことを何という？",
+                          "answer":  "対日石油禁輸",
+                          "accepted_answers":  [
+                                                   "対日石油禁輸",
+                                                   "石油禁輸",
+                                                   "対日禁輸"
+                                               ],
+                          "explanation":  "資源不足に苦しむ日本は南進を進めました。",
+                          "difficulty":  "advanced",
+                          "tags":  [
+                                       "太平洋戦争",
+                                       "石油禁輸"
+                                   ],
+                          "source_refs":  [
+                                              "Image #1"
+                                          ]
+                      },
+                      {
+                          "id":  "q075",
+                          "stage_id":  "stage_08",
+                          "type":  "short_answer",
+                          "prompt":  "第二次世界大戦がヨーロッパ全体に広がった直接の流れとして、ドイツがポーランドを攻撃した後に宣戦布告した2国は？",
+                          "answer":  "イギリスとフランス",
+                          "accepted_answers":  [
+                                                   "イギリスとフランス",
+                                                   "英国とフランス",
+                                                   "イギリス・フランス"
+                                               ],
+                          "explanation":  "イギリスとフランスがドイツに宣戦布告しました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "第二次世界大戦",
+                                       "ヨーロッパ"
+                                   ],
+                          "source_refs":  [
+                                              "Image #1",
+                                              "Image #5"
+                                          ]
+                      },
+                      {
+                          "id":  "q076",
+                          "stage_id":  "stage_08",
+                          "type":  "short_answer",
+                          "prompt":  "第二次世界大戦中、日本が資源を求めて進出しようとした地域を何という？",
+                          "answer":  "東南アジア",
+                          "accepted_answers":  [
+                                                   "東南アジア",
+                                                   "南方",
+                                                   "南方地域"
+                                               ],
+                          "explanation":  "資源不足を背景に、日本は南進を進めました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "太平洋戦争",
+                                       "南進"
+                                   ],
+                          "source_refs":  [
+                                              "Image #1",
+                                              "Image #5"
+                                          ]
+                      }
+                  ]
+}

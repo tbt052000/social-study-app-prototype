@@ -1,0 +1,49 @@
+﻿{
+    "schema_version":  "0.2",
+    "datasets":  [
+                     {
+                         "id":  "periodic-2026-07-history",
+                         "mode":  "periodic",
+                         "title":  "定期テスト 中3社会 歴史 2026年7月",
+                         "subject":  "社会",
+                         "field":  "歴史",
+                         "grade":  "中3",
+                         "question_url":  "./periodic/2026-07-history/questions.json",
+                         "import_folder":  "読み込みフォルダ/定期テスト/2026-07_中3社会_歴史/01_元画像PDF",
+                         "description":  "今回の学校プリントから作った定期テスト対策"
+                     },
+                     {
+                         "id":  "entrance-social-history-core",
+                         "mode":  "entrance",
+                         "title":  "高校受験 社会 歴史 全範囲 基礎",
+                         "subject":  "社会",
+                         "field":  "歴史",
+                         "grade":  "中学全範囲",
+                         "question_url":  "./entrance/social-history-core/questions.json",
+                         "import_folder":  "",
+                         "description":  "高校受験に向けた歴史全範囲の基礎問題バンク"
+                     },
+                     {
+                         "id":  "entrance-social-geography-core",
+                         "mode":  "entrance",
+                         "title":  "高校受験 社会 地理 全範囲 基礎",
+                         "subject":  "社会",
+                         "field":  "地理",
+                         "grade":  "中学全範囲",
+                         "question_url":  "./entrance/social-geography-core/questions.json",
+                         "import_folder":  "",
+                         "description":  "高校受験に向けた地理全範囲の基礎問題バンク"
+                     },
+                     {
+                         "id":  "entrance-social-civics-core",
+                         "mode":  "entrance",
+                         "title":  "高校受験 社会 公民 全範囲 基礎",
+                         "subject":  "社会",
+                         "field":  "公民",
+                         "grade":  "中学全範囲",
+                         "question_url":  "./entrance/social-civics-core/questions.json",
+                         "import_folder":  "",
+                         "description":  "高校受験に向けた公民全範囲の基礎問題バンク"
+                     }
+                 ]
+}

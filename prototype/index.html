@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f3ee" />
+    <title>社会10問</title>
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="stylesheet" href="./styles.css?v=4" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="topbar" aria-label="学習状況">
+        <div>
+          <p class="eyebrow" id="datasetEyebrow">中3社会 歴史</p>
+          <h1>今日の10問</h1>
+        </div>
+        <div class="streak-box" aria-label="連続学習日数">
+          <span id="streakDays">0</span>
+          <small>日連続</small>
+        </div>
+      </section>
+
+      <section class="mode-panel" aria-label="教材とモード">
+        <label class="select-field">
+          <span>教材</span>
+          <select id="datasetSelect"></select>
+        </label>
+        <div class="mode-tabs" role="tablist" aria-label="学習モード">
+          <button class="mode-button is-active" id="dailyModeButton" type="button">毎日10問</button>
+          <button class="mode-button" id="testModeButton" type="button">確認テスト</button>
+        </div>
+      </section>
+
+      <section class="status-grid" aria-label="今日の進み具合">
+        <div class="metric">
+          <span id="todayCount">0/10</span>
+          <small>今日</small>
+        </div>
+        <div class="metric">
+          <span id="dueCount">0</span>
+          <small>復習</small>
+        </div>
+        <div class="metric">
+          <span id="stageNumber">1</span>
+          <small>Stage</small>
+        </div>
+      </section>
+
+      <section class="settings-strip" aria-label="テスト日と通知">
+        <label class="date-field">
+          <span>テスト日</span>
+          <input id="testDateInput" type="date" />
+        </label>
+        <div class="test-countdown" id="testCountdown">未設定</div>
+        <button class="ghost-button" id="notificationButton" type="button">通知を許可</button>
+      </section>
+
+      <section class="stage-panel" aria-label="ステージ">
+        <div class="section-title">
+          <h2 id="stageName">読み込み中</h2>
+          <span id="stageProgress">0/0</span>
+        </div>
+        <div class="stage-track" id="stageTrack"></div>
+        <div class="stage-toc" id="stageToc" aria-label="目次"></div>
+      </section>
+
+      <section class="test-builder hidden" id="testBuilder" aria-label="確認テスト作成">
+        <div class="section-title">
+          <h2>確認テスト</h2>
+          <span id="testPlanSummary">未作成</span>
+        </div>
+        <label class="select-field">
+          <span>問題数</span>
+          <select id="testSizeSelect">
+            <option value="5">5問</option>
+            <option value="10" selected>10問</option>
+            <option value="15">15問</option>
+            <option value="20">20問</option>
+          </select>
+        </label>
+        <div class="stage-filter" id="stageFilter"></div>
+        <button class="primary-button" id="buildTestButton" type="button">確認テストを作る</button>
+        <p class="mini-note" id="algorithmNote">間違い・自信なし・復習期限・未出題を優先します。</p>
+      </section>
+
+      <section class="study-panel" aria-label="問題">
+        <div class="question-head">
+          <span id="questionMode">今日の問題</span>
+          <span id="questionDifficulty">basic</span>
+        </div>
+        <p class="question-text" id="questionText">問題を読み込んでいます。</p>
+
+        <label class="answer-input">
+          <span>答え</span>
+          <textarea id="answerInput" rows="2" placeholder="ここに入力。Androidなら音声入力も使えます"></textarea>
+        </label>
+
+        <button class="primary-button" id="showAnswerButton" type="button">答えを見る</button>
+
+        <div class="answer-panel hidden" id="answerPanel">
+          <p class="answer-label">正解</p>
+          <p class="answer-text" id="correctAnswer"></p>
+          <p class="explanation" id="explanation"></p>
+          <div class="grade-row">
+            <button class="grade-button is-good" data-grade="correct" type="button">正解</button>
+            <button class="grade-button is-unsure" data-grade="unsure" type="button">自信なし</button>
+            <button class="grade-button is-bad" data-grade="wrong" type="button">不正解</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="action-panel" aria-label="追加学習">
+        <button class="ghost-button" id="nextQuestionButton" type="button">次の問題</button>
+        <button class="ghost-button" id="advanceStageButton" type="button">次のステージへ</button>
+        <button class="ghost-button danger" id="resetTodayButton" type="button">今日だけリセット</button>
+      </section>
+
+      <section class="log-panel" aria-label="ログ">
+        <h2>最近の結果</h2>
+        <div id="recentLog" class="recent-log"></div>
+      </section>
+    </main>
+
+    <script src="./app-v2.js?v=3" type="module"></script>
+  </body>
+</html>

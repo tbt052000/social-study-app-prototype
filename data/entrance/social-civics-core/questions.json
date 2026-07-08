@@ -1,0 +1,797 @@
+﻿{
+    "schema_version":  "0.2",
+    "title":  "高校受験 社会 公民 全範囲 基礎",
+    "generated_at":  "2026-07-09",
+    "target":  {
+                   "student":  "学習者",
+                   "grade":  "中学全範囲",
+                   "subject":  "社会",
+                   "field":  "公民",
+                   "purpose":  "高校受験対策"
+               },
+    "learning_settings":  {
+                              "daily_goal_questions":  10,
+                              "answer_modes":  [
+                                                   "text",
+                                                   "voice"
+                                               ],
+                              "grading_mode":  "show_answer_then_self_grade",
+                              "notification_rule":  "last_learning_finished_at_plus_24_hours"
+                          },
+    "stages":  [
+                   {
+                       "id":  "civ_01",
+                       "name":  "現代社会と人権",
+                       "order":  1,
+                       "goal":  "現代社会、家族、情報化、基本的人権を押さえる"
+                   },
+                   {
+                       "id":  "civ_02",
+                       "name":  "日本国憲法",
+                       "order":  2,
+                       "goal":  "三原則、平和主義、基本的人権を押さえる"
+                   },
+                   {
+                       "id":  "civ_03",
+                       "name":  "民主政治と選挙",
+                       "order":  3,
+                       "goal":  "民主主義、選挙、政党、世論を押さえる"
+                   },
+                   {
+                       "id":  "civ_04",
+                       "name":  "国会・内閣・裁判所",
+                       "order":  4,
+                       "goal":  "三権分立と各機関の役割を押さえる"
+                   },
+                   {
+                       "id":  "civ_05",
+                       "name":  "地方自治",
+                       "order":  5,
+                       "goal":  "地方公共団体、住民参加、直接請求を押さえる"
+                   },
+                   {
+                       "id":  "civ_06",
+                       "name":  "経済と財政",
+                       "order":  6,
+                       "goal":  "市場、企業、金融、財政、社会保障を押さえる"
+                   },
+                   {
+                       "id":  "civ_07",
+                       "name":  "国際社会",
+                       "order":  7,
+                       "goal":  "国際連合、平和、環境、南北問題を押さえる"
+                   }
+               ],
+    "questions":  [
+                      {
+                          "id":  "civ001",
+                          "stage_id":  "civ_01",
+                          "type":  "short_answer",
+                          "prompt":  "人が生まれながらにもっている、人間らしく生きるための権利を何という？",
+                          "answer":  "基本的人権",
+                          "accepted_answers":  [
+                                                   "基本的人権",
+                                                   "人権"
+                                               ],
+                          "explanation":  "日本国憲法で保障されています。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "人権"
+                                   ]
+                      },
+                      {
+                          "id":  "civ002",
+                          "stage_id":  "civ_01",
+                          "type":  "short_answer",
+                          "prompt":  "すべての人が個人として尊重されるという考え方を何という？",
+                          "answer":  "個人の尊重",
+                          "accepted_answers":  [
+                                                   "個人の尊重",
+                                                   "こじんの尊重"
+                                               ],
+                          "explanation":  "日本国憲法の人権保障の土台です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "人権"
+                                   ]
+                      },
+                      {
+                          "id":  "civ003",
+                          "stage_id":  "civ_01",
+                          "type":  "short_answer",
+                          "prompt":  "性別、人種、信条などで差別されない権利は？",
+                          "answer":  "平等権",
+                          "accepted_answers":  [
+                                                   "平等権",
+                                                   "びょうどう権"
+                                               ],
+                          "explanation":  "法の下の平等と関係します。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "人権"
+                                   ]
+                      },
+                      {
+                          "id":  "civ004",
+                          "stage_id":  "civ_01",
+                          "type":  "short_answer",
+                          "prompt":  "思想・良心の自由、信教の自由、表現の自由などをまとめて何という？",
+                          "answer":  "自由権",
+                          "accepted_answers":  [
+                                                   "自由権",
+                                                   "じゆう権"
+                                               ],
+                          "explanation":  "国家から不当に干渉されない権利です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "人権"
+                                   ]
+                      },
+                      {
+                          "id":  "civ005",
+                          "stage_id":  "civ_01",
+                          "type":  "short_answer",
+                          "prompt":  "健康で文化的な最低限度の生活を営む権利は？",
+                          "answer":  "生存権",
+                          "accepted_answers":  [
+                                                   "生存権",
+                                                   "せいぞん権"
+                                               ],
+                          "explanation":  "社会権の代表例です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "人権"
+                                   ]
+                      },
+                      {
+                          "id":  "civ006",
+                          "stage_id":  "civ_01",
+                          "type":  "short_answer",
+                          "prompt":  "国民が政治に参加する権利をまとめて何という？",
+                          "answer":  "参政権",
+                          "accepted_answers":  [
+                                                   "参政権",
+                                                   "さんせい権"
+                                               ],
+                          "explanation":  "選挙権などが含まれます。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "人権"
+                                   ]
+                      },
+                      {
+                          "id":  "civ007",
+                          "stage_id":  "civ_02",
+                          "type":  "short_answer",
+                          "prompt":  "日本国憲法の三原則を1つ答えよう。",
+                          "answer":  "国民主権",
+                          "accepted_answers":  [
+                                                   "国民主権",
+                                                   "基本的人権の尊重",
+                                                   "平和主義"
+                                               ],
+                          "explanation":  "三原則は国民主権・基本的人権の尊重・平和主義です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "憲法"
+                                   ]
+                      },
+                      {
+                          "id":  "civ008",
+                          "stage_id":  "civ_02",
+                          "type":  "short_answer",
+                          "prompt":  "日本国憲法で、主権は誰にある？",
+                          "answer":  "国民",
+                          "accepted_answers":  [
+                                                   "国民",
+                                                   "こくみん"
+                                               ],
+                          "explanation":  "国民主権の考え方です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "憲法"
+                                   ]
+                      },
+                      {
+                          "id":  "civ009",
+                          "stage_id":  "civ_02",
+                          "type":  "short_answer",
+                          "prompt":  "戦争放棄を定めている日本国憲法の条文は第何条？",
+                          "answer":  "第9条",
+                          "accepted_answers":  [
+                                                   "第9条",
+                                                   "9条",
+                                                   "憲法9条"
+                                               ],
+                          "explanation":  "平和主義と関係します。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "憲法",
+                                       "平和主義"
+                                   ]
+                      },
+                      {
+                          "id":  "civ010",
+                          "stage_id":  "civ_02",
+                          "type":  "short_answer",
+                          "prompt":  "日本国憲法が公布された年は？",
+                          "answer":  "1946年",
+                          "accepted_answers":  [
+                                                   "1946年",
+                                                   "昭和21年"
+                                               ],
+                          "explanation":  "施行は1947年です。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "憲法"
+                                   ]
+                      },
+                      {
+                          "id":  "civ011",
+                          "stage_id":  "civ_02",
+                          "type":  "short_answer",
+                          "prompt":  "日本国憲法が施行された年は？",
+                          "answer":  "1947年",
+                          "accepted_answers":  [
+                                                   "1947年",
+                                                   "昭和22年"
+                                               ],
+                          "explanation":  "5月3日は憲法記念日です。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "憲法"
+                                   ]
+                      },
+                      {
+                          "id":  "civ012",
+                          "stage_id":  "civ_02",
+                          "type":  "short_answer",
+                          "prompt":  "憲法に反する法律や命令を無効にできる裁判所の権限は？",
+                          "answer":  "違憲審査権",
+                          "accepted_answers":  [
+                                                   "違憲審査権",
+                                                   "いけん審査権"
+                                               ],
+                          "explanation":  "最高裁判所は終審裁判所です。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "憲法",
+                                       "裁判所"
+                                   ]
+                      },
+                      {
+                          "id":  "civ013",
+                          "stage_id":  "civ_03",
+                          "type":  "short_answer",
+                          "prompt":  "国民が代表者を選び、その代表者が政治を行う仕組みは？",
+                          "answer":  "間接民主制",
+                          "accepted_answers":  [
+                                                   "間接民主制",
+                                                   "議会制民主主義",
+                                                   "代表民主制"
+                                               ],
+                          "explanation":  "日本の政治は主に間接民主制です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "民主政治"
+                                   ]
+                      },
+                      {
+                          "id":  "civ014",
+                          "stage_id":  "civ_03",
+                          "type":  "short_answer",
+                          "prompt":  "国民が直接政治の決定に参加する仕組みは？",
+                          "answer":  "直接民主制",
+                          "accepted_answers":  [
+                                                   "直接民主制"
+                                               ],
+                          "explanation":  "住民投票などが例です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "民主政治"
+                                   ]
+                      },
+                      {
+                          "id":  "civ015",
+                          "stage_id":  "civ_03",
+                          "type":  "short_answer",
+                          "prompt":  "選挙で、一定の年齢以上のすべての国民に選挙権を認める原則は？",
+                          "answer":  "普通選挙",
+                          "accepted_answers":  [
+                                                   "普通選挙",
+                                                   "ふつう選挙"
+                                               ],
+                          "explanation":  "財産や納税額による制限をしない選挙です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "選挙"
+                                   ]
+                      },
+                      {
+                          "id":  "civ016",
+                          "stage_id":  "civ_03",
+                          "type":  "short_answer",
+                          "prompt":  "選挙で、有権者が一人一票をもつ原則は？",
+                          "answer":  "平等選挙",
+                          "accepted_answers":  [
+                                                   "平等選挙",
+                                                   "びょうどう選挙"
+                                               ],
+                          "explanation":  "票の価値が平等であることを求めます。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "選挙"
+                                   ]
+                      },
+                      {
+                          "id":  "civ017",
+                          "stage_id":  "civ_03",
+                          "type":  "short_answer",
+                          "prompt":  "政治について同じ考えをもつ人々が集まった団体は？",
+                          "answer":  "政党",
+                          "accepted_answers":  [
+                                                   "政党",
+                                                   "せいとう"
+                                               ],
+                          "explanation":  "選挙や政策を通して政治に関わります。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "政党"
+                                   ]
+                      },
+                      {
+                          "id":  "civ018",
+                          "stage_id":  "civ_03",
+                          "type":  "short_answer",
+                          "prompt":  "新聞、テレビ、インターネットなどによって形成される社会の意見は？",
+                          "answer":  "世論",
+                          "accepted_answers":  [
+                                                   "世論",
+                                                   "よろん",
+                                                   "せろん"
+                                               ],
+                          "explanation":  "政治に影響を与えます。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "世論"
+                                   ]
+                      },
+                      {
+                          "id":  "civ019",
+                          "stage_id":  "civ_04",
+                          "type":  "short_answer",
+                          "prompt":  "国の唯一の立法機関は？",
+                          "answer":  "国会",
+                          "accepted_answers":  [
+                                                   "国会",
+                                                   "こっかい"
+                                               ],
+                          "explanation":  "法律をつくる機関です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "国会"
+                                   ]
+                      },
+                      {
+                          "id":  "civ020",
+                          "stage_id":  "civ_04",
+                          "type":  "short_answer",
+                          "prompt":  "国会を構成する二つの議院は？",
+                          "answer":  "衆議院と参議院",
+                          "accepted_answers":  [
+                                                   "衆議院と参議院",
+                                                   "衆議院・参議院",
+                                                   "衆参両院"
+                                               ],
+                          "explanation":  "二院制がとられています。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "国会"
+                                   ]
+                      },
+                      {
+                          "id":  "civ021",
+                          "stage_id":  "civ_04",
+                          "type":  "short_answer",
+                          "prompt":  "内閣の長である人物は？",
+                          "answer":  "内閣総理大臣",
+                          "accepted_answers":  [
+                                                   "内閣総理大臣",
+                                                   "首相",
+                                                   "総理大臣"
+                                               ],
+                          "explanation":  "国会議員の中から国会が指名します。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "内閣"
+                                   ]
+                      },
+                      {
+                          "id":  "civ022",
+                          "stage_id":  "civ_04",
+                          "type":  "short_answer",
+                          "prompt":  "内閣が国会に対して連帯して責任を負う仕組みは？",
+                          "answer":  "議院内閣制",
+                          "accepted_answers":  [
+                                                   "議院内閣制",
+                                                   "ぎいん内閣制"
+                                               ],
+                          "explanation":  "内閣は国会の信任に基づきます。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "内閣"
+                                   ]
+                      },
+                      {
+                          "id":  "civ023",
+                          "stage_id":  "civ_04",
+                          "type":  "short_answer",
+                          "prompt":  "国の司法権を担当する機関は？",
+                          "answer":  "裁判所",
+                          "accepted_answers":  [
+                                                   "裁判所",
+                                                   "さいばん所"
+                                               ],
+                          "explanation":  "法律に基づいて争いを解決します。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "裁判所"
+                                   ]
+                      },
+                      {
+                          "id":  "civ024",
+                          "stage_id":  "civ_04",
+                          "type":  "short_answer",
+                          "prompt":  "国会・内閣・裁判所が互いに抑制し合う仕組みは？",
+                          "answer":  "三権分立",
+                          "accepted_answers":  [
+                                                   "三権分立",
+                                                   "さんけん分立"
+                                               ],
+                          "explanation":  "権力の集中を防ぐ仕組みです。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "三権分立"
+                                   ]
+                      },
+                      {
+                          "id":  "civ025",
+                          "stage_id":  "civ_05",
+                          "type":  "short_answer",
+                          "prompt":  "都道府県や市区町村など、地方の政治を行う団体は？",
+                          "answer":  "地方公共団体",
+                          "accepted_answers":  [
+                                                   "地方公共団体",
+                                                   "地方自治体",
+                                                   "自治体"
+                                               ],
+                          "explanation":  "地域の行政を担当します。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "地方自治"
+                                   ]
+                      },
+                      {
+                          "id":  "civ026",
+                          "stage_id":  "civ_05",
+                          "type":  "short_answer",
+                          "prompt":  "地方公共団体の長や議員を住民が直接選ぶ仕組みは？",
+                          "answer":  "住民自治",
+                          "accepted_answers":  [
+                                                   "住民自治",
+                                                   "じゅうみん自治"
+                                               ],
+                          "explanation":  "住民の意思で地域の政治を進める考え方です。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "地方自治"
+                                   ]
+                      },
+                      {
+                          "id":  "civ027",
+                          "stage_id":  "civ_05",
+                          "type":  "short_answer",
+                          "prompt":  "住民が条例の制定や改廃を求める権利などをまとめて何という？",
+                          "answer":  "直接請求権",
+                          "accepted_answers":  [
+                                                   "直接請求権",
+                                                   "直接請求"
+                                               ],
+                          "explanation":  "住民参加の制度です。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "地方自治"
+                                   ]
+                      },
+                      {
+                          "id":  "civ028",
+                          "stage_id":  "civ_05",
+                          "type":  "short_answer",
+                          "prompt":  "地方公共団体が独自に定めるきまりは？",
+                          "answer":  "条例",
+                          "accepted_answers":  [
+                                                   "条例",
+                                                   "じょうれい"
+                                               ],
+                          "explanation":  "地域の実情に合わせて定められます。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "地方自治"
+                                   ]
+                      },
+                      {
+                          "id":  "civ029",
+                          "stage_id":  "civ_06",
+                          "type":  "short_answer",
+                          "prompt":  "商品やサービスを買う人を何という？",
+                          "answer":  "消費者",
+                          "accepted_answers":  [
+                                                   "消費者",
+                                                   "しょうひ者"
+                                               ],
+                          "explanation":  "消費者を守る制度も重要です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "経済"
+                                   ]
+                      },
+                      {
+                          "id":  "civ030",
+                          "stage_id":  "civ_06",
+                          "type":  "short_answer",
+                          "prompt":  "商品やサービスを作り、販売する主体は？",
+                          "answer":  "企業",
+                          "accepted_answers":  [
+                                                   "企業",
+                                                   "きぎょう"
+                                               ],
+                          "explanation":  "企業は利潤を求めて活動します。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "経済"
+                                   ]
+                      },
+                      {
+                          "id":  "civ031",
+                          "stage_id":  "civ_06",
+                          "type":  "short_answer",
+                          "prompt":  "価格が需要と供給の関係で決まる仕組みを何という？",
+                          "answer":  "市場経済",
+                          "accepted_answers":  [
+                                                   "市場経済",
+                                                   "しじょう経済"
+                                               ],
+                          "explanation":  "市場では価格が調整の役割をもちます。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "経済"
+                                   ]
+                      },
+                      {
+                          "id":  "civ032",
+                          "stage_id":  "civ_06",
+                          "type":  "short_answer",
+                          "prompt":  "お金を預かったり貸し出したりする機関を何という？",
+                          "answer":  "金融機関",
+                          "accepted_answers":  [
+                                                   "金融機関",
+                                                   "銀行"
+                                               ],
+                          "explanation":  "銀行などが代表例です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "金融"
+                                   ]
+                      },
+                      {
+                          "id":  "civ033",
+                          "stage_id":  "civ_06",
+                          "type":  "short_answer",
+                          "prompt":  "日本の中央銀行は？",
+                          "answer":  "日本銀行",
+                          "accepted_answers":  [
+                                                   "日本銀行",
+                                                   "日銀"
+                                               ],
+                          "explanation":  "紙幣の発行や金融政策を行います。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "金融"
+                                   ]
+                      },
+                      {
+                          "id":  "civ034",
+                          "stage_id":  "civ_06",
+                          "type":  "short_answer",
+                          "prompt":  "国や地方公共団体の収入と支出の活動を何という？",
+                          "answer":  "財政",
+                          "accepted_answers":  [
+                                                   "財政",
+                                                   "ざいせい"
+                                               ],
+                          "explanation":  "税金をもとに公共サービスを行います。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "財政"
+                                   ]
+                      },
+                      {
+                          "id":  "civ035",
+                          "stage_id":  "civ_06",
+                          "type":  "short_answer",
+                          "prompt":  "所得が多いほど高い税率がかかる仕組みは？",
+                          "answer":  "累進課税",
+                          "accepted_answers":  [
+                                                   "累進課税",
+                                                   "るいしん課税"
+                                               ],
+                          "explanation":  "所得税などで使われます。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "税"
+                                   ]
+                      },
+                      {
+                          "id":  "civ036",
+                          "stage_id":  "civ_06",
+                          "type":  "short_answer",
+                          "prompt":  "病気、老後、失業などに備えて生活を支える制度は？",
+                          "answer":  "社会保障",
+                          "accepted_answers":  [
+                                                   "社会保障",
+                                                   "しゃかい保障"
+                                               ],
+                          "explanation":  "年金、医療、介護、生活保護などがあります。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "社会保障"
+                                   ]
+                      },
+                      {
+                          "id":  "civ037",
+                          "stage_id":  "civ_07",
+                          "type":  "short_answer",
+                          "prompt":  "第二次世界大戦後につくられた、国際平和を目的とする組織は？",
+                          "answer":  "国際連合",
+                          "accepted_answers":  [
+                                                   "国際連合",
+                                                   "国連"
+                                               ],
+                          "explanation":  "1945年に発足しました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "国際社会"
+                                   ]
+                      },
+                      {
+                          "id":  "civ038",
+                          "stage_id":  "civ_07",
+                          "type":  "short_answer",
+                          "prompt":  "国際連合の安全保障理事会で、常任理事国がもつ強い権限は？",
+                          "answer":  "拒否権",
+                          "accepted_answers":  [
+                                                   "拒否権",
+                                                   "きょひ権"
+                                               ],
+                          "explanation":  "常任理事国の1国でも反対すると重要決定ができません。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "国際連合"
+                                   ]
+                      },
+                      {
+                          "id":  "civ039",
+                          "stage_id":  "civ_07",
+                          "type":  "short_answer",
+                          "prompt":  "国際連合の専門機関で、教育・科学・文化を担当する機関は？",
+                          "answer":  "ユネスコ",
+                          "accepted_answers":  [
+                                                   "ユネスコ",
+                                                   "UNESCO"
+                                               ],
+                          "explanation":  "世界遺産の登録などでも知られます。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "国際連合"
+                                   ]
+                      },
+                      {
+                          "id":  "civ040",
+                          "stage_id":  "civ_07",
+                          "type":  "short_answer",
+                          "prompt":  "子どもの支援を行う国際連合の機関は？",
+                          "answer":  "ユニセフ",
+                          "accepted_answers":  [
+                                                   "ユニセフ",
+                                                   "UNICEF"
+                                               ],
+                          "explanation":  "世界の子どもの命と権利を守る活動をします。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "国際連合"
+                                   ]
+                      },
+                      {
+                          "id":  "civ041",
+                          "stage_id":  "civ_07",
+                          "type":  "short_answer",
+                          "prompt":  "先進国と発展途上国の経済格差の問題を何という？",
+                          "answer":  "南北問題",
+                          "accepted_answers":  [
+                                                   "南北問題",
+                                                   "なんぼく問題"
+                                               ],
+                          "explanation":  "北半球に先進国、南半球に発展途上国が多いことに由来します。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "国際経済"
+                                   ]
+                      },
+                      {
+                          "id":  "civ042",
+                          "stage_id":  "civ_07",
+                          "type":  "short_answer",
+                          "prompt":  "地球温暖化の主な原因とされる気体の一つは？",
+                          "answer":  "二酸化炭素",
+                          "accepted_answers":  [
+                                                   "二酸化炭素",
+                                                   "CO2"
+                                               ],
+                          "explanation":  "温室効果ガスの一つです。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "環境"
+                                   ]
+                      },
+                      {
+                          "id":  "civ043",
+                          "stage_id":  "civ_07",
+                          "type":  "short_answer",
+                          "prompt":  "将来の世代も豊かに暮らせるよう、環境と経済を両立させる発展を何という？",
+                          "answer":  "持続可能な開発",
+                          "accepted_answers":  [
+                                                   "持続可能な開発",
+                                                   "持続可能な発展",
+                                                   "サステナブル開発"
+                                               ],
+                          "explanation":  "SDGsと関係します。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "環境",
+                                       "SDGs"
+                                   ]
+                      },
+                      {
+                          "id":  "civ044",
+                          "stage_id":  "civ_07",
+                          "type":  "short_answer",
+                          "prompt":  "持続可能な開発目標の略称は？",
+                          "answer":  "SDGs",
+                          "accepted_answers":  [
+                                                   "SDGs",
+                                                   "エスディージーズ"
+                                               ],
+                          "explanation":  "2030年までの国際目標です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "SDGs"
+                                   ]
+                      },
+                      {
+                          "id":  "civ045",
+                          "stage_id":  "civ_07",
+                          "type":  "short_answer",
+                          "prompt":  "国境をこえて人・物・情報・お金の動きが活発になることを何という？",
+                          "answer":  "グローバル化",
+                          "accepted_answers":  [
+                                                   "グローバル化",
+                                                   "グローバリゼーション"
+                                               ],
+                          "explanation":  "現代社会の大きな特徴です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "国際社会"
+                                   ]
+                      }
+                  ]
+}

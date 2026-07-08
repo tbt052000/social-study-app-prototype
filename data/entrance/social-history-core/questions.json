@@ -1,0 +1,1040 @@
+﻿{
+    "schema_version":  "0.2",
+    "title":  "高校受験 社会 歴史 全範囲 基礎",
+    "generated_at":  "2026-07-09",
+    "target":  {
+                   "student":  "学習者",
+                   "grade":  "中学全範囲",
+                   "subject":  "社会",
+                   "field":  "歴史",
+                   "purpose":  "高校受験対策"
+               },
+    "learning_settings":  {
+                              "daily_goal_questions":  10,
+                              "answer_modes":  [
+                                                   "text",
+                                                   "voice"
+                                               ],
+                              "grading_mode":  "show_answer_then_self_grade",
+                              "notification_rule":  "last_learning_finished_at_plus_24_hours"
+                          },
+    "stages":  [
+                   {
+                       "id":  "jh_hist_01",
+                       "name":  "古代文明と日本の始まり",
+                       "order":  1,
+                       "goal":  "四大文明、縄文・弥生・古墳を押さえる"
+                   },
+                   {
+                       "id":  "jh_hist_02",
+                       "name":  "飛鳥・奈良・平安",
+                       "order":  2,
+                       "goal":  "律令国家、仏教、摂関政治、武士の登場を押さえる"
+                   },
+                   {
+                       "id":  "jh_hist_03",
+                       "name":  "鎌倉・室町",
+                       "order":  3,
+                       "goal":  "武家政治、元寇、室町文化、応仁の乱を押さえる"
+                   },
+                   {
+                       "id":  "jh_hist_04",
+                       "name":  "安土桃山・江戸",
+                       "order":  4,
+                       "goal":  "天下統一、幕藩体制、鎖国、三大改革を押さえる"
+                   },
+                   {
+                       "id":  "jh_hist_05",
+                       "name":  "明治維新と近代化",
+                       "order":  5,
+                       "goal":  "明治維新、自由民権、憲法、条約改正を押さえる"
+                   },
+                   {
+                       "id":  "jh_hist_06",
+                       "name":  "二つの世界大戦",
+                       "order":  6,
+                       "goal":  "第一次世界大戦、大正デモクラシー、第二次世界大戦を押さえる"
+                   },
+                   {
+                       "id":  "jh_hist_07",
+                       "name":  "戦後日本と現代",
+                       "order":  7,
+                       "goal":  "占領改革、日本国憲法、高度経済成長、現代社会を押さえる"
+                   }
+               ],
+    "questions":  [
+                      {
+                          "id":  "eh001",
+                          "stage_id":  "jh_hist_01",
+                          "type":  "short_answer",
+                          "prompt":  "エジプト文明が発達した川は？",
+                          "answer":  "ナイル川",
+                          "accepted_answers":  [
+                                                   "ナイル川",
+                                                   "ナイル"
+                                               ],
+                          "explanation":  "エジプト文明はナイル川流域で発達しました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "古代文明"
+                                   ]
+                      },
+                      {
+                          "id":  "eh002",
+                          "stage_id":  "jh_hist_01",
+                          "type":  "short_answer",
+                          "prompt":  "メソポタミア文明が発達した、チグリス川とユーフラテス川の間の地域は？",
+                          "answer":  "メソポタミア",
+                          "accepted_answers":  [
+                                                   "メソポタミア"
+                                               ],
+                          "explanation":  "メソポタミアは川の間の土地という意味です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "古代文明"
+                                   ]
+                      },
+                      {
+                          "id":  "eh003",
+                          "stage_id":  "jh_hist_01",
+                          "type":  "short_answer",
+                          "prompt":  "中国文明で、殷の時代に使われた漢字のもとになった文字は？",
+                          "answer":  "甲骨文字",
+                          "accepted_answers":  [
+                                                   "甲骨文字",
+                                                   "こうこつ文字"
+                                               ],
+                          "explanation":  "亀の甲羅や獣の骨に刻まれました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "古代文明",
+                                       "中国"
+                                   ]
+                      },
+                      {
+                          "id":  "eh004",
+                          "stage_id":  "jh_hist_01",
+                          "type":  "short_answer",
+                          "prompt":  "縄文時代に使われた、表面に縄目の文様がある土器は？",
+                          "answer":  "縄文土器",
+                          "accepted_answers":  [
+                                                   "縄文土器",
+                                                   "じょうもん土器"
+                                               ],
+                          "explanation":  "縄文時代の名前の由来にもなっています。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "縄文"
+                                   ]
+                      },
+                      {
+                          "id":  "eh005",
+                          "stage_id":  "jh_hist_01",
+                          "type":  "short_answer",
+                          "prompt":  "弥生時代に大きく広まった米作りを何という？",
+                          "answer":  "稲作",
+                          "accepted_answers":  [
+                                                   "稲作",
+                                                   "水田稲作",
+                                                   "米作り"
+                                               ],
+                          "explanation":  "弥生時代には水田稲作が広まりました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "弥生"
+                                   ]
+                      },
+                      {
+                          "id":  "eh006",
+                          "stage_id":  "jh_hist_01",
+                          "type":  "short_answer",
+                          "prompt":  "邪馬台国の女王として中国の魏に使いを送った人物は？",
+                          "answer":  "卑弥呼",
+                          "accepted_answers":  [
+                                                   "卑弥呼",
+                                                   "ひみこ"
+                                               ],
+                          "explanation":  "魏志倭人伝に記録があります。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "邪馬台国"
+                                   ]
+                      },
+                      {
+                          "id":  "eh007",
+                          "stage_id":  "jh_hist_01",
+                          "type":  "short_answer",
+                          "prompt":  "古墳時代に各地の豪族をまとめた政治勢力は？",
+                          "answer":  "大和政権",
+                          "accepted_answers":  [
+                                                   "大和政権",
+                                                   "ヤマト政権",
+                                                   "大和朝廷"
+                                               ],
+                          "explanation":  "近畿地方を中心に力を強めました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "古墳"
+                                   ]
+                      },
+                      {
+                          "id":  "eh008",
+                          "stage_id":  "jh_hist_02",
+                          "type":  "short_answer",
+                          "prompt":  "593年に推古天皇の摂政となった人物は？",
+                          "answer":  "聖徳太子",
+                          "accepted_answers":  [
+                                                   "聖徳太子",
+                                                   "厩戸皇子"
+                                               ],
+                          "explanation":  "冠位十二階や十七条の憲法などで知られます。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "飛鳥"
+                                   ]
+                      },
+                      {
+                          "id":  "eh009",
+                          "stage_id":  "jh_hist_02",
+                          "type":  "short_answer",
+                          "prompt":  "聖徳太子が中国に送った使節は？",
+                          "answer":  "遣隋使",
+                          "accepted_answers":  [
+                                                   "遣隋使",
+                                                   "けんずいし"
+                                               ],
+                          "explanation":  "隋の制度や文化を学ぶために派遣されました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "飛鳥",
+                                       "外交"
+                                   ]
+                      },
+                      {
+                          "id":  "eh010",
+                          "stage_id":  "jh_hist_02",
+                          "type":  "short_answer",
+                          "prompt":  "645年に中大兄皇子と中臣鎌足が始めた政治改革は？",
+                          "answer":  "大化の改新",
+                          "accepted_answers":  [
+                                                   "大化の改新",
+                                                   "たいかの改新"
+                                               ],
+                          "explanation":  "公地公民など中央集権化を進めました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "飛鳥"
+                                   ]
+                      },
+                      {
+                          "id":  "eh011",
+                          "stage_id":  "jh_hist_02",
+                          "type":  "short_answer",
+                          "prompt":  "701年に制定された律令は？",
+                          "answer":  "大宝律令",
+                          "accepted_answers":  [
+                                                   "大宝律令",
+                                                   "たいほう律令"
+                                               ],
+                          "explanation":  "律令国家の仕組みが整えられました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "律令"
+                                   ]
+                      },
+                      {
+                          "id":  "eh012",
+                          "stage_id":  "jh_hist_02",
+                          "type":  "short_answer",
+                          "prompt":  "710年に移された奈良の都は？",
+                          "answer":  "平城京",
+                          "accepted_answers":  [
+                                                   "平城京",
+                                                   "へいじょうきょう"
+                                               ],
+                          "explanation":  "奈良時代の都です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "奈良"
+                                   ]
+                      },
+                      {
+                          "id":  "eh013",
+                          "stage_id":  "jh_hist_02",
+                          "type":  "short_answer",
+                          "prompt":  "743年、開墾した土地の私有を認めた法は？",
+                          "answer":  "墾田永年私財法",
+                          "accepted_answers":  [
+                                                   "墾田永年私財法",
+                                                   "こんでん永年私財法"
+                                               ],
+                          "explanation":  "荘園が広がるきっかけになりました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "奈良",
+                                       "土地制度"
+                                   ]
+                      },
+                      {
+                          "id":  "eh014",
+                          "stage_id":  "jh_hist_02",
+                          "type":  "short_answer",
+                          "prompt":  "794年に移された京都の都は？",
+                          "answer":  "平安京",
+                          "accepted_answers":  [
+                                                   "平安京",
+                                                   "へいあんきょう"
+                                               ],
+                          "explanation":  "平安時代の始まりです。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "平安"
+                                   ]
+                      },
+                      {
+                          "id":  "eh015",
+                          "stage_id":  "jh_hist_02",
+                          "type":  "short_answer",
+                          "prompt":  "平安時代に藤原氏が行った、摂政や関白として政治を行う政治は？",
+                          "answer":  "摂関政治",
+                          "accepted_answers":  [
+                                                   "摂関政治",
+                                                   "せっかん政治"
+                                               ],
+                          "explanation":  "藤原道長・頼通のころに栄えました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "平安"
+                                   ]
+                      },
+                      {
+                          "id":  "eh016",
+                          "stage_id":  "jh_hist_03",
+                          "type":  "short_answer",
+                          "prompt":  "1185年ごろに始まり、源頼朝が開いた武家政権は？",
+                          "answer":  "鎌倉幕府",
+                          "accepted_answers":  [
+                                                   "鎌倉幕府",
+                                                   "かまくら幕府"
+                                               ],
+                          "explanation":  "源頼朝が征夷大将軍となり、武家政治が始まりました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "鎌倉"
+                                   ]
+                      },
+                      {
+                          "id":  "eh017",
+                          "stage_id":  "jh_hist_03",
+                          "type":  "short_answer",
+                          "prompt":  "鎌倉幕府で将軍を助けて政治を行った役職は？",
+                          "answer":  "執権",
+                          "accepted_answers":  [
+                                                   "執権",
+                                                   "しっけん"
+                                               ],
+                          "explanation":  "北条氏が執権として実権を握りました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "鎌倉"
+                                   ]
+                      },
+                      {
+                          "id":  "eh018",
+                          "stage_id":  "jh_hist_03",
+                          "type":  "short_answer",
+                          "prompt":  "1232年、北条泰時が制定した武士の法律は？",
+                          "answer":  "御成敗式目",
+                          "accepted_answers":  [
+                                                   "御成敗式目",
+                                                   "ごせいばい式目",
+                                                   "貞永式目"
+                                               ],
+                          "explanation":  "武士の慣習をもとにした法律です。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "鎌倉"
+                                   ]
+                      },
+                      {
+                          "id":  "eh019",
+                          "stage_id":  "jh_hist_03",
+                          "type":  "short_answer",
+                          "prompt":  "13世紀にモンゴル帝国が日本へ攻めてきた出来事を何という？",
+                          "answer":  "元寇",
+                          "accepted_answers":  [
+                                                   "元寇",
+                                                   "蒙古襲来",
+                                                   "げんこう"
+                                               ],
+                          "explanation":  "文永の役と弘安の役がありました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "鎌倉",
+                                       "元寇"
+                                   ]
+                      },
+                      {
+                          "id":  "eh020",
+                          "stage_id":  "jh_hist_03",
+                          "type":  "short_answer",
+                          "prompt":  "1338年、足利尊氏が開いた幕府は？",
+                          "answer":  "室町幕府",
+                          "accepted_answers":  [
+                                                   "室町幕府",
+                                                   "むろまち幕府"
+                                               ],
+                          "explanation":  "京都の室町に幕府が置かれました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "室町"
+                                   ]
+                      },
+                      {
+                          "id":  "eh021",
+                          "stage_id":  "jh_hist_03",
+                          "type":  "short_answer",
+                          "prompt":  "足利義満が中国の明と行った貿易は？",
+                          "answer":  "勘合貿易",
+                          "accepted_answers":  [
+                                                   "勘合貿易",
+                                                   "日明貿易"
+                                               ],
+                          "explanation":  "倭寇と区別するために勘合が使われました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "室町",
+                                       "貿易"
+                                   ]
+                      },
+                      {
+                          "id":  "eh022",
+                          "stage_id":  "jh_hist_03",
+                          "type":  "short_answer",
+                          "prompt":  "1467年に始まり、戦国時代のきっかけとなった争いは？",
+                          "answer":  "応仁の乱",
+                          "accepted_answers":  [
+                                                   "応仁の乱",
+                                                   "おうにんの乱"
+                                               ],
+                          "explanation":  "京都を中心に長く続いた内乱です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "室町",
+                                       "戦国"
+                                   ]
+                      },
+                      {
+                          "id":  "eh023",
+                          "stage_id":  "jh_hist_04",
+                          "type":  "short_answer",
+                          "prompt":  "織田信長が今川義元を破った1560年の戦いは？",
+                          "answer":  "桶狭間の戦い",
+                          "accepted_answers":  [
+                                                   "桶狭間の戦い",
+                                                   "おけはざまの戦い"
+                                               ],
+                          "explanation":  "信長が勢力を広げるきっかけになりました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "安土桃山"
+                                   ]
+                      },
+                      {
+                          "id":  "eh024",
+                          "stage_id":  "jh_hist_04",
+                          "type":  "short_answer",
+                          "prompt":  "豊臣秀吉が全国の田畑を調べた政策は？",
+                          "answer":  "太閤検地",
+                          "accepted_answers":  [
+                                                   "太閤検地",
+                                                   "たいこう検地"
+                                               ],
+                          "explanation":  "石高で土地の生産力を把握しました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "豊臣秀吉"
+                                   ]
+                      },
+                      {
+                          "id":  "eh025",
+                          "stage_id":  "jh_hist_04",
+                          "type":  "short_answer",
+                          "prompt":  "豊臣秀吉が農民から武器を取り上げた政策は？",
+                          "answer":  "刀狩",
+                          "accepted_answers":  [
+                                                   "刀狩",
+                                                   "刀狩り",
+                                                   "かたながり"
+                                               ],
+                          "explanation":  "兵農分離を進めました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "豊臣秀吉"
+                                   ]
+                      },
+                      {
+                          "id":  "eh026",
+                          "stage_id":  "jh_hist_04",
+                          "type":  "short_answer",
+                          "prompt":  "1600年、徳川家康が石田三成らを破った戦いは？",
+                          "answer":  "関ヶ原の戦い",
+                          "accepted_answers":  [
+                                                   "関ヶ原の戦い",
+                                                   "せきがはらの戦い"
+                                               ],
+                          "explanation":  "江戸幕府成立につながりました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "江戸"
+                                   ]
+                      },
+                      {
+                          "id":  "eh027",
+                          "stage_id":  "jh_hist_04",
+                          "type":  "short_answer",
+                          "prompt":  "1603年、徳川家康が開いた幕府は？",
+                          "answer":  "江戸幕府",
+                          "accepted_answers":  [
+                                                   "江戸幕府",
+                                                   "えど幕府"
+                                               ],
+                          "explanation":  "約260年続く江戸時代が始まりました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "江戸"
+                                   ]
+                      },
+                      {
+                          "id":  "eh028",
+                          "stage_id":  "jh_hist_04",
+                          "type":  "short_answer",
+                          "prompt":  "大名に1年おきに江戸と領地を往復させた制度は？",
+                          "answer":  "参勤交代",
+                          "accepted_answers":  [
+                                                   "参勤交代",
+                                                   "さんきん交代"
+                                               ],
+                          "explanation":  "大名を統制するための制度です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "江戸"
+                                   ]
+                      },
+                      {
+                          "id":  "eh029",
+                          "stage_id":  "jh_hist_04",
+                          "type":  "short_answer",
+                          "prompt":  "江戸幕府が貿易を制限し、キリスト教を禁止した対外政策は？",
+                          "answer":  "鎖国",
+                          "accepted_answers":  [
+                                                   "鎖国",
+                                                   "さこく"
+                                               ],
+                          "explanation":  "長崎の出島などで限られた貿易が行われました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "江戸",
+                                       "外交"
+                                   ]
+                      },
+                      {
+                          "id":  "eh030",
+                          "stage_id":  "jh_hist_04",
+                          "type":  "short_answer",
+                          "prompt":  "徳川吉宗が行った江戸時代の政治改革は？",
+                          "answer":  "享保の改革",
+                          "accepted_answers":  [
+                                                   "享保の改革",
+                                                   "きょうほうの改革"
+                                               ],
+                          "explanation":  "公事方御定書や上米の制などが行われました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "江戸",
+                                       "改革"
+                                   ]
+                      },
+                      {
+                          "id":  "eh031",
+                          "stage_id":  "jh_hist_05",
+                          "type":  "short_answer",
+                          "prompt":  "1853年、浦賀に来航して開国を求めたアメリカ人は？",
+                          "answer":  "ペリー",
+                          "accepted_answers":  [
+                                                   "ペリー"
+                                               ],
+                          "explanation":  "黒船で来航しました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "開国"
+                                   ]
+                      },
+                      {
+                          "id":  "eh032",
+                          "stage_id":  "jh_hist_05",
+                          "type":  "short_answer",
+                          "prompt":  "1854年、日本がアメリカと結んだ条約は？",
+                          "answer":  "日米和親条約",
+                          "accepted_answers":  [
+                                                   "日米和親条約",
+                                                   "にちべい和親条約"
+                                               ],
+                          "explanation":  "下田・函館を開港しました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "開国"
+                                   ]
+                      },
+                      {
+                          "id":  "eh033",
+                          "stage_id":  "jh_hist_05",
+                          "type":  "short_answer",
+                          "prompt":  "1867年、徳川慶喜が政権を朝廷に返したことを何という？",
+                          "answer":  "大政奉還",
+                          "accepted_answers":  [
+                                                   "大政奉還",
+                                                   "たいせい奉還"
+                                               ],
+                          "explanation":  "江戸幕府の終わりにつながりました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "明治維新"
+                                   ]
+                      },
+                      {
+                          "id":  "eh034",
+                          "stage_id":  "jh_hist_05",
+                          "type":  "short_answer",
+                          "prompt":  "明治政府が全国の土地と人民を政府に返させた政策は？",
+                          "answer":  "版籍奉還",
+                          "accepted_answers":  [
+                                                   "版籍奉還",
+                                                   "はんせき奉還"
+                                               ],
+                          "explanation":  "中央集権化を進める政策です。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "明治維新"
+                                   ]
+                      },
+                      {
+                          "id":  "eh035",
+                          "stage_id":  "jh_hist_05",
+                          "type":  "short_answer",
+                          "prompt":  "明治政府が藩を廃止して府県を置いた政策は？",
+                          "answer":  "廃藩置県",
+                          "accepted_answers":  [
+                                                   "廃藩置県",
+                                                   "はいはん置県"
+                                               ],
+                          "explanation":  "1871年に行われました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "明治維新"
+                                   ]
+                      },
+                      {
+                          "id":  "eh036",
+                          "stage_id":  "jh_hist_05",
+                          "type":  "short_answer",
+                          "prompt":  "1873年、満20歳以上の男子に兵役を義務づけた制度は？",
+                          "answer":  "徴兵令",
+                          "accepted_answers":  [
+                                                   "徴兵令",
+                                                   "ちょうへい令"
+                                               ],
+                          "explanation":  "近代的な軍隊を作るための制度です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "明治維新"
+                                   ]
+                      },
+                      {
+                          "id":  "eh037",
+                          "stage_id":  "jh_hist_05",
+                          "type":  "short_answer",
+                          "prompt":  "1873年、土地所有者に地価の3%を現金で納めさせた改革は？",
+                          "answer":  "地租改正",
+                          "accepted_answers":  [
+                                                   "地租改正",
+                                                   "ちそ改正"
+                                               ],
+                          "explanation":  "政府の安定した財源になりました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "明治維新"
+                                   ]
+                      },
+                      {
+                          "id":  "eh038",
+                          "stage_id":  "jh_hist_05",
+                          "type":  "short_answer",
+                          "prompt":  "板垣退助らが国会開設を求めた運動は？",
+                          "answer":  "自由民権運動",
+                          "accepted_answers":  [
+                                                   "自由民権運動",
+                                                   "じゆう民権運動"
+                                               ],
+                          "explanation":  "憲法制定や国会開設を求めました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "自由民権"
+                                   ]
+                      },
+                      {
+                          "id":  "eh039",
+                          "stage_id":  "jh_hist_05",
+                          "type":  "short_answer",
+                          "prompt":  "1889年に発布された日本初の近代憲法は？",
+                          "answer":  "大日本帝国憲法",
+                          "accepted_answers":  [
+                                                   "大日本帝国憲法",
+                                                   "明治憲法"
+                                               ],
+                          "explanation":  "天皇主権の憲法です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "憲法"
+                                   ]
+                      },
+                      {
+                          "id":  "eh040",
+                          "stage_id":  "jh_hist_05",
+                          "type":  "short_answer",
+                          "prompt":  "1890年に初めて開かれた議会は？",
+                          "answer":  "帝国議会",
+                          "accepted_answers":  [
+                                                   "帝国議会",
+                                                   "ていこく議会"
+                                               ],
+                          "explanation":  "大日本帝国憲法に基づいて開かれました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "憲法"
+                                   ]
+                      },
+                      {
+                          "id":  "eh041",
+                          "stage_id":  "jh_hist_06",
+                          "type":  "short_answer",
+                          "prompt":  "1914年、第一次世界大戦のきっかけとなった事件は？",
+                          "answer":  "サラエボ事件",
+                          "accepted_answers":  [
+                                                   "サラエボ事件",
+                                                   "サライェボ事件"
+                                               ],
+                          "explanation":  "オーストリア皇太子夫妻が暗殺されました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "第一次世界大戦"
+                                   ]
+                      },
+                      {
+                          "id":  "eh042",
+                          "stage_id":  "jh_hist_06",
+                          "type":  "short_answer",
+                          "prompt":  "第一次世界大戦後の1919年に結ばれた講和条約は？",
+                          "answer":  "ベルサイユ条約",
+                          "accepted_answers":  [
+                                                   "ベルサイユ条約",
+                                                   "ヴェルサイユ条約"
+                                               ],
+                          "explanation":  "ドイツに厳しい条件が課されました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "第一次世界大戦"
+                                   ]
+                      },
+                      {
+                          "id":  "eh043",
+                          "stage_id":  "jh_hist_06",
+                          "type":  "short_answer",
+                          "prompt":  "1920年に発足した世界平和を目的とする国際組織は？",
+                          "answer":  "国際連盟",
+                          "accepted_answers":  [
+                                                   "国際連盟",
+                                                   "こくさい連盟"
+                                               ],
+                          "explanation":  "本部はジュネーブに置かれました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "国際協調"
+                                   ]
+                      },
+                      {
+                          "id":  "eh044",
+                          "stage_id":  "jh_hist_06",
+                          "type":  "short_answer",
+                          "prompt":  "1918年、米価の高騰をきっかけに全国へ広がった民衆運動は？",
+                          "answer":  "米騒動",
+                          "accepted_answers":  [
+                                                   "米騒動",
+                                                   "こめ騒動"
+                                               ],
+                          "explanation":  "富山県から全国へ広がりました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "大正デモクラシー"
+                                   ]
+                      },
+                      {
+                          "id":  "eh045",
+                          "stage_id":  "jh_hist_06",
+                          "type":  "short_answer",
+                          "prompt":  "『民本主義』を唱えた人物は？",
+                          "answer":  "吉野作造",
+                          "accepted_answers":  [
+                                                   "吉野作造",
+                                                   "よしの作造"
+                                               ],
+                          "explanation":  "大正デモクラシーを代表する思想家です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "大正デモクラシー"
+                                   ]
+                      },
+                      {
+                          "id":  "eh046",
+                          "stage_id":  "jh_hist_06",
+                          "type":  "short_answer",
+                          "prompt":  "1925年に成立し、満25歳以上の男子に選挙権を認めた法律は？",
+                          "answer":  "普通選挙法",
+                          "accepted_answers":  [
+                                                   "普通選挙法",
+                                                   "ふつう選挙法"
+                                               ],
+                          "explanation":  "同じ年に治安維持法も成立しました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "選挙"
+                                   ]
+                      },
+                      {
+                          "id":  "eh047",
+                          "stage_id":  "jh_hist_06",
+                          "type":  "short_answer",
+                          "prompt":  "1929年にアメリカから始まり、世界へ広がった経済危機は？",
+                          "answer":  "世界恐慌",
+                          "accepted_answers":  [
+                                                   "世界恐慌",
+                                                   "せかい恐慌"
+                                               ],
+                          "explanation":  "ニューヨーク株式市場の株価大暴落がきっかけです。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "世界恐慌"
+                                   ]
+                      },
+                      {
+                          "id":  "eh048",
+                          "stage_id":  "jh_hist_06",
+                          "type":  "short_answer",
+                          "prompt":  "1931年、関東軍が南満州鉄道を爆破したことをきっかけに起きた事件は？",
+                          "answer":  "満州事変",
+                          "accepted_answers":  [
+                                                   "満州事変",
+                                                   "まんしゅう事変"
+                                               ],
+                          "explanation":  "日本の中国侵略が本格化しました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "昭和"
+                                   ]
+                      },
+                      {
+                          "id":  "eh049",
+                          "stage_id":  "jh_hist_06",
+                          "type":  "short_answer",
+                          "prompt":  "1937年、盧溝橋事件をきっかけに始まった戦争は？",
+                          "answer":  "日中戦争",
+                          "accepted_answers":  [
+                                                   "日中戦争",
+                                                   "にっちゅう戦争"
+                                               ],
+                          "explanation":  "戦争は中国全体へ拡大しました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "昭和"
+                                   ]
+                      },
+                      {
+                          "id":  "eh050",
+                          "stage_id":  "jh_hist_06",
+                          "type":  "short_answer",
+                          "prompt":  "1941年、日本がアメリカ・イギリスに対して始めた戦争は？",
+                          "answer":  "太平洋戦争",
+                          "accepted_answers":  [
+                                                   "太平洋戦争",
+                                                   "たいへいよう戦争"
+                                               ],
+                          "explanation":  "真珠湾攻撃などから始まりました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "第二次世界大戦"
+                                   ]
+                      },
+                      {
+                          "id":  "eh051",
+                          "stage_id":  "jh_hist_07",
+                          "type":  "short_answer",
+                          "prompt":  "1945年、日本が受け入れて降伏した宣言は？",
+                          "answer":  "ポツダム宣言",
+                          "accepted_answers":  [
+                                                   "ポツダム宣言",
+                                                   "ぽつだむ宣言"
+                                               ],
+                          "explanation":  "日本はこれを受け入れて降伏しました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "戦後"
+                                   ]
+                      },
+                      {
+                          "id":  "eh052",
+                          "stage_id":  "jh_hist_07",
+                          "type":  "short_answer",
+                          "prompt":  "戦後日本を占領した連合国軍最高司令官総司令部の略称は？",
+                          "answer":  "GHQ",
+                          "accepted_answers":  [
+                                                   "GHQ",
+                                                   "ジーエイチキュー"
+                                               ],
+                          "explanation":  "日本の民主化改革を進めました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "戦後"
+                                   ]
+                      },
+                      {
+                          "id":  "eh053",
+                          "stage_id":  "jh_hist_07",
+                          "type":  "short_answer",
+                          "prompt":  "1946年に公布され、1947年に施行された現在の憲法は？",
+                          "answer":  "日本国憲法",
+                          "accepted_answers":  [
+                                                   "日本国憲法",
+                                                   "にほんこく憲法"
+                                               ],
+                          "explanation":  "国民主権・基本的人権の尊重・平和主義が三原則です。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "憲法"
+                                   ]
+                      },
+                      {
+                          "id":  "eh054",
+                          "stage_id":  "jh_hist_07",
+                          "type":  "short_answer",
+                          "prompt":  "日本国憲法の三原則のうち、戦争放棄と関係するものは？",
+                          "answer":  "平和主義",
+                          "accepted_answers":  [
+                                                   "平和主義",
+                                                   "へいわ主義"
+                                               ],
+                          "explanation":  "憲法9条と関係します。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "憲法"
+                                   ]
+                      },
+                      {
+                          "id":  "eh055",
+                          "stage_id":  "jh_hist_07",
+                          "type":  "short_answer",
+                          "prompt":  "1951年、日本が連合国と結んで独立を回復した条約は？",
+                          "answer":  "サンフランシスコ平和条約",
+                          "accepted_answers":  [
+                                                   "サンフランシスコ平和条約",
+                                                   "サンフランシスコ講和条約"
+                                               ],
+                          "explanation":  "1952年に日本は主権を回復しました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "戦後外交"
+                                   ]
+                      },
+                      {
+                          "id":  "eh056",
+                          "stage_id":  "jh_hist_07",
+                          "type":  "short_answer",
+                          "prompt":  "1951年、日本がアメリカと結んだ安全保障に関する条約は？",
+                          "answer":  "日米安全保障条約",
+                          "accepted_answers":  [
+                                                   "日米安全保障条約",
+                                                   "日米安保条約"
+                                               ],
+                          "explanation":  "日本の安全保障体制の基礎になりました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "戦後外交"
+                                   ]
+                      },
+                      {
+                          "id":  "eh057",
+                          "stage_id":  "jh_hist_07",
+                          "type":  "short_answer",
+                          "prompt":  "1956年、日本が加盟した国際組織は？",
+                          "answer":  "国際連合",
+                          "accepted_answers":  [
+                                                   "国際連合",
+                                                   "国連",
+                                                   "こくれん"
+                                               ],
+                          "explanation":  "日本は国際社会に復帰していきました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "戦後外交"
+                                   ]
+                      },
+                      {
+                          "id":  "eh058",
+                          "stage_id":  "jh_hist_07",
+                          "type":  "short_answer",
+                          "prompt":  "1950年に始まり、日本経済の復興を早めた戦争は？",
+                          "answer":  "朝鮮戦争",
+                          "accepted_answers":  [
+                                                   "朝鮮戦争",
+                                                   "ちょうせん戦争"
+                                               ],
+                          "explanation":  "特需により日本経済が回復しました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "戦後"
+                                   ]
+                      },
+                      {
+                          "id":  "eh059",
+                          "stage_id":  "jh_hist_07",
+                          "type":  "short_answer",
+                          "prompt":  "1955年ごろから1973年ごろまで続いた日本経済の大きな成長を何という？",
+                          "answer":  "高度経済成長",
+                          "accepted_answers":  [
+                                                   "高度経済成長",
+                                                   "こうど経済成長"
+                                               ],
+                          "explanation":  "生活水準が大きく向上しました。",
+                          "difficulty":  "basic",
+                          "tags":  [
+                                       "高度経済成長"
+                                   ]
+                      },
+                      {
+                          "id":  "eh060",
+                          "stage_id":  "jh_hist_07",
+                          "type":  "short_answer",
+                          "prompt":  "1973年、中東戦争をきっかけに起こり、日本経済にも影響した出来事は？",
+                          "answer":  "石油危機",
+                          "accepted_answers":  [
+                                                   "石油危機",
+                                                   "オイルショック",
+                                                   "石油ショック"
+                                               ],
+                          "explanation":  "高度経済成長が終わるきっかけの一つになりました。",
+                          "difficulty":  "standard",
+                          "tags":  [
+                                       "現代"
+                                   ]
+                      }
+                  ]
+}
