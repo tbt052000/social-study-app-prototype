@@ -64,6 +64,7 @@ button:disabled {
 .mode-panel,
 .stage-panel,
 .test-builder,
+.loop-panel,
 .study-panel,
 .action-panel,
 .log-panel {
@@ -134,7 +135,7 @@ h2 {
 
 .status-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 8px;
 }
 
@@ -142,6 +143,7 @@ h2 {
 .stage-panel,
 .mode-panel,
 .test-builder,
+.loop-panel,
 .study-panel,
 .settings-strip,
 .action-panel,
@@ -264,6 +266,43 @@ textarea {
 .test-builder {
   display: grid;
   gap: 12px;
+}
+
+.loop-panel {
+  display: grid;
+  gap: 12px;
+  padding: 14px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  margin-bottom: 12px;
+}
+
+.loop-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.loop-grid > div {
+  display: grid;
+  gap: 4px;
+  min-height: 74px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fffdf9;
+}
+
+.loop-grid strong {
+  font-size: 0.92rem;
+}
+
+.loop-grid span {
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.45;
 }
 
 .test-builder.hidden {
@@ -442,6 +481,26 @@ textarea {
   border: 1px solid #c6d9ca;
 }
 
+.solution-box {
+  display: grid;
+  gap: 6px;
+  padding: 10px;
+  border: 1px solid #d9d0bd;
+  border-radius: 8px;
+  background: #fffaf0;
+}
+
+.solution-box ol {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding-left: 1.35rem;
+}
+
+.solution-box li {
+  line-height: 1.5;
+}
+
 .hidden {
   display: none;
 }
@@ -519,7 +578,7 @@ textarea {
   }
 
   .status-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .metric {
@@ -532,7 +591,8 @@ textarea {
 
   .settings-strip,
   .mode-panel,
-  .action-panel {
+  .action-panel,
+  .loop-grid {
     grid-template-columns: 1fr;
   }
 

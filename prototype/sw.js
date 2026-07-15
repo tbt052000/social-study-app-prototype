@@ -1,4 +1,4 @@
-const CACHE_NAME = "social-study-prototype-v5";
+const CACHE_NAME = "entrance-study-prototype-v8";
 const ASSETS = [
   "./",
   "./index.html",
@@ -13,6 +13,8 @@ const ASSETS = [
   "../data/entrance/social-history-core/questions.json",
   "../data/entrance/social-geography-core/questions.json",
   "../data/entrance/social-civics-core/questions.json",
+  "../data/entrance/social-hensachi60/questions.json",
+  "../data/entrance/science-hensachi60/questions.json",
 ];
 
 self.addEventListener("install", (event) => {

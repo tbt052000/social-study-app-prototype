@@ -1,0 +1,3294 @@
+{
+  "schema_version": "0.3",
+  "title": "高校受験 理科 偏差値60完成パック",
+  "generated_at": "2026-07-11",
+  "target": {
+    "student": "長女",
+    "grade": "中学全範囲",
+    "subject": "理科",
+    "field": "全分野",
+    "purpose": "偏差値60前後の高校入試で標準問題を取り切る"
+  },
+  "learning_settings": {
+    "daily_goal_questions": 10,
+    "answer_modes": [
+      "text",
+      "voice"
+    ],
+    "grading_mode": "show_answer_then_self_grade",
+    "notification_rule": "last_learning_finished_at_plus_24_hours",
+    "weekly_spiral_rule": "6〜8日前に解いた問題と同じ単元・同じタグの類題を優先",
+    "monthly_exam_rule": "月1回20問。80%以上で昇級、60%未満で降級",
+    "quality_gate": "偏差値60向けに、知識暗記だけでなく計算・実験理由・グラフ読解・記述理由を含める",
+    "minimum_bank_size": 196
+  },
+  "stages": [
+    {
+      "id": "sci_bio_01",
+      "name": "生物1 細胞・植物",
+      "order": 1,
+      "goal": "細胞、光合成、蒸散、植物分類を説明できる"
+    },
+    {
+      "id": "sci_bio_02",
+      "name": "生物2 動物・人体・遺伝",
+      "order": 2,
+      "goal": "消化、血液循環、神経、遺伝を理由つきで答える"
+    },
+    {
+      "id": "sci_chem_01",
+      "name": "化学1 物質・気体・水溶液",
+      "order": 3,
+      "goal": "密度、気体、溶解度、状態変化を使い分ける"
+    },
+    {
+      "id": "sci_chem_02",
+      "name": "化学2 化学変化・イオン",
+      "order": 4,
+      "goal": "質量保存、酸化還元、電池、酸アルカリを押さえる"
+    },
+    {
+      "id": "sci_phys_01",
+      "name": "物理1 光・音・力",
+      "order": 5,
+      "goal": "作図・比例関係・力のつり合いを処理する"
+    },
+    {
+      "id": "sci_phys_02",
+      "name": "物理2 電流・仕事・エネルギー",
+      "order": 6,
+      "goal": "オームの法則、電力、仕事、エネルギー変換を計算する"
+    },
+    {
+      "id": "sci_earth_01",
+      "name": "地学1 大地・地震",
+      "order": 7,
+      "goal": "地層、火山、地震波、プレートを読み取る"
+    },
+    {
+      "id": "sci_earth_02",
+      "name": "地学2 天気・天体",
+      "order": 8,
+      "goal": "前線、湿度、天体の見え方を図と計算で解く"
+    }
+  ],
+  "questions": [
+    {
+      "id": "sc001",
+      "stage_id": "sci_bio_01",
+      "type": "short_answer",
+      "prompt": "植物細胞にあり、動物細胞には基本的にない、光合成を行うつくりは？",
+      "answer": "葉緑体",
+      "accepted_answers": [
+        "葉緑体"
+      ],
+      "explanation": "葉緑体では光を使って二酸化炭素と水からデンプンなどをつくります。",
+      "difficulty": "basic",
+      "tags": [
+        "細胞",
+        "植物"
+      ]
+    },
+    {
+      "id": "sc002",
+      "stage_id": "sci_bio_01",
+      "type": "short_answer",
+      "prompt": "細胞の中で、遺伝に関係する染色体を含む丸い部分は？",
+      "answer": "核",
+      "accepted_answers": [
+        "核"
+      ],
+      "explanation": "核には染色体があり、生命活動を調節します。",
+      "difficulty": "basic",
+      "tags": [
+        "細胞"
+      ]
+    },
+    {
+      "id": "sc003",
+      "stage_id": "sci_bio_01",
+      "type": "short_answer",
+      "prompt": "光合成で主に吸収される気体は？",
+      "answer": "二酸化炭素",
+      "accepted_answers": [
+        "二酸化炭素",
+        "CO2"
+      ],
+      "explanation": "光合成では二酸化炭素を取り入れ、酸素を放出します。",
+      "difficulty": "basic",
+      "tags": [
+        "光合成",
+        "気体"
+      ]
+    },
+    {
+      "id": "sc004",
+      "stage_id": "sci_bio_01",
+      "type": "short_answer",
+      "prompt": "光合成でつくられたデンプンを調べる薬品は？",
+      "answer": "ヨウ素液",
+      "accepted_answers": [
+        "ヨウ素液",
+        "ヨウ素溶液"
+      ],
+      "explanation": "デンプンがあると青紫色に変化します。",
+      "difficulty": "basic",
+      "tags": [
+        "光合成",
+        "実験"
+      ]
+    },
+    {
+      "id": "sc005",
+      "stage_id": "sci_bio_01",
+      "type": "short_answer",
+      "prompt": "葉から水蒸気が出ていく現象を何という？",
+      "answer": "蒸散",
+      "accepted_answers": [
+        "蒸散"
+      ],
+      "explanation": "蒸散は水の吸い上げにも関係します。",
+      "difficulty": "basic",
+      "tags": [
+        "蒸散"
+      ]
+    },
+    {
+      "id": "sc006",
+      "stage_id": "sci_bio_01",
+      "type": "short_answer",
+      "prompt": "蒸散が最も多く行われる、葉の表皮にある小さな穴は？",
+      "answer": "気孔",
+      "accepted_answers": [
+        "気孔"
+      ],
+      "explanation": "気孔は開閉して水蒸気や気体の出入りを調節します。",
+      "difficulty": "basic",
+      "tags": [
+        "蒸散",
+        "葉"
+      ]
+    },
+    {
+      "id": "sc007",
+      "stage_id": "sci_bio_01",
+      "type": "short_answer",
+      "prompt": "根で水や無機養分を吸収する、細い毛のようなつくりは？",
+      "answer": "根毛",
+      "accepted_answers": [
+        "根毛"
+      ],
+      "explanation": "根毛があることで表面積が大きくなり、吸収しやすくなります。",
+      "difficulty": "standard",
+      "tags": [
+        "植物",
+        "根"
+      ]
+    },
+    {
+      "id": "sc008",
+      "stage_id": "sci_bio_01",
+      "type": "short_answer",
+      "prompt": "維管束のうち、水や無機養分の通り道は？",
+      "answer": "道管",
+      "accepted_answers": [
+        "道管"
+      ],
+      "explanation": "道管は根から吸収した水などを上へ運びます。",
+      "difficulty": "standard",
+      "tags": [
+        "植物",
+        "維管束"
+      ]
+    },
+    {
+      "id": "sc009",
+      "stage_id": "sci_bio_01",
+      "type": "short_answer",
+      "prompt": "維管束のうち、光合成でできた養分の通り道は？",
+      "answer": "師管",
+      "accepted_answers": [
+        "師管"
+      ],
+      "explanation": "師管は葉でつくられた養分を体全体へ運びます。",
+      "difficulty": "standard",
+      "tags": [
+        "植物",
+        "維管束"
+      ]
+    },
+    {
+      "id": "sc010",
+      "stage_id": "sci_bio_01",
+      "type": "short_answer",
+      "prompt": "アブラナやエンドウのように、胚珠が子房の中にある植物のなかまは？",
+      "answer": "被子植物",
+      "accepted_answers": [
+        "被子植物"
+      ],
+      "explanation": "被子植物では受粉後、子房が果実、胚珠が種子になります。",
+      "difficulty": "standard",
+      "tags": [
+        "植物分類"
+      ]
+    },
+    {
+      "id": "sc011",
+      "stage_id": "sci_bio_01",
+      "type": "short_answer",
+      "prompt": "マツのように、胚珠がむき出しになっている植物のなかまは？",
+      "answer": "裸子植物",
+      "accepted_answers": [
+        "裸子植物"
+      ],
+      "explanation": "裸子植物には子房がなく、果実はできません。",
+      "difficulty": "standard",
+      "tags": [
+        "植物分類"
+      ]
+    },
+    {
+      "id": "sc012",
+      "stage_id": "sci_bio_01",
+      "type": "short_answer",
+      "prompt": "植物を暗い場所に一晩置いてから光合成実験を始める理由は？",
+      "answer": "葉に残っているデンプンをなくすため",
+      "accepted_answers": [
+        "デンプンをなくすため",
+        "葉のデンプンをなくすため"
+      ],
+      "explanation": "実験前のデンプンを減らし、光を当てた後にできたデンプンだけを調べます。",
+      "difficulty": "advanced",
+      "tags": [
+        "光合成",
+        "実験理由"
+      ]
+    },
+    {
+      "id": "sc013",
+      "stage_id": "sci_bio_02",
+      "type": "short_answer",
+      "prompt": "デンプンを麦芽糖に分解する、だ液に含まれる消化酵素は？",
+      "answer": "アミラーゼ",
+      "accepted_answers": [
+        "アミラーゼ"
+      ],
+      "explanation": "アミラーゼはデンプンをより小さい糖に分解します。",
+      "difficulty": "basic",
+      "tags": [
+        "消化"
+      ]
+    },
+    {
+      "id": "sc014",
+      "stage_id": "sci_bio_02",
+      "type": "short_answer",
+      "prompt": "タンパク質が最終的に分解されてできる物質は？",
+      "answer": "アミノ酸",
+      "accepted_answers": [
+        "アミノ酸"
+      ],
+      "explanation": "小腸で吸収され、体をつくる材料になります。",
+      "difficulty": "basic",
+      "tags": [
+        "消化",
+        "栄養"
+      ]
+    },
+    {
+      "id": "sc015",
+      "stage_id": "sci_bio_02",
+      "type": "short_answer",
+      "prompt": "脂肪が最終的に分解されてできる2種類の物質は？",
+      "answer": "脂肪酸とモノグリセリド",
+      "accepted_answers": [
+        "脂肪酸とモノグリセリド",
+        "脂肪酸、モノグリセリド"
+      ],
+      "explanation": "入試では脂肪酸とモノグリセリドをセットで押さえます。",
+      "difficulty": "standard",
+      "tags": [
+        "消化",
+        "栄養"
+      ]
+    },
+    {
+      "id": "sc016",
+      "stage_id": "sci_bio_02",
+      "type": "short_answer",
+      "prompt": "小腸の内側にある、養分を効率よく吸収するための小さな突起は？",
+      "answer": "柔毛",
+      "accepted_answers": [
+        "柔毛"
+      ],
+      "explanation": "柔毛によって表面積が大きくなります。",
+      "difficulty": "basic",
+      "tags": [
+        "消化",
+        "小腸"
+      ]
+    },
+    {
+      "id": "sc017",
+      "stage_id": "sci_bio_02",
+      "type": "short_answer",
+      "prompt": "肺で血液中に取り入れられる気体は？",
+      "answer": "酸素",
+      "accepted_answers": [
+        "酸素",
+        "O2"
+      ],
+      "explanation": "肺胞で酸素が血液へ、二酸化炭素が血液から外へ移動します。",
+      "difficulty": "basic",
+      "tags": [
+        "呼吸",
+        "気体"
+      ]
+    },
+    {
+      "id": "sc018",
+      "stage_id": "sci_bio_02",
+      "type": "short_answer",
+      "prompt": "全身から心臓へ戻ってきた血液が最初に入る部屋は？",
+      "answer": "右心房",
+      "accepted_answers": [
+        "右心房"
+      ],
+      "explanation": "全身→大静脈→右心房→右心室→肺へ進みます。",
+      "difficulty": "standard",
+      "tags": [
+        "血液循環"
+      ]
+    },
+    {
+      "id": "sc019",
+      "stage_id": "sci_bio_02",
+      "type": "short_answer",
+      "prompt": "心臓から肺へ向かう血管は？",
+      "answer": "肺動脈",
+      "accepted_answers": [
+        "肺動脈"
+      ],
+      "explanation": "肺動脈には二酸化炭素を多く含む静脈血が流れます。",
+      "difficulty": "standard",
+      "tags": [
+        "血液循環"
+      ]
+    },
+    {
+      "id": "sc020",
+      "stage_id": "sci_bio_02",
+      "type": "short_answer",
+      "prompt": "刺激を受け取ってから意識と関係なくすばやく起こる反応は？",
+      "answer": "反射",
+      "accepted_answers": [
+        "反射"
+      ],
+      "explanation": "熱いものに触れて手を引っこめる反応などです。",
+      "difficulty": "basic",
+      "tags": [
+        "神経"
+      ]
+    },
+    {
+      "id": "sc021",
+      "stage_id": "sci_bio_02",
+      "type": "short_answer",
+      "prompt": "親の形質が子に伝わることを何という？",
+      "answer": "遺伝",
+      "accepted_answers": [
+        "遺伝"
+      ],
+      "explanation": "遺伝子が形質のもとになります。",
+      "difficulty": "basic",
+      "tags": [
+        "遺伝"
+      ]
+    },
+    {
+      "id": "sc022",
+      "stage_id": "sci_bio_02",
+      "type": "short_answer",
+      "prompt": "減数分裂で、生殖細胞の染色体数は体細胞と比べてどうなる？",
+      "answer": "半分になる",
+      "accepted_answers": [
+        "半分",
+        "半分になる"
+      ],
+      "explanation": "受精で染色体数がもとに戻るためです。",
+      "difficulty": "standard",
+      "tags": [
+        "遺伝",
+        "細胞分裂"
+      ]
+    },
+    {
+      "id": "sc023",
+      "stage_id": "sci_bio_02",
+      "type": "short_answer",
+      "prompt": "AAとaaを交配したとき、子の遺伝子の組み合わせはすべて何になる？",
+      "answer": "Aa",
+      "accepted_answers": [
+        "Aa",
+        "Aaになる"
+      ],
+      "explanation": "Aをもつ生殖細胞とaをもつ生殖細胞が受精します。",
+      "difficulty": "advanced",
+      "tags": [
+        "遺伝",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc024",
+      "stage_id": "sci_bio_02",
+      "type": "short_answer",
+      "prompt": "有性生殖が無性生殖より子の形質に違いが出やすい理由は？",
+      "answer": "両親の遺伝子が組み合わさるため",
+      "accepted_answers": [
+        "両親の遺伝子が組み合わさるため",
+        "遺伝子の組み合わせが変わるため"
+      ],
+      "explanation": "受精により遺伝子の組み合わせが多様になります。",
+      "difficulty": "advanced",
+      "tags": [
+        "遺伝",
+        "理由説明"
+      ]
+    },
+    {
+      "id": "sc025",
+      "stage_id": "sci_chem_01",
+      "type": "short_answer",
+      "prompt": "物質1cm3あたりの質量を何という？",
+      "answer": "密度",
+      "accepted_answers": [
+        "密度"
+      ],
+      "explanation": "密度=質量÷体積で求めます。",
+      "difficulty": "basic",
+      "tags": [
+        "密度",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc026",
+      "stage_id": "sci_chem_01",
+      "type": "short_answer",
+      "prompt": "質量27g、体積10cm3の物質の密度は何g/cm3？",
+      "answer": "2.7g/cm3",
+      "accepted_answers": [
+        "2.7",
+        "2.7g/cm3",
+        "2.7グラム毎立方センチメートル"
+      ],
+      "explanation": "27÷10=2.7です。単位も忘れないようにします。",
+      "difficulty": "standard",
+      "tags": [
+        "密度",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc027",
+      "stage_id": "sci_chem_01",
+      "type": "short_answer",
+      "prompt": "石灰水を白くにごらせる気体は？",
+      "answer": "二酸化炭素",
+      "accepted_answers": [
+        "二酸化炭素",
+        "CO2"
+      ],
+      "explanation": "二酸化炭素の検出に使う代表実験です。",
+      "difficulty": "basic",
+      "tags": [
+        "気体",
+        "実験"
+      ]
+    },
+    {
+      "id": "sc028",
+      "stage_id": "sci_chem_01",
+      "type": "short_answer",
+      "prompt": "火のついた線香を入れると激しく燃える気体は？",
+      "answer": "酸素",
+      "accepted_answers": [
+        "酸素",
+        "O2"
+      ],
+      "explanation": "酸素にはものを燃やすはたらきを助ける性質があります。",
+      "difficulty": "basic",
+      "tags": [
+        "気体",
+        "実験"
+      ]
+    },
+    {
+      "id": "sc029",
+      "stage_id": "sci_chem_01",
+      "type": "short_answer",
+      "prompt": "水素を試験管に集めて火を近づけると、どのような音を出して燃える？",
+      "answer": "ポンという音",
+      "accepted_answers": [
+        "ポン",
+        "ポンという音"
+      ],
+      "explanation": "水素の検出では小さな爆発音が確認されます。",
+      "difficulty": "basic",
+      "tags": [
+        "気体",
+        "実験"
+      ]
+    },
+    {
+      "id": "sc030",
+      "stage_id": "sci_chem_01",
+      "type": "short_answer",
+      "prompt": "アンモニアが水に非常によく溶けることを示す代表的な実験は？",
+      "answer": "噴水実験",
+      "accepted_answers": [
+        "噴水実験"
+      ],
+      "explanation": "アンモニアが水に溶けて内圧が下がり、水が吸い上げられます。",
+      "difficulty": "standard",
+      "tags": [
+        "気体",
+        "アンモニア"
+      ]
+    },
+    {
+      "id": "sc031",
+      "stage_id": "sci_chem_01",
+      "type": "short_answer",
+      "prompt": "100gの水に溶ける物質の最大量を表す値は？",
+      "answer": "溶解度",
+      "accepted_answers": [
+        "溶解度"
+      ],
+      "explanation": "温度によって変わることが多いです。",
+      "difficulty": "basic",
+      "tags": [
+        "水溶液",
+        "溶解度"
+      ]
+    },
+    {
+      "id": "sc032",
+      "stage_id": "sci_chem_01",
+      "type": "short_answer",
+      "prompt": "溶質がそれ以上溶けきれない水溶液を何という？",
+      "answer": "飽和水溶液",
+      "accepted_answers": [
+        "飽和水溶液"
+      ],
+      "explanation": "飽和水溶液を冷やすと結晶が出る場合があります。",
+      "difficulty": "basic",
+      "tags": [
+        "水溶液",
+        "溶解度"
+      ]
+    },
+    {
+      "id": "sc033",
+      "stage_id": "sci_chem_01",
+      "type": "short_answer",
+      "prompt": "固体を水に溶かし、温度差で結晶として取り出す方法は？",
+      "answer": "再結晶",
+      "accepted_answers": [
+        "再結晶"
+      ],
+      "explanation": "溶解度の温度による違いを利用します。",
+      "difficulty": "standard",
+      "tags": [
+        "水溶液",
+        "再結晶"
+      ]
+    },
+    {
+      "id": "sc034",
+      "stage_id": "sci_chem_01",
+      "type": "short_answer",
+      "prompt": "液体が気体になる状態変化を何という？",
+      "answer": "気化",
+      "accepted_answers": [
+        "気化"
+      ],
+      "explanation": "蒸発や沸騰は気化の例です。",
+      "difficulty": "basic",
+      "tags": [
+        "状態変化"
+      ]
+    },
+    {
+      "id": "sc035",
+      "stage_id": "sci_chem_01",
+      "type": "short_answer",
+      "prompt": "状態変化の前後で、物質の質量はどうなる？",
+      "answer": "変わらない",
+      "accepted_answers": [
+        "変わらない",
+        "一定"
+      ],
+      "explanation": "状態が変わっても粒子の数は変わらないためです。",
+      "difficulty": "standard",
+      "tags": [
+        "状態変化",
+        "質量保存"
+      ]
+    },
+    {
+      "id": "sc036",
+      "stage_id": "sci_chem_01",
+      "type": "short_answer",
+      "prompt": "ろ過でろ紙を通り抜ける液体を何という？",
+      "answer": "ろ液",
+      "accepted_answers": [
+        "ろ液"
+      ],
+      "explanation": "ろ紙に残る固体と、通り抜けたろ液を区別します。",
+      "difficulty": "basic",
+      "tags": [
+        "実験器具"
+      ]
+    },
+    {
+      "id": "sc037",
+      "stage_id": "sci_chem_02",
+      "type": "short_answer",
+      "prompt": "化学変化の前後で、物質全体の質量が変わらない法則は？",
+      "answer": "質量保存の法則",
+      "accepted_answers": [
+        "質量保存の法則"
+      ],
+      "explanation": "反応前後で原子の種類と数が変わらないためです。",
+      "difficulty": "basic",
+      "tags": [
+        "化学変化",
+        "質量保存"
+      ]
+    },
+    {
+      "id": "sc038",
+      "stage_id": "sci_chem_02",
+      "type": "short_answer",
+      "prompt": "銅を加熱すると黒色の何ができる？",
+      "answer": "酸化銅",
+      "accepted_answers": [
+        "酸化銅"
+      ],
+      "explanation": "銅が酸素と結びつく酸化です。",
+      "difficulty": "basic",
+      "tags": [
+        "酸化"
+      ]
+    },
+    {
+      "id": "sc039",
+      "stage_id": "sci_chem_02",
+      "type": "short_answer",
+      "prompt": "酸化銅から酸素を取り除いて銅に戻すような反応を何という？",
+      "answer": "還元",
+      "accepted_answers": [
+        "還元"
+      ],
+      "explanation": "酸素を失う変化を還元といいます。",
+      "difficulty": "basic",
+      "tags": [
+        "還元"
+      ]
+    },
+    {
+      "id": "sc040",
+      "stage_id": "sci_chem_02",
+      "type": "short_answer",
+      "prompt": "酸化銅と炭素を混ぜて加熱すると、炭素は何に変化する？",
+      "answer": "二酸化炭素",
+      "accepted_answers": [
+        "二酸化炭素",
+        "CO2"
+      ],
+      "explanation": "炭素が酸化銅から酸素を奪って二酸化炭素になります。",
+      "difficulty": "standard",
+      "tags": [
+        "還元",
+        "酸化"
+      ]
+    },
+    {
+      "id": "sc041",
+      "stage_id": "sci_chem_02",
+      "type": "short_answer",
+      "prompt": "鉄と硫黄を加熱してできる黒い物質は？",
+      "answer": "硫化鉄",
+      "accepted_answers": [
+        "硫化鉄"
+      ],
+      "explanation": "混合物ではなく、性質の異なる化合物ができます。",
+      "difficulty": "basic",
+      "tags": [
+        "化合"
+      ]
+    },
+    {
+      "id": "sc042",
+      "stage_id": "sci_chem_02",
+      "type": "short_answer",
+      "prompt": "水を電気分解したとき、陰極に発生する気体は？",
+      "answer": "水素",
+      "accepted_answers": [
+        "水素",
+        "H2"
+      ],
+      "explanation": "陰極に水素、陽極に酸素が体積比2:1で発生します。",
+      "difficulty": "standard",
+      "tags": [
+        "電気分解",
+        "気体"
+      ]
+    },
+    {
+      "id": "sc043",
+      "stage_id": "sci_chem_02",
+      "type": "short_answer",
+      "prompt": "水の電気分解で発生する水素と酸素の体積比は？",
+      "answer": "2:1",
+      "accepted_answers": [
+        "2:1",
+        "2対1"
+      ],
+      "explanation": "水素が酸素の2倍発生します。",
+      "difficulty": "standard",
+      "tags": [
+        "電気分解",
+        "比"
+      ]
+    },
+    {
+      "id": "sc044",
+      "stage_id": "sci_chem_02",
+      "type": "short_answer",
+      "prompt": "原子が電子を失ったり受け取ったりして電気を帯びた粒子は？",
+      "answer": "イオン",
+      "accepted_answers": [
+        "イオン"
+      ],
+      "explanation": "陽イオンと陰イオンがあります。",
+      "difficulty": "basic",
+      "tags": [
+        "イオン"
+      ]
+    },
+    {
+      "id": "sc045",
+      "stage_id": "sci_chem_02",
+      "type": "short_answer",
+      "prompt": "塩酸の水溶液に含まれる、酸性を示すもとになる陽イオンは？",
+      "answer": "水素イオン",
+      "accepted_answers": [
+        "水素イオン",
+        "H+"
+      ],
+      "explanation": "酸性の水溶液には水素イオンが含まれます。",
+      "difficulty": "standard",
+      "tags": [
+        "酸",
+        "イオン"
+      ]
+    },
+    {
+      "id": "sc046",
+      "stage_id": "sci_chem_02",
+      "type": "short_answer",
+      "prompt": "アルカリ性の水溶液に含まれる、アルカリ性を示すもとになる陰イオンは？",
+      "answer": "水酸化物イオン",
+      "accepted_answers": [
+        "水酸化物イオン",
+        "OH-"
+      ],
+      "explanation": "水酸化ナトリウム水溶液などに含まれます。",
+      "difficulty": "standard",
+      "tags": [
+        "アルカリ",
+        "イオン"
+      ]
+    },
+    {
+      "id": "sc047",
+      "stage_id": "sci_chem_02",
+      "type": "short_answer",
+      "prompt": "酸性とアルカリ性の水溶液を混ぜ、水と塩ができる反応は？",
+      "answer": "中和",
+      "accepted_answers": [
+        "中和"
+      ],
+      "explanation": "H+とOH-が結びついて水ができます。",
+      "difficulty": "basic",
+      "tags": [
+        "中和"
+      ]
+    },
+    {
+      "id": "sc048",
+      "stage_id": "sci_chem_02",
+      "type": "short_answer",
+      "prompt": "亜鉛板と銅板をうすい塩酸に入れた電池で、電子を出しやすい金属は？",
+      "answer": "亜鉛",
+      "accepted_answers": [
+        "亜鉛",
+        "Zn"
+      ],
+      "explanation": "亜鉛が溶けて電子を出し、電流が流れます。",
+      "difficulty": "advanced",
+      "tags": [
+        "電池",
+        "イオン"
+      ]
+    },
+    {
+      "id": "sc049",
+      "stage_id": "sci_phys_01",
+      "type": "short_answer",
+      "prompt": "光が鏡で反射するとき、入射角と反射角の関係は？",
+      "answer": "等しい",
+      "accepted_answers": [
+        "等しい",
+        "同じ"
+      ],
+      "explanation": "入射角=反射角です。",
+      "difficulty": "basic",
+      "tags": [
+        "光",
+        "反射"
+      ]
+    },
+    {
+      "id": "sc050",
+      "stage_id": "sci_phys_01",
+      "type": "short_answer",
+      "prompt": "光が空気から水へ進むとき、境界面で進む向きが変わる現象は？",
+      "answer": "屈折",
+      "accepted_answers": [
+        "屈折"
+      ],
+      "explanation": "光の速さが変わるため進む向きが変わります。",
+      "difficulty": "basic",
+      "tags": [
+        "光",
+        "屈折"
+      ]
+    },
+    {
+      "id": "sc051",
+      "stage_id": "sci_phys_01",
+      "type": "short_answer",
+      "prompt": "凸レンズで、平行な光が集まる点を何という？",
+      "answer": "焦点",
+      "accepted_answers": [
+        "焦点"
+      ],
+      "explanation": "レンズの中心から焦点までの距離が焦点距離です。",
+      "difficulty": "basic",
+      "tags": [
+        "光",
+        "レンズ"
+      ]
+    },
+    {
+      "id": "sc052",
+      "stage_id": "sci_phys_01",
+      "type": "short_answer",
+      "prompt": "凸レンズで物体を焦点距離の2倍より遠くに置くと、スクリーンにできる像は物体より大きい？小さい？",
+      "answer": "小さい",
+      "accepted_answers": [
+        "小さい"
+      ],
+      "explanation": "2倍より遠いと、倒立した小さい実像ができます。",
+      "difficulty": "advanced",
+      "tags": [
+        "光",
+        "レンズ",
+        "作図"
+      ]
+    },
+    {
+      "id": "sc053",
+      "stage_id": "sci_phys_01",
+      "type": "short_answer",
+      "prompt": "音の高さは、音源の振動数が多いほどどうなる？",
+      "answer": "高くなる",
+      "accepted_answers": [
+        "高くなる",
+        "高い"
+      ],
+      "explanation": "振動数が多いほど高い音になります。",
+      "difficulty": "basic",
+      "tags": [
+        "音"
+      ]
+    },
+    {
+      "id": "sc054",
+      "stage_id": "sci_phys_01",
+      "type": "short_answer",
+      "prompt": "音の大きさは、振幅が大きいほどどうなる？",
+      "answer": "大きくなる",
+      "accepted_answers": [
+        "大きくなる",
+        "大きい"
+      ],
+      "explanation": "振幅が大きいほど大きな音になります。",
+      "difficulty": "basic",
+      "tags": [
+        "音"
+      ]
+    },
+    {
+      "id": "sc055",
+      "stage_id": "sci_phys_01",
+      "type": "short_answer",
+      "prompt": "ばねののびは、加えた力の大きさに比例する。この法則は？",
+      "answer": "フックの法則",
+      "accepted_answers": [
+        "フックの法則"
+      ],
+      "explanation": "力とのびが比例することを利用して力を測れます。",
+      "difficulty": "standard",
+      "tags": [
+        "力",
+        "比例"
+      ]
+    },
+    {
+      "id": "sc056",
+      "stage_id": "sci_phys_01",
+      "type": "short_answer",
+      "prompt": "質量200gの物体にはたらく重力は約何N？",
+      "answer": "2N",
+      "accepted_answers": [
+        "2N",
+        "2",
+        "2ニュートン"
+      ],
+      "explanation": "100gにはたらく重力を約1Nとして、200gは約2Nです。",
+      "difficulty": "standard",
+      "tags": [
+        "力",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc057",
+      "stage_id": "sci_phys_01",
+      "type": "short_answer",
+      "prompt": "水中の物体にはたらく、上向きの力は？",
+      "answer": "浮力",
+      "accepted_answers": [
+        "浮力"
+      ],
+      "explanation": "水圧の差によって上向きの力がはたらきます。",
+      "difficulty": "basic",
+      "tags": [
+        "力",
+        "浮力"
+      ]
+    },
+    {
+      "id": "sc058",
+      "stage_id": "sci_phys_01",
+      "type": "short_answer",
+      "prompt": "圧力を求める式は？",
+      "answer": "力÷面積",
+      "accepted_answers": [
+        "力÷面積",
+        "力/面積"
+      ],
+      "explanation": "同じ力でも面積が小さいほど圧力は大きくなります。",
+      "difficulty": "standard",
+      "tags": [
+        "圧力",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc059",
+      "stage_id": "sci_phys_01",
+      "type": "short_answer",
+      "prompt": "台車が一定の速さで進むとき、移動距離と時間の関係は？",
+      "answer": "比例する",
+      "accepted_answers": [
+        "比例する",
+        "比例"
+      ],
+      "explanation": "速さが一定なら、時間が2倍になると距離も2倍になります。",
+      "difficulty": "standard",
+      "tags": [
+        "運動",
+        "グラフ"
+      ]
+    },
+    {
+      "id": "sc060",
+      "stage_id": "sci_phys_01",
+      "type": "short_answer",
+      "prompt": "斜面を下る台車の速さは、時間がたつほど一般にどうなる？",
+      "answer": "大きくなる",
+      "accepted_answers": [
+        "大きくなる",
+        "速くなる"
+      ],
+      "explanation": "斜面方向に力がはたらき続けるため速さが増します。",
+      "difficulty": "standard",
+      "tags": [
+        "運動",
+        "グラフ"
+      ]
+    },
+    {
+      "id": "sc061",
+      "stage_id": "sci_phys_02",
+      "type": "short_answer",
+      "prompt": "電流の単位は？",
+      "answer": "アンペア",
+      "accepted_answers": [
+        "アンペア",
+        "A"
+      ],
+      "explanation": "電流はAで表します。",
+      "difficulty": "basic",
+      "tags": [
+        "電流"
+      ]
+    },
+    {
+      "id": "sc062",
+      "stage_id": "sci_phys_02",
+      "type": "short_answer",
+      "prompt": "電圧の単位は？",
+      "answer": "ボルト",
+      "accepted_answers": [
+        "ボルト",
+        "V"
+      ],
+      "explanation": "電圧はVで表します。",
+      "difficulty": "basic",
+      "tags": [
+        "電流"
+      ]
+    },
+    {
+      "id": "sc063",
+      "stage_id": "sci_phys_02",
+      "type": "short_answer",
+      "prompt": "抵抗の単位は？",
+      "answer": "オーム",
+      "accepted_answers": [
+        "オーム",
+        "Ω"
+      ],
+      "explanation": "抵抗はΩで表します。",
+      "difficulty": "basic",
+      "tags": [
+        "電流"
+      ]
+    },
+    {
+      "id": "sc064",
+      "stage_id": "sci_phys_02",
+      "type": "short_answer",
+      "prompt": "電圧6V、電流0.3Aの抵抗は何Ω？",
+      "answer": "20Ω",
+      "accepted_answers": [
+        "20Ω",
+        "20",
+        "20オーム"
+      ],
+      "explanation": "抵抗=電圧÷電流=6÷0.3=20Ωです。",
+      "difficulty": "standard",
+      "tags": [
+        "オームの法則",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc065",
+      "stage_id": "sci_phys_02",
+      "type": "short_answer",
+      "prompt": "電力を求める式は？",
+      "answer": "電圧×電流",
+      "accepted_answers": [
+        "電圧×電流",
+        "電圧*電流"
+      ],
+      "explanation": "単位はワットWです。",
+      "difficulty": "standard",
+      "tags": [
+        "電力",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc066",
+      "stage_id": "sci_phys_02",
+      "type": "short_answer",
+      "prompt": "100Vで2A流れる電気器具の電力は何W？",
+      "answer": "200W",
+      "accepted_answers": [
+        "200W",
+        "200",
+        "200ワット"
+      ],
+      "explanation": "100×2=200Wです。",
+      "difficulty": "standard",
+      "tags": [
+        "電力",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc067",
+      "stage_id": "sci_phys_02",
+      "type": "short_answer",
+      "prompt": "直列回路で、各抵抗を流れる電流の大きさはどうなる？",
+      "answer": "同じ",
+      "accepted_answers": [
+        "同じ",
+        "等しい"
+      ],
+      "explanation": "直列回路では電流は枝分かれしないため同じです。",
+      "difficulty": "standard",
+      "tags": [
+        "回路"
+      ]
+    },
+    {
+      "id": "sc068",
+      "stage_id": "sci_phys_02",
+      "type": "short_answer",
+      "prompt": "並列回路で、各枝にかかる電圧の大きさはどうなる？",
+      "answer": "同じ",
+      "accepted_answers": [
+        "同じ",
+        "等しい"
+      ],
+      "explanation": "並列回路では各枝に同じ電圧がかかります。",
+      "difficulty": "standard",
+      "tags": [
+        "回路"
+      ]
+    },
+    {
+      "id": "sc069",
+      "stage_id": "sci_phys_02",
+      "type": "short_answer",
+      "prompt": "仕事を求める式は？",
+      "answer": "力×距離",
+      "accepted_answers": [
+        "力×距離",
+        "力*距離"
+      ],
+      "explanation": "力の向きに動いた距離をかけます。単位はJです。",
+      "difficulty": "standard",
+      "tags": [
+        "仕事",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc070",
+      "stage_id": "sci_phys_02",
+      "type": "short_answer",
+      "prompt": "5Nの力で物体を2m動かしたときの仕事は何J？",
+      "answer": "10J",
+      "accepted_answers": [
+        "10J",
+        "10",
+        "10ジュール"
+      ],
+      "explanation": "5×2=10Jです。",
+      "difficulty": "standard",
+      "tags": [
+        "仕事",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc071",
+      "stage_id": "sci_phys_02",
+      "type": "short_answer",
+      "prompt": "一定時間あたりの仕事の大きさを表す量は？",
+      "answer": "仕事率",
+      "accepted_answers": [
+        "仕事率"
+      ],
+      "explanation": "仕事率=仕事÷時間で、単位はWです。",
+      "difficulty": "advanced",
+      "tags": [
+        "仕事率",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc072",
+      "stage_id": "sci_phys_02",
+      "type": "short_answer",
+      "prompt": "滑車や斜面を使っても、摩擦を無視すると仕事の大きさが変わらないことを何という？",
+      "answer": "仕事の原理",
+      "accepted_answers": [
+        "仕事の原理"
+      ],
+      "explanation": "力は小さくできても、その分距離が長くなります。",
+      "difficulty": "advanced",
+      "tags": [
+        "仕事",
+        "理由説明"
+      ]
+    },
+    {
+      "id": "sc073",
+      "stage_id": "sci_earth_01",
+      "type": "short_answer",
+      "prompt": "火山灰などが固まってできた、粒の細かい火山岩は？",
+      "answer": "凝灰岩",
+      "accepted_answers": [
+        "凝灰岩"
+      ],
+      "explanation": "火山灰が堆積して固まった岩石です。",
+      "difficulty": "standard",
+      "tags": [
+        "岩石"
+      ]
+    },
+    {
+      "id": "sc074",
+      "stage_id": "sci_earth_01",
+      "type": "short_answer",
+      "prompt": "マグマが地下深くでゆっくり冷えてできる岩石は？",
+      "answer": "深成岩",
+      "accepted_answers": [
+        "深成岩"
+      ],
+      "explanation": "大きな結晶ができやすく、等粒状組織になります。",
+      "difficulty": "basic",
+      "tags": [
+        "火成岩"
+      ]
+    },
+    {
+      "id": "sc075",
+      "stage_id": "sci_earth_01",
+      "type": "short_answer",
+      "prompt": "マグマが地表付近で急に冷えてできる岩石は？",
+      "answer": "火山岩",
+      "accepted_answers": [
+        "火山岩"
+      ],
+      "explanation": "斑状組織になりやすいです。",
+      "difficulty": "basic",
+      "tags": [
+        "火成岩"
+      ]
+    },
+    {
+      "id": "sc076",
+      "stage_id": "sci_earth_01",
+      "type": "short_answer",
+      "prompt": "地層の上下を判断するとき、粒の大きいれき・砂・泥はふつうどの順に堆積する？",
+      "answer": "れき、砂、泥",
+      "accepted_answers": [
+        "れき、砂、泥",
+        "れき砂泥"
+      ],
+      "explanation": "流れが弱くなるにつれて粒の小さいものが堆積します。",
+      "difficulty": "advanced",
+      "tags": [
+        "地層",
+        "粒"
+      ]
+    },
+    {
+      "id": "sc077",
+      "stage_id": "sci_earth_01",
+      "type": "short_answer",
+      "prompt": "地層ができた年代を知る手がかりになる化石を何という？",
+      "answer": "示準化石",
+      "accepted_answers": [
+        "示準化石"
+      ],
+      "explanation": "広い範囲に短い期間だけ生息した生物の化石が適します。",
+      "difficulty": "basic",
+      "tags": [
+        "化石"
+      ]
+    },
+    {
+      "id": "sc078",
+      "stage_id": "sci_earth_01",
+      "type": "short_answer",
+      "prompt": "地層ができた当時の環境を知る手がかりになる化石を何という？",
+      "answer": "示相化石",
+      "accepted_answers": [
+        "示相化石"
+      ],
+      "explanation": "サンゴなら暖かく浅い海など、環境を示します。",
+      "difficulty": "standard",
+      "tags": [
+        "化石"
+      ]
+    },
+    {
+      "id": "sc079",
+      "stage_id": "sci_earth_01",
+      "type": "short_answer",
+      "prompt": "地震で最初に到着する、速い波は？",
+      "answer": "P波",
+      "accepted_answers": [
+        "P波",
+        "ピー波"
+      ],
+      "explanation": "P波のあとにS波が到着します。",
+      "difficulty": "basic",
+      "tags": [
+        "地震"
+      ]
+    },
+    {
+      "id": "sc080",
+      "stage_id": "sci_earth_01",
+      "type": "short_answer",
+      "prompt": "P波到着からS波到着までの時間を何という？",
+      "answer": "初期微動継続時間",
+      "accepted_answers": [
+        "初期微動継続時間"
+      ],
+      "explanation": "震源から遠いほど長くなります。",
+      "difficulty": "standard",
+      "tags": [
+        "地震",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc081",
+      "stage_id": "sci_earth_01",
+      "type": "short_answer",
+      "prompt": "初期微動継続時間が震源からの距離に比例する理由は？",
+      "answer": "P波とS波の速さの差が一定だから",
+      "accepted_answers": [
+        "P波とS波の速さの差が一定だから",
+        "P波とS波の速さが一定だから"
+      ],
+      "explanation": "距離が遠いほど2つの波の到着時刻の差が大きくなります。",
+      "difficulty": "advanced",
+      "tags": [
+        "地震",
+        "理由説明"
+      ]
+    },
+    {
+      "id": "sc082",
+      "stage_id": "sci_earth_01",
+      "type": "short_answer",
+      "prompt": "海洋プレートが大陸プレートの下に沈み込む境界付近で多い災害は？",
+      "answer": "地震や火山活動",
+      "accepted_answers": [
+        "地震や火山活動",
+        "地震",
+        "火山活動"
+      ],
+      "explanation": "日本付近ではプレートの沈み込みが地震や火山活動に関係します。",
+      "difficulty": "standard",
+      "tags": [
+        "プレート"
+      ]
+    },
+    {
+      "id": "sc083",
+      "stage_id": "sci_earth_01",
+      "type": "short_answer",
+      "prompt": "過去の地震・火山活動などで、地層がずれてできたものは？",
+      "answer": "断層",
+      "accepted_answers": [
+        "断層"
+      ],
+      "explanation": "地層のずれから地殻変動を読み取れます。",
+      "difficulty": "basic",
+      "tags": [
+        "地層",
+        "断層"
+      ]
+    },
+    {
+      "id": "sc084",
+      "stage_id": "sci_earth_01",
+      "type": "short_answer",
+      "prompt": "地震の規模そのものを表す値は？",
+      "answer": "マグニチュード",
+      "accepted_answers": [
+        "マグニチュード"
+      ],
+      "explanation": "震度は各地点での揺れの大きさです。",
+      "difficulty": "basic",
+      "tags": [
+        "地震"
+      ]
+    },
+    {
+      "id": "sc085",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "空気1m3中に含むことができる水蒸気の最大量は？",
+      "answer": "飽和水蒸気量",
+      "accepted_answers": [
+        "飽和水蒸気量"
+      ],
+      "explanation": "気温が高いほど大きくなります。",
+      "difficulty": "basic",
+      "tags": [
+        "湿度"
+      ]
+    },
+    {
+      "id": "sc086",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "湿度を求める式は？",
+      "answer": "実際の水蒸気量÷飽和水蒸気量×100",
+      "accepted_answers": [
+        "実際の水蒸気量÷飽和水蒸気量×100",
+        "水蒸気量÷飽和水蒸気量×100"
+      ],
+      "explanation": "百分率で表します。",
+      "difficulty": "standard",
+      "tags": [
+        "湿度",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc087",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "空気を冷やしたとき、水蒸気が水滴に変わり始める温度は？",
+      "answer": "露点",
+      "accepted_answers": [
+        "露点"
+      ],
+      "explanation": "露点に達すると凝結が始まります。",
+      "difficulty": "standard",
+      "tags": [
+        "湿度"
+      ]
+    },
+    {
+      "id": "sc088",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "寒冷前線が通過すると、気温は一般にどうなる？",
+      "answer": "下がる",
+      "accepted_answers": [
+        "下がる",
+        "低くなる"
+      ],
+      "explanation": "寒気が暖気を押し上げるため、通過後は気温が下がりやすいです。",
+      "difficulty": "basic",
+      "tags": [
+        "前線"
+      ]
+    },
+    {
+      "id": "sc089",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "寒冷前線付近で発達しやすい雲は？",
+      "answer": "積乱雲",
+      "accepted_answers": [
+        "積乱雲"
+      ],
+      "explanation": "急に暖気を押し上げるため、強い雨を降らせる雲ができます。",
+      "difficulty": "standard",
+      "tags": [
+        "前線",
+        "雲"
+      ]
+    },
+    {
+      "id": "sc090",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "温暖前線付近で広がりやすい雲は？",
+      "answer": "乱層雲",
+      "accepted_answers": [
+        "乱層雲"
+      ],
+      "explanation": "暖気が寒気の上をゆるやかに上がり、広い範囲で雨が続きます。",
+      "difficulty": "standard",
+      "tags": [
+        "前線",
+        "雲"
+      ]
+    },
+    {
+      "id": "sc091",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "日本付近で夏に発達しやすい、暖かく湿った気団は？",
+      "answer": "小笠原気団",
+      "accepted_answers": [
+        "小笠原気団"
+      ],
+      "explanation": "夏の太平洋高気圧と関係します。",
+      "difficulty": "standard",
+      "tags": [
+        "気団"
+      ]
+    },
+    {
+      "id": "sc092",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "太陽が1日に東から西へ動いて見えるのは、地球の何による？",
+      "answer": "自転",
+      "accepted_answers": [
+        "自転"
+      ],
+      "explanation": "地球が西から東へ自転しているため、太陽は東から西へ動いて見えます。",
+      "difficulty": "basic",
+      "tags": [
+        "天体",
+        "自転"
+      ]
+    },
+    {
+      "id": "sc093",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "季節によって見える星座が変わるのは、地球の何による？",
+      "answer": "公転",
+      "accepted_answers": [
+        "公転"
+      ],
+      "explanation": "地球が太陽のまわりを公転するため、夜に見える方向が変わります。",
+      "difficulty": "basic",
+      "tags": [
+        "天体",
+        "公転"
+      ]
+    },
+    {
+      "id": "sc094",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "月が満月に見えるのは、月が地球から見て太陽とどのような位置にあるとき？",
+      "answer": "太陽と反対側",
+      "accepted_answers": [
+        "太陽と反対側",
+        "太陽の反対側"
+      ],
+      "explanation": "地球をはさんで太陽と反対側に月があると、照らされた面が正面に見えます。",
+      "difficulty": "advanced",
+      "tags": [
+        "月",
+        "天体"
+      ]
+    },
+    {
+      "id": "sc095",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "金星が真夜中に見えない理由は？",
+      "answer": "地球より内側を公転して太陽から大きく離れて見えないため",
+      "accepted_answers": [
+        "地球より内側を公転しているため",
+        "太陽から大きく離れて見えないため"
+      ],
+      "explanation": "金星は内惑星なので、明け方か夕方に見えます。",
+      "difficulty": "advanced",
+      "tags": [
+        "金星",
+        "理由説明"
+      ]
+    },
+    {
+      "id": "sc096",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "北半球で太陽の南中高度が最も高くなるころは？",
+      "answer": "夏至",
+      "accepted_answers": [
+        "夏至"
+      ],
+      "explanation": "夏至のころ昼が長く、南中高度が高くなります。",
+      "difficulty": "standard",
+      "tags": [
+        "天体",
+        "季節"
+      ]
+    },
+    {
+      "id": "sc097",
+      "stage_id": "sci_bio_01",
+      "type": "short_answer",
+      "prompt": "顕微鏡で観察するとき、最初に低倍率で観察する理由は？",
+      "answer": "視野が広く観察物を見つけやすいから",
+      "accepted_answers": [
+        "視野が広く見つけやすいから",
+        "観察物を見つけやすいから"
+      ],
+      "explanation": "低倍率ほど見える範囲が広く、ピントも合わせやすいです。",
+      "difficulty": "standard",
+      "tags": [
+        "顕微鏡",
+        "実験理由"
+      ]
+    },
+    {
+      "id": "sc098",
+      "stage_id": "sci_bio_01",
+      "type": "short_answer",
+      "prompt": "顕微鏡で倍率を上げると、視野の明るさと見える範囲はどうなる？",
+      "answer": "暗くなり、狭くなる",
+      "accepted_answers": [
+        "暗くなり狭くなる",
+        "暗くなる、狭くなる"
+      ],
+      "explanation": "高倍率では視野が狭くなり、入る光の量も少なくなります。",
+      "difficulty": "advanced",
+      "tags": [
+        "顕微鏡",
+        "観察"
+      ]
+    },
+    {
+      "id": "sc099",
+      "stage_id": "sci_bio_01",
+      "type": "short_answer",
+      "prompt": "オオカナダモの葉を観察すると、葉緑体が動いて見えることがある。この動きは何？",
+      "answer": "原形質流動",
+      "accepted_answers": [
+        "原形質流動"
+      ],
+      "explanation": "細胞内の物質が流れるように動く現象です。",
+      "difficulty": "standard",
+      "tags": [
+        "細胞",
+        "観察"
+      ]
+    },
+    {
+      "id": "sc100",
+      "stage_id": "sci_bio_01",
+      "type": "short_answer",
+      "prompt": "光合成の実験で葉をエタノールにつけて温める目的は？",
+      "answer": "葉の緑色を抜くため",
+      "accepted_answers": [
+        "葉の緑色を抜くため",
+        "脱色するため"
+      ],
+      "explanation": "葉緑素を抜くと、ヨウ素液の色の変化が見やすくなります。",
+      "difficulty": "advanced",
+      "tags": [
+        "光合成",
+        "実験理由"
+      ]
+    },
+    {
+      "id": "sc101",
+      "stage_id": "sci_bio_01",
+      "type": "short_answer",
+      "prompt": "光合成で発生した酸素を調べるため、集めた気体に入れるものは？",
+      "answer": "火のついた線香",
+      "accepted_answers": [
+        "火のついた線香",
+        "線香"
+      ],
+      "explanation": "酸素が多いと線香が激しく燃えます。",
+      "difficulty": "standard",
+      "tags": [
+        "光合成",
+        "気体",
+        "実験"
+      ]
+    },
+    {
+      "id": "sc102",
+      "stage_id": "sci_bio_01",
+      "type": "short_answer",
+      "prompt": "葉の表側より裏側に気孔が多い植物が多い理由は？",
+      "answer": "水分の失われすぎを防ぐため",
+      "accepted_answers": [
+        "水分の失われすぎを防ぐため",
+        "蒸散を抑えるため"
+      ],
+      "explanation": "日光が直接当たりにくい裏側に多いと、過度な蒸散を防ぎやすいです。",
+      "difficulty": "advanced",
+      "tags": [
+        "蒸散",
+        "理由説明"
+      ]
+    },
+    {
+      "id": "sc103",
+      "stage_id": "sci_bio_01",
+      "type": "short_answer",
+      "prompt": "植物の呼吸は、光が当たっている昼にも行われる？",
+      "answer": "行われる",
+      "accepted_answers": [
+        "行われる",
+        "する"
+      ],
+      "explanation": "植物も生きるために一日中呼吸をしています。",
+      "difficulty": "standard",
+      "tags": [
+        "呼吸",
+        "植物"
+      ]
+    },
+    {
+      "id": "sc104",
+      "stage_id": "sci_bio_01",
+      "type": "short_answer",
+      "prompt": "BTB溶液を入れた水に息を吹き込むと黄色になる理由は？",
+      "answer": "二酸化炭素が溶けて酸性になるから",
+      "accepted_answers": [
+        "二酸化炭素が溶けて酸性になるから",
+        "CO2で酸性になるから"
+      ],
+      "explanation": "二酸化炭素が水に溶けると酸性を示します。",
+      "difficulty": "advanced",
+      "tags": [
+        "気体",
+        "BTB",
+        "理由説明"
+      ]
+    },
+    {
+      "id": "sc105",
+      "stage_id": "sci_bio_02",
+      "type": "short_answer",
+      "prompt": "ヒトの血液で、酸素を運ぶ赤い成分は？",
+      "answer": "赤血球",
+      "accepted_answers": [
+        "赤血球"
+      ],
+      "explanation": "赤血球にはヘモグロビンが含まれ、酸素を運びます。",
+      "difficulty": "standard",
+      "tags": [
+        "血液",
+        "人体"
+      ]
+    },
+    {
+      "id": "sc106",
+      "stage_id": "sci_bio_02",
+      "type": "short_answer",
+      "prompt": "ヒトの血液で、病原体から体を守るはたらきをする成分は？",
+      "answer": "白血球",
+      "accepted_answers": [
+        "白血球"
+      ],
+      "explanation": "白血球は体内に入った細菌などを処理します。",
+      "difficulty": "standard",
+      "tags": [
+        "血液",
+        "免疫"
+      ]
+    },
+    {
+      "id": "sc107",
+      "stage_id": "sci_bio_02",
+      "type": "short_answer",
+      "prompt": "血液の液体成分で、養分や不要物を運ぶものは？",
+      "answer": "血しょう",
+      "accepted_answers": [
+        "血しょう",
+        "血漿"
+      ],
+      "explanation": "血しょうは水分を多く含み、物質を運びます。",
+      "difficulty": "standard",
+      "tags": [
+        "血液"
+      ]
+    },
+    {
+      "id": "sc108",
+      "stage_id": "sci_bio_02",
+      "type": "short_answer",
+      "prompt": "肺動脈には動脈血と静脈血のどちらが流れる？",
+      "answer": "静脈血",
+      "accepted_answers": [
+        "静脈血"
+      ],
+      "explanation": "名前は動脈ですが、肺へ向かう血管なので二酸化炭素の多い静脈血が流れます。",
+      "difficulty": "advanced",
+      "tags": [
+        "血液循環",
+        "ひっかけ"
+      ]
+    },
+    {
+      "id": "sc109",
+      "stage_id": "sci_bio_02",
+      "type": "short_answer",
+      "prompt": "心臓の左心室の壁が右心室より厚い理由は？",
+      "answer": "全身へ強い力で血液を送り出すため",
+      "accepted_answers": [
+        "全身へ血液を送り出すため",
+        "強い力が必要だから"
+      ],
+      "explanation": "左心室は大動脈を通して全身へ血液を送ります。",
+      "difficulty": "advanced",
+      "tags": [
+        "血液循環",
+        "理由説明"
+      ]
+    },
+    {
+      "id": "sc110",
+      "stage_id": "sci_bio_02",
+      "type": "short_answer",
+      "prompt": "腎臓で血液中の不要物をこし取り、尿をつくるはたらきは？",
+      "answer": "排出",
+      "accepted_answers": [
+        "排出",
+        "排せつ"
+      ],
+      "explanation": "腎臓は尿素などの不要物を血液から取り除きます。",
+      "difficulty": "standard",
+      "tags": [
+        "腎臓",
+        "排出"
+      ]
+    },
+    {
+      "id": "sc111",
+      "stage_id": "sci_bio_02",
+      "type": "short_answer",
+      "prompt": "だ液のはたらきを調べる実験で、40℃前後の湯につける理由は？",
+      "answer": "消化酵素がよくはたらく温度に近いから",
+      "accepted_answers": [
+        "消化酵素がよくはたらく温度だから",
+        "体温に近いから"
+      ],
+      "explanation": "アミラーゼなどの酵素は体温に近い温度でよくはたらきます。",
+      "difficulty": "advanced",
+      "tags": [
+        "消化",
+        "実験理由"
+      ]
+    },
+    {
+      "id": "sc112",
+      "stage_id": "sci_bio_02",
+      "type": "short_answer",
+      "prompt": "ベネジクト液を加えて加熱すると赤褐色になるのは、何があるとき？",
+      "answer": "糖",
+      "accepted_answers": [
+        "糖",
+        "ブドウ糖",
+        "麦芽糖"
+      ],
+      "explanation": "ベネジクト液は糖の検出に使います。",
+      "difficulty": "advanced",
+      "tags": [
+        "消化",
+        "実験"
+      ]
+    },
+    {
+      "id": "sc113",
+      "stage_id": "sci_bio_02",
+      "type": "short_answer",
+      "prompt": "感覚器官から脳やせきずいへ信号を伝える神経は？",
+      "answer": "感覚神経",
+      "accepted_answers": [
+        "感覚神経"
+      ],
+      "explanation": "刺激の情報を中枢へ伝えます。",
+      "difficulty": "standard",
+      "tags": [
+        "神経"
+      ]
+    },
+    {
+      "id": "sc114",
+      "stage_id": "sci_bio_02",
+      "type": "short_answer",
+      "prompt": "脳やせきずいから筋肉へ信号を伝える神経は？",
+      "answer": "運動神経",
+      "accepted_answers": [
+        "運動神経"
+      ],
+      "explanation": "命令を筋肉などへ伝えます。",
+      "difficulty": "standard",
+      "tags": [
+        "神経"
+      ]
+    },
+    {
+      "id": "sc115",
+      "stage_id": "sci_bio_02",
+      "type": "short_answer",
+      "prompt": "Aaどうしを交配したとき、子の遺伝子AA:Aa:aaの比は？",
+      "answer": "1:2:1",
+      "accepted_answers": [
+        "1:2:1",
+        "1対2対1"
+      ],
+      "explanation": "Aとaの生殖細胞がそれぞれできるため、組み合わせは1:2:1です。",
+      "difficulty": "advanced",
+      "tags": [
+        "遺伝",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc116",
+      "stage_id": "sci_bio_02",
+      "type": "short_answer",
+      "prompt": "優性形質A、劣性形質aでAaどうしを交配したとき、表れる形質の比は？",
+      "answer": "優性:劣性=3:1",
+      "accepted_answers": [
+        "3:1",
+        "3対1",
+        "優性:劣性=3:1"
+      ],
+      "explanation": "AAとAaが優性形質、aaが劣性形質になります。",
+      "difficulty": "advanced",
+      "tags": [
+        "遺伝",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc117",
+      "stage_id": "sci_chem_01",
+      "type": "short_answer",
+      "prompt": "メスシリンダーで液体の体積を読むとき、目線はどこに合わせる？",
+      "answer": "液面の最も低いところ",
+      "accepted_answers": [
+        "液面の最も低いところ",
+        "メニスカスの下"
+      ],
+      "explanation": "水などは液面が曲がるため、最も低い位置を真横から読みます。",
+      "difficulty": "standard",
+      "tags": [
+        "実験器具",
+        "測定"
+      ]
+    },
+    {
+      "id": "sc118",
+      "stage_id": "sci_chem_01",
+      "type": "short_answer",
+      "prompt": "上皿てんびんで薬品を直接皿にのせてはいけない理由は？",
+      "answer": "皿を汚したり薬品が変質したりするから",
+      "accepted_answers": [
+        "皿を汚すから",
+        "薬品が変質するから"
+      ],
+      "explanation": "薬包紙や容器を使って測定します。",
+      "difficulty": "advanced",
+      "tags": [
+        "実験器具",
+        "実験理由"
+      ]
+    },
+    {
+      "id": "sc119",
+      "stage_id": "sci_chem_01",
+      "type": "short_answer",
+      "prompt": "密度0.8g/cm3の物質は水に浮く？沈む？",
+      "answer": "浮く",
+      "accepted_answers": [
+        "浮く"
+      ],
+      "explanation": "水の密度は約1.0g/cm3なので、それより小さい物質は浮きます。",
+      "difficulty": "standard",
+      "tags": [
+        "密度",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc120",
+      "stage_id": "sci_chem_01",
+      "type": "short_answer",
+      "prompt": "質量54g、密度2.7g/cm3の物質の体積は何cm3？",
+      "answer": "20cm3",
+      "accepted_answers": [
+        "20",
+        "20cm3"
+      ],
+      "explanation": "体積=質量÷密度=54÷2.7=20cm3です。",
+      "difficulty": "advanced",
+      "tags": [
+        "密度",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc121",
+      "stage_id": "sci_chem_01",
+      "type": "short_answer",
+      "prompt": "酸素を発生させるとき、二酸化マンガンに加える代表的な液体は？",
+      "answer": "過酸化水素水",
+      "accepted_answers": [
+        "過酸化水素水",
+        "オキシドール"
+      ],
+      "explanation": "二酸化マンガンは反応を助ける触媒です。",
+      "difficulty": "standard",
+      "tags": [
+        "気体",
+        "酸素",
+        "実験"
+      ]
+    },
+    {
+      "id": "sc122",
+      "stage_id": "sci_chem_01",
+      "type": "short_answer",
+      "prompt": "二酸化マンガンは酸素発生実験後、質量や性質がほぼ変わらない。このような物質を何という？",
+      "answer": "触媒",
+      "accepted_answers": [
+        "触媒"
+      ],
+      "explanation": "触媒は反応を速めても、それ自体は反応の前後でほぼ変化しません。",
+      "difficulty": "advanced",
+      "tags": [
+        "気体",
+        "触媒"
+      ]
+    },
+    {
+      "id": "sc123",
+      "stage_id": "sci_chem_01",
+      "type": "short_answer",
+      "prompt": "二酸化炭素は空気より重い？軽い？",
+      "answer": "重い",
+      "accepted_answers": [
+        "重い"
+      ],
+      "explanation": "二酸化炭素は下方置換で集めることがあります。",
+      "difficulty": "standard",
+      "tags": [
+        "気体",
+        "性質"
+      ]
+    },
+    {
+      "id": "sc124",
+      "stage_id": "sci_chem_01",
+      "type": "short_answer",
+      "prompt": "アンモニアの集め方として適切なのは上方置換・下方置換・水上置換のどれ？",
+      "answer": "上方置換",
+      "accepted_answers": [
+        "上方置換"
+      ],
+      "explanation": "アンモニアは空気より軽く、水に非常によく溶けるため上方置換で集めます。",
+      "difficulty": "standard",
+      "tags": [
+        "気体",
+        "アンモニア"
+      ]
+    },
+    {
+      "id": "sc125",
+      "stage_id": "sci_chem_01",
+      "type": "short_answer",
+      "prompt": "硝酸カリウムの溶解度は温度が上がると大きく増える。この性質を使った分離法は？",
+      "answer": "再結晶",
+      "accepted_answers": [
+        "再結晶"
+      ],
+      "explanation": "温度による溶解度の差が大きい物質は再結晶で取り出しやすいです。",
+      "difficulty": "advanced",
+      "tags": [
+        "溶解度",
+        "再結晶"
+      ]
+    },
+    {
+      "id": "sc126",
+      "stage_id": "sci_chem_01",
+      "type": "short_answer",
+      "prompt": "60℃で100gの水に80g溶け、20℃で30g溶ける物質がある。60℃の飽和水溶液を20℃に冷やすと何g結晶が出る？",
+      "answer": "50g",
+      "accepted_answers": [
+        "50g",
+        "50"
+      ],
+      "explanation": "80g溶けていたうち20℃で溶けるのは30gなので、80-30=50g出ます。",
+      "difficulty": "advanced",
+      "tags": [
+        "溶解度",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc127",
+      "stage_id": "sci_chem_01",
+      "type": "short_answer",
+      "prompt": "液体を沸騰させて出る気体を冷やし、再び液体として集める方法は？",
+      "answer": "蒸留",
+      "accepted_answers": [
+        "蒸留"
+      ],
+      "explanation": "沸点の違いを利用して液体を分離します。",
+      "difficulty": "standard",
+      "tags": [
+        "状態変化",
+        "分離"
+      ]
+    },
+    {
+      "id": "sc128",
+      "stage_id": "sci_chem_01",
+      "type": "short_answer",
+      "prompt": "エタノール水溶液を加熱して最初に多く出てくる気体は水蒸気とエタノールのどちら？",
+      "answer": "エタノール",
+      "accepted_answers": [
+        "エタノール"
+      ],
+      "explanation": "エタノールは水より沸点が低いため先に気体になりやすいです。",
+      "difficulty": "advanced",
+      "tags": [
+        "蒸留",
+        "沸点"
+      ]
+    },
+    {
+      "id": "sc129",
+      "stage_id": "sci_chem_02",
+      "type": "short_answer",
+      "prompt": "化学反応式で、反応前後の原子の種類と数を等しくすることを何という？",
+      "answer": "係数を合わせる",
+      "accepted_answers": [
+        "係数を合わせる",
+        "係数をそろえる"
+      ],
+      "explanation": "質量保存の法則に合うように係数を調整します。",
+      "difficulty": "standard",
+      "tags": [
+        "化学反応式"
+      ]
+    },
+    {
+      "id": "sc130",
+      "stage_id": "sci_chem_02",
+      "type": "short_answer",
+      "prompt": "水素と酸素から水ができる反応式は？",
+      "answer": "2H2+O2→2H2O",
+      "accepted_answers": [
+        "2H2+O2→2H2O",
+        "2H2 + O2 → 2H2O"
+      ],
+      "explanation": "水素分子2個と酸素分子1個から水分子2個ができます。",
+      "difficulty": "advanced",
+      "tags": [
+        "化学反応式",
+        "水"
+      ]
+    },
+    {
+      "id": "sc131",
+      "stage_id": "sci_chem_02",
+      "type": "short_answer",
+      "prompt": "炭酸水素ナトリウムを加熱するとできる固体は？",
+      "answer": "炭酸ナトリウム",
+      "accepted_answers": [
+        "炭酸ナトリウム"
+      ],
+      "explanation": "炭酸水素ナトリウムは加熱で炭酸ナトリウム、水、二酸化炭素に分解します。",
+      "difficulty": "advanced",
+      "tags": [
+        "分解",
+        "化学変化"
+      ]
+    },
+    {
+      "id": "sc132",
+      "stage_id": "sci_chem_02",
+      "type": "short_answer",
+      "prompt": "炭酸水素ナトリウムを加熱したときに発生し、石灰水を白くにごらせる気体は？",
+      "answer": "二酸化炭素",
+      "accepted_answers": [
+        "二酸化炭素",
+        "CO2"
+      ],
+      "explanation": "炭酸水素ナトリウムの分解で二酸化炭素が発生します。",
+      "difficulty": "standard",
+      "tags": [
+        "分解",
+        "気体"
+      ]
+    },
+    {
+      "id": "sc133",
+      "stage_id": "sci_chem_02",
+      "type": "short_answer",
+      "prompt": "加熱した試験管の口を少し下げる理由は？",
+      "answer": "発生した水が加熱部に流れて試験管が割れるのを防ぐため",
+      "accepted_answers": [
+        "水が加熱部に流れて割れるのを防ぐため",
+        "試験管が割れるのを防ぐため"
+      ],
+      "explanation": "水滴が熱い部分に触れると急に冷えて割れることがあります。",
+      "difficulty": "advanced",
+      "tags": [
+        "実験理由",
+        "分解"
+      ]
+    },
+    {
+      "id": "sc134",
+      "stage_id": "sci_chem_02",
+      "type": "short_answer",
+      "prompt": "銅2.4gを完全に酸化すると酸化銅3.0gになった。結びついた酸素は何g？",
+      "answer": "0.6g",
+      "accepted_answers": [
+        "0.6g",
+        "0.6"
+      ],
+      "explanation": "酸化銅の質量から銅の質量を引きます。3.0-2.4=0.6gです。",
+      "difficulty": "standard",
+      "tags": [
+        "酸化",
+        "質量計算"
+      ]
+    },
+    {
+      "id": "sc135",
+      "stage_id": "sci_chem_02",
+      "type": "short_answer",
+      "prompt": "銅と酸素が質量比4:1で結びつく。銅8.0gが完全に酸化すると酸素は何g必要？",
+      "answer": "2.0g",
+      "accepted_answers": [
+        "2.0g",
+        "2g",
+        "2"
+      ],
+      "explanation": "4:1なので銅8.0gに対して酸素は2.0gです。",
+      "difficulty": "advanced",
+      "tags": [
+        "酸化",
+        "比",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc136",
+      "stage_id": "sci_chem_02",
+      "type": "short_answer",
+      "prompt": "マグネシウムと酸素が質量比3:2で結びつく。マグネシウム6gが完全に酸化すると酸化マグネシウムは何g？",
+      "answer": "10g",
+      "accepted_answers": [
+        "10g",
+        "10"
+      ],
+      "explanation": "酸素は4g必要なので、全体は6+4=10gです。",
+      "difficulty": "advanced",
+      "tags": [
+        "酸化",
+        "比",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc137",
+      "stage_id": "sci_chem_02",
+      "type": "short_answer",
+      "prompt": "塩化銅水溶液を電気分解すると、陰極に付着する赤色の物質は？",
+      "answer": "銅",
+      "accepted_answers": [
+        "銅",
+        "Cu"
+      ],
+      "explanation": "銅イオンが電子を受け取って銅になります。",
+      "difficulty": "standard",
+      "tags": [
+        "電気分解",
+        "イオン"
+      ]
+    },
+    {
+      "id": "sc138",
+      "stage_id": "sci_chem_02",
+      "type": "short_answer",
+      "prompt": "塩化銅水溶液の電気分解で陽極に発生する気体は？",
+      "answer": "塩素",
+      "accepted_answers": [
+        "塩素"
+      ],
+      "explanation": "塩化物イオンが電子を失い、塩素が発生します。",
+      "difficulty": "standard",
+      "tags": [
+        "電気分解",
+        "イオン"
+      ]
+    },
+    {
+      "id": "sc139",
+      "stage_id": "sci_chem_02",
+      "type": "short_answer",
+      "prompt": "水溶液に電流が流れるのは、何が移動するため？",
+      "answer": "イオン",
+      "accepted_answers": [
+        "イオン"
+      ],
+      "explanation": "水溶液中で陽イオンと陰イオンが移動して電流が流れます。",
+      "difficulty": "advanced",
+      "tags": [
+        "イオン",
+        "電流"
+      ]
+    },
+    {
+      "id": "sc140",
+      "stage_id": "sci_chem_02",
+      "type": "short_answer",
+      "prompt": "うすい塩酸にマグネシウムを入れると発生する気体は？",
+      "answer": "水素",
+      "accepted_answers": [
+        "水素",
+        "H2"
+      ],
+      "explanation": "金属が酸に溶けると水素が発生することがあります。",
+      "difficulty": "advanced",
+      "tags": [
+        "酸",
+        "金属",
+        "気体"
+      ]
+    },
+    {
+      "id": "sc141",
+      "stage_id": "sci_chem_02",
+      "type": "short_answer",
+      "prompt": "中和でできる塩化ナトリウムは、塩酸の何イオンと水酸化ナトリウムの何イオンからできる？",
+      "answer": "塩化物イオンとナトリウムイオン",
+      "accepted_answers": [
+        "塩化物イオンとナトリウムイオン",
+        "Cl-とNa+"
+      ],
+      "explanation": "水素イオンと水酸化物イオンは水になり、残ったイオンが塩になります。",
+      "difficulty": "advanced",
+      "tags": [
+        "中和",
+        "イオン"
+      ]
+    },
+    {
+      "id": "sc142",
+      "stage_id": "sci_chem_02",
+      "type": "short_answer",
+      "prompt": "BTB溶液が緑色を示すのは、酸性・中性・アルカリ性のどれ？",
+      "answer": "中性",
+      "accepted_answers": [
+        "中性"
+      ],
+      "explanation": "BTB溶液は酸性で黄色、中性で緑色、アルカリ性で青色です。",
+      "difficulty": "advanced",
+      "tags": [
+        "BTB",
+        "中和"
+      ]
+    },
+    {
+      "id": "sc143",
+      "stage_id": "sci_phys_01",
+      "type": "short_answer",
+      "prompt": "凸レンズで物体を焦点の内側に置くと、できる像は実像・虚像のどちら？",
+      "answer": "虚像",
+      "accepted_answers": [
+        "虚像"
+      ],
+      "explanation": "スクリーンには映らず、レンズ越しに大きく正立して見えます。",
+      "difficulty": "advanced",
+      "tags": [
+        "光",
+        "レンズ"
+      ]
+    },
+    {
+      "id": "sc144",
+      "stage_id": "sci_phys_01",
+      "type": "short_answer",
+      "prompt": "凸レンズでスクリーンに映る像は、上下左右がどうなる？",
+      "answer": "上下左右が逆になる",
+      "accepted_answers": [
+        "上下左右が逆",
+        "上下左右が逆になる"
+      ],
+      "explanation": "スクリーンにできる実像は倒立像です。",
+      "difficulty": "standard",
+      "tags": [
+        "光",
+        "レンズ"
+      ]
+    },
+    {
+      "id": "sc145",
+      "stage_id": "sci_phys_01",
+      "type": "short_answer",
+      "prompt": "光がガラスから空気へ進むとき、入射角が大きすぎるとすべて反射する現象は？",
+      "answer": "全反射",
+      "accepted_answers": [
+        "全反射"
+      ],
+      "explanation": "境界面で屈折せず、すべて反射します。",
+      "difficulty": "advanced",
+      "tags": [
+        "光",
+        "屈折"
+      ]
+    },
+    {
+      "id": "sc146",
+      "stage_id": "sci_phys_01",
+      "type": "short_answer",
+      "prompt": "音は空気中を1秒間におよそ何m進む？",
+      "answer": "約340m",
+      "accepted_answers": [
+        "340m",
+        "約340m",
+        "340m/s"
+      ],
+      "explanation": "中学理科では空気中の音速を約340m/sとして計算します。",
+      "difficulty": "standard",
+      "tags": [
+        "音",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc147",
+      "stage_id": "sci_phys_01",
+      "type": "short_answer",
+      "prompt": "花火が光ってから3秒後に音が聞こえた。花火までの距離は約何m？",
+      "answer": "約1020m",
+      "accepted_answers": [
+        "1020m",
+        "約1020m"
+      ],
+      "explanation": "音速を約340m/sとして、340×3=1020mです。",
+      "difficulty": "advanced",
+      "tags": [
+        "音",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc148",
+      "stage_id": "sci_phys_01",
+      "type": "short_answer",
+      "prompt": "ばねに2Nの力を加えると4cmのびる。このばねに5N加えると何cmのびる？",
+      "answer": "10cm",
+      "accepted_answers": [
+        "10cm",
+        "10"
+      ],
+      "explanation": "のびは力に比例します。4cm×(5÷2)=10cmです。",
+      "difficulty": "standard",
+      "tags": [
+        "力",
+        "比例",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc149",
+      "stage_id": "sci_phys_01",
+      "type": "short_answer",
+      "prompt": "質量500gの物体にはたらく重力は約何N？",
+      "answer": "5N",
+      "accepted_answers": [
+        "5N",
+        "5"
+      ],
+      "explanation": "100gを約1Nとすると、500gは約5Nです。",
+      "difficulty": "advanced",
+      "tags": [
+        "力",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc150",
+      "stage_id": "sci_phys_01",
+      "type": "short_answer",
+      "prompt": "面積0.02m2の面に10Nの力が垂直にはたらくとき、圧力は何Pa？",
+      "answer": "500Pa",
+      "accepted_answers": [
+        "500Pa",
+        "500"
+      ],
+      "explanation": "圧力=力÷面積=10÷0.02=500Paです。",
+      "difficulty": "advanced",
+      "tags": [
+        "圧力",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc151",
+      "stage_id": "sci_phys_01",
+      "type": "short_answer",
+      "prompt": "力を矢印で表すとき、矢印の長さは何を表す？",
+      "answer": "力の大きさ",
+      "accepted_answers": [
+        "力の大きさ",
+        "大きさ"
+      ],
+      "explanation": "矢印の向きは力の向き、始点は作用点を表します。",
+      "difficulty": "standard",
+      "tags": [
+        "力",
+        "作図"
+      ]
+    },
+    {
+      "id": "sc152",
+      "stage_id": "sci_phys_01",
+      "type": "short_answer",
+      "prompt": "2力がつり合う条件を1つ答えよ。",
+      "answer": "同一直線上で向きが反対、大きさが等しい",
+      "accepted_answers": [
+        "向きが反対で大きさが等しい",
+        "同一直線上で反対向きで同じ大きさ"
+      ],
+      "explanation": "2力のつり合いでは、同一直線上・反対向き・同じ大きさが条件です。",
+      "difficulty": "advanced",
+      "tags": [
+        "力",
+        "つり合い"
+      ]
+    },
+    {
+      "id": "sc153",
+      "stage_id": "sci_phys_01",
+      "type": "short_answer",
+      "prompt": "慣性とは何か。",
+      "answer": "物体が運動の状態を保とうとする性質",
+      "accepted_answers": [
+        "運動の状態を保とうとする性質",
+        "止まり続けたり動き続けたりしようとする性質"
+      ],
+      "explanation": "外から力がはたらかない限り、物体は運動の状態を保ちます。",
+      "difficulty": "advanced",
+      "tags": [
+        "運動",
+        "慣性"
+      ]
+    },
+    {
+      "id": "sc154",
+      "stage_id": "sci_phys_01",
+      "type": "short_answer",
+      "prompt": "等速直線運動の速さのグラフは、時間に対してどのような形になる？",
+      "answer": "水平な直線",
+      "accepted_answers": [
+        "水平な直線",
+        "横一直線"
+      ],
+      "explanation": "速さが一定なので、時間がたっても値が変わりません。",
+      "difficulty": "advanced",
+      "tags": [
+        "運動",
+        "グラフ"
+      ]
+    },
+    {
+      "id": "sc155",
+      "stage_id": "sci_phys_02",
+      "type": "short_answer",
+      "prompt": "電流計は回路に直列・並列のどちらにつなぐ？",
+      "answer": "直列",
+      "accepted_answers": [
+        "直列"
+      ],
+      "explanation": "測りたい電流がそのまま流れるように直列につなぎます。",
+      "difficulty": "standard",
+      "tags": [
+        "回路",
+        "実験器具"
+      ]
+    },
+    {
+      "id": "sc156",
+      "stage_id": "sci_phys_02",
+      "type": "short_answer",
+      "prompt": "電圧計は測りたい部分に直列・並列のどちらにつなぐ？",
+      "answer": "並列",
+      "accepted_answers": [
+        "並列"
+      ],
+      "explanation": "測りたい部分の両端につなぎます。",
+      "difficulty": "standard",
+      "tags": [
+        "回路",
+        "実験器具"
+      ]
+    },
+    {
+      "id": "sc157",
+      "stage_id": "sci_phys_02",
+      "type": "short_answer",
+      "prompt": "電流計で最初に大きい端子から使う理由は？",
+      "answer": "針が振り切れるのを防ぐため",
+      "accepted_answers": [
+        "針が振り切れるのを防ぐため",
+        "壊れるのを防ぐため"
+      ],
+      "explanation": "電流の大きさが分からないときは大きな範囲から測ります。",
+      "difficulty": "advanced",
+      "tags": [
+        "回路",
+        "実験理由"
+      ]
+    },
+    {
+      "id": "sc158",
+      "stage_id": "sci_phys_02",
+      "type": "short_answer",
+      "prompt": "抵抗10Ωと20Ωを直列につないだ合成抵抗は何Ω？",
+      "answer": "30Ω",
+      "accepted_answers": [
+        "30Ω",
+        "30"
+      ],
+      "explanation": "直列では抵抗を足します。10+20=30Ωです。",
+      "difficulty": "advanced",
+      "tags": [
+        "回路",
+        "抵抗",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc159",
+      "stage_id": "sci_phys_02",
+      "type": "short_answer",
+      "prompt": "抵抗10Ωと20Ωを並列につなぐと、合成抵抗は10Ωより大きい？小さい？",
+      "answer": "小さい",
+      "accepted_answers": [
+        "小さい"
+      ],
+      "explanation": "並列では電流の通り道が増えるため、合成抵抗は最も小さい抵抗より小さくなります。",
+      "difficulty": "advanced",
+      "tags": [
+        "回路",
+        "抵抗"
+      ]
+    },
+    {
+      "id": "sc160",
+      "stage_id": "sci_phys_02",
+      "type": "short_answer",
+      "prompt": "3Vの電圧で0.2A流れる抵抗に、6Vをかけると電流は何A？",
+      "answer": "0.4A",
+      "accepted_answers": [
+        "0.4A",
+        "0.4"
+      ],
+      "explanation": "抵抗が一定なら電流は電圧に比例します。",
+      "difficulty": "advanced",
+      "tags": [
+        "オームの法則",
+        "比例",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc161",
+      "stage_id": "sci_phys_02",
+      "type": "short_answer",
+      "prompt": "電熱線で水を温める実験で、電力が大きいほど水温上昇はどうなる？",
+      "answer": "大きくなる",
+      "accepted_answers": [
+        "大きくなる",
+        "高くなる"
+      ],
+      "explanation": "同じ時間なら、電力が大きいほど発生する熱量が大きくなります。",
+      "difficulty": "advanced",
+      "tags": [
+        "電力",
+        "熱量"
+      ]
+    },
+    {
+      "id": "sc162",
+      "stage_id": "sci_phys_02",
+      "type": "short_answer",
+      "prompt": "200Wの器具を60秒使ったときの電力量は何J？",
+      "answer": "12000J",
+      "accepted_answers": [
+        "12000J",
+        "12000"
+      ],
+      "explanation": "電力量=電力×時間=200×60=12000Jです。",
+      "difficulty": "advanced",
+      "tags": [
+        "電力",
+        "電力量",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc163",
+      "stage_id": "sci_phys_02",
+      "type": "short_answer",
+      "prompt": "位置エネルギーは、高さが高いほどどうなる？",
+      "answer": "大きくなる",
+      "accepted_answers": [
+        "大きくなる"
+      ],
+      "explanation": "同じ物体なら、高い位置にあるほど位置エネルギーは大きくなります。",
+      "difficulty": "standard",
+      "tags": [
+        "エネルギー"
+      ]
+    },
+    {
+      "id": "sc164",
+      "stage_id": "sci_phys_02",
+      "type": "short_answer",
+      "prompt": "運動エネルギーは、速さが大きいほどどうなる？",
+      "answer": "大きくなる",
+      "accepted_answers": [
+        "大きくなる"
+      ],
+      "explanation": "速く動く物体ほど運動エネルギーが大きいです。",
+      "difficulty": "standard",
+      "tags": [
+        "エネルギー"
+      ]
+    },
+    {
+      "id": "sc165",
+      "stage_id": "sci_phys_02",
+      "type": "short_answer",
+      "prompt": "力10Nで物体を3m持ち上げる仕事は何J？",
+      "answer": "30J",
+      "accepted_answers": [
+        "30J",
+        "30"
+      ],
+      "explanation": "仕事=力×距離=10×3=30Jです。",
+      "difficulty": "advanced",
+      "tags": [
+        "仕事",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc166",
+      "stage_id": "sci_phys_02",
+      "type": "short_answer",
+      "prompt": "30Jの仕事を5秒で行ったときの仕事率は何W？",
+      "answer": "6W",
+      "accepted_answers": [
+        "6W",
+        "6"
+      ],
+      "explanation": "仕事率=仕事÷時間=30÷5=6Wです。",
+      "difficulty": "advanced",
+      "tags": [
+        "仕事率",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc167",
+      "stage_id": "sci_phys_02",
+      "type": "short_answer",
+      "prompt": "斜面を使うと小さい力で持ち上げられるが、仕事の大きさが変わらない理由は？",
+      "answer": "動かす距離が長くなるから",
+      "accepted_answers": [
+        "距離が長くなるから",
+        "力が小さい分距離が長いから"
+      ],
+      "explanation": "摩擦を無視すると、力は小さくなっても移動距離が長くなります。",
+      "difficulty": "advanced",
+      "tags": [
+        "仕事",
+        "理由説明"
+      ]
+    },
+    {
+      "id": "sc168",
+      "stage_id": "sci_phys_02",
+      "type": "short_answer",
+      "prompt": "発電機は、主に何エネルギーを電気エネルギーに変える装置？",
+      "answer": "運動エネルギー",
+      "accepted_answers": [
+        "運動エネルギー",
+        "力学的エネルギー"
+      ],
+      "explanation": "コイルや磁石を動かして電流を発生させます。",
+      "difficulty": "standard",
+      "tags": [
+        "エネルギー",
+        "発電"
+      ]
+    },
+    {
+      "id": "sc169",
+      "stage_id": "sci_earth_01",
+      "type": "short_answer",
+      "prompt": "マグマのねばりけが強い火山では、噴火は激しい？おだやか？",
+      "answer": "激しい",
+      "accepted_answers": [
+        "激しい"
+      ],
+      "explanation": "ガスが抜けにくいため爆発的になりやすいです。",
+      "difficulty": "standard",
+      "tags": [
+        "火山",
+        "理由説明"
+      ]
+    },
+    {
+      "id": "sc170",
+      "stage_id": "sci_earth_01",
+      "type": "short_answer",
+      "prompt": "マグマのねばりけが弱い火山は、どのような形になりやすい？",
+      "answer": "傾斜がゆるやかな形",
+      "accepted_answers": [
+        "傾斜がゆるやか",
+        "なだらかな形"
+      ],
+      "explanation": "溶岩が流れやすく、広く広がります。",
+      "difficulty": "standard",
+      "tags": [
+        "火山",
+        "地形"
+      ]
+    },
+    {
+      "id": "sc171",
+      "stage_id": "sci_earth_01",
+      "type": "short_answer",
+      "prompt": "深成岩の組織を何という？",
+      "answer": "等粒状組織",
+      "accepted_answers": [
+        "等粒状組織"
+      ],
+      "explanation": "地下深くでゆっくり冷え、同じくらいの大きさの結晶ができます。",
+      "difficulty": "advanced",
+      "tags": [
+        "岩石",
+        "深成岩"
+      ]
+    },
+    {
+      "id": "sc172",
+      "stage_id": "sci_earth_01",
+      "type": "short_answer",
+      "prompt": "火山岩の組織を何という？",
+      "answer": "斑状組織",
+      "accepted_answers": [
+        "斑状組織"
+      ],
+      "explanation": "大きな斑晶と細かい石基からなります。",
+      "difficulty": "advanced",
+      "tags": [
+        "岩石",
+        "火山岩"
+      ]
+    },
+    {
+      "id": "sc173",
+      "stage_id": "sci_earth_01",
+      "type": "short_answer",
+      "prompt": "地層の広がりを調べるとき、火山灰の層が手がかりになりやすい理由は？",
+      "answer": "広い範囲に同時に堆積しやすいから",
+      "accepted_answers": [
+        "広い範囲に同時に堆積するから",
+        "同時期の目印になるから"
+      ],
+      "explanation": "火山灰層は離れた場所の地層を比べる鍵層になります。",
+      "difficulty": "standard",
+      "tags": [
+        "地層",
+        "理由説明"
+      ]
+    },
+    {
+      "id": "sc174",
+      "stage_id": "sci_earth_01",
+      "type": "short_answer",
+      "prompt": "サンゴの化石から分かる当時の環境は？",
+      "answer": "暖かく浅い海",
+      "accepted_answers": [
+        "暖かく浅い海",
+        "あたたかく浅い海"
+      ],
+      "explanation": "サンゴは暖かく浅い海にすみます。",
+      "difficulty": "standard",
+      "tags": [
+        "化石",
+        "示相化石"
+      ]
+    },
+    {
+      "id": "sc175",
+      "stage_id": "sci_earth_01",
+      "type": "short_answer",
+      "prompt": "アンモナイトは示準化石・示相化石のどちらとして使われやすい？",
+      "answer": "示準化石",
+      "accepted_answers": [
+        "示準化石"
+      ],
+      "explanation": "限られた時代に広い範囲で栄えたためです。",
+      "difficulty": "standard",
+      "tags": [
+        "化石",
+        "示準化石"
+      ]
+    },
+    {
+      "id": "sc176",
+      "stage_id": "sci_earth_01",
+      "type": "short_answer",
+      "prompt": "震源からの距離が80kmで初期微動継続時間が10秒なら、距離160kmでは何秒？",
+      "answer": "20秒",
+      "accepted_answers": [
+        "20秒",
+        "20"
+      ],
+      "explanation": "初期微動継続時間は震源からの距離に比例します。",
+      "difficulty": "advanced",
+      "tags": [
+        "地震",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc177",
+      "stage_id": "sci_earth_01",
+      "type": "short_answer",
+      "prompt": "ある地点での地震の揺れの大きさを表す値は？",
+      "answer": "震度",
+      "accepted_answers": [
+        "震度"
+      ],
+      "explanation": "マグニチュードは地震そのものの規模です。",
+      "difficulty": "standard",
+      "tags": [
+        "地震"
+      ]
+    },
+    {
+      "id": "sc178",
+      "stage_id": "sci_earth_01",
+      "type": "short_answer",
+      "prompt": "同じ地震でも震源に近い地点ほど震度は一般にどうなる？",
+      "answer": "大きくなる",
+      "accepted_answers": [
+        "大きくなる"
+      ],
+      "explanation": "震源に近いほど揺れが強くなりやすいです。",
+      "difficulty": "advanced",
+      "tags": [
+        "地震"
+      ]
+    },
+    {
+      "id": "sc179",
+      "stage_id": "sci_earth_01",
+      "type": "short_answer",
+      "prompt": "海溝付近で発生しやすい大地震は、何プレートの沈み込みと関係する？",
+      "answer": "海洋プレート",
+      "accepted_answers": [
+        "海洋プレート"
+      ],
+      "explanation": "海洋プレートが沈み込む境界でひずみがたまります。",
+      "difficulty": "standard",
+      "tags": [
+        "プレート",
+        "地震"
+      ]
+    },
+    {
+      "id": "sc180",
+      "stage_id": "sci_earth_01",
+      "type": "short_answer",
+      "prompt": "柱状図で同じ火山灰層を結ぶとき、その層は地層の何として使える？",
+      "answer": "鍵層",
+      "accepted_answers": [
+        "鍵層"
+      ],
+      "explanation": "離れた地点の地層を対応させる目印になります。",
+      "difficulty": "advanced",
+      "tags": [
+        "地層",
+        "柱状図"
+      ]
+    },
+    {
+      "id": "sc181",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "気温20℃で飽和水蒸気量が17.3g/m3、実際の水蒸気量が8.65g/m3の湿度は？",
+      "answer": "50%",
+      "accepted_answers": [
+        "50%",
+        "50"
+      ],
+      "explanation": "8.65÷17.3×100=50%です。",
+      "difficulty": "advanced",
+      "tags": [
+        "湿度",
+        "計算"
+      ]
+    },
+    {
+      "id": "sc182",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "空気を冷やすと湿度が上がる理由は？",
+      "answer": "飽和水蒸気量が小さくなるから",
+      "accepted_answers": [
+        "飽和水蒸気量が小さくなるから"
+      ],
+      "explanation": "実際の水蒸気量が同じでも、最大量が小さくなるため割合が上がります。",
+      "difficulty": "advanced",
+      "tags": [
+        "湿度",
+        "理由説明"
+      ]
+    },
+    {
+      "id": "sc183",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "雲は、空気中の水蒸気が何になって浮かんだもの？",
+      "answer": "小さな水滴や氷の粒",
+      "accepted_answers": [
+        "小さな水滴や氷の粒",
+        "水滴や氷の粒"
+      ],
+      "explanation": "水蒸気そのものは目に見えません。",
+      "difficulty": "standard",
+      "tags": [
+        "雲",
+        "天気"
+      ]
+    },
+    {
+      "id": "sc184",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "空気が上昇すると雲ができやすい理由は？",
+      "answer": "気温が下がり水蒸気が凝結するから",
+      "accepted_answers": [
+        "気温が下がり凝結するから",
+        "水蒸気が凝結するから"
+      ],
+      "explanation": "上空では気圧が低く、空気が膨張して温度が下がります。",
+      "difficulty": "advanced",
+      "tags": [
+        "雲",
+        "理由説明"
+      ]
+    },
+    {
+      "id": "sc185",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "日本付近の低気圧や高気圧は、偏西風の影響でおもにどちらへ動く？",
+      "answer": "東",
+      "accepted_answers": [
+        "東",
+        "東へ"
+      ],
+      "explanation": "日本付近では天気が西から東へ変わりやすいです。",
+      "difficulty": "standard",
+      "tags": [
+        "天気",
+        "偏西風"
+      ]
+    },
+    {
+      "id": "sc186",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "寒冷前線通過時に短時間の強い雨が降りやすい理由は？",
+      "answer": "暖気が急に押し上げられ積乱雲ができるから",
+      "accepted_answers": [
+        "暖気が急に押し上げられるから",
+        "積乱雲ができるから"
+      ],
+      "explanation": "寒気が暖気の下にもぐりこみ、暖気を急に上昇させます。",
+      "difficulty": "advanced",
+      "tags": [
+        "前線",
+        "理由説明"
+      ]
+    },
+    {
+      "id": "sc187",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "温暖前線通過後、気温は一般にどうなる？",
+      "answer": "上がる",
+      "accepted_answers": [
+        "上がる",
+        "高くなる"
+      ],
+      "explanation": "暖気におおわれるため、通過後は気温が上がりやすいです。",
+      "difficulty": "standard",
+      "tags": [
+        "前線"
+      ]
+    },
+    {
+      "id": "sc188",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "低気圧の中心付近では、空気は上昇・下降のどちらをしやすい？",
+      "answer": "上昇",
+      "accepted_answers": [
+        "上昇"
+      ],
+      "explanation": "空気が集まって上昇し、雲ができやすくなります。",
+      "difficulty": "advanced",
+      "tags": [
+        "気圧",
+        "天気"
+      ]
+    },
+    {
+      "id": "sc189",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "北半球で太陽が南中する方角は？",
+      "answer": "南",
+      "accepted_answers": [
+        "南"
+      ],
+      "explanation": "日本では太陽は南の空を通って見えます。",
+      "difficulty": "standard",
+      "tags": [
+        "天体",
+        "太陽"
+      ]
+    },
+    {
+      "id": "sc190",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "北半球で冬至の日、太陽の南中高度は高い・低いのどちら？",
+      "answer": "低い",
+      "accepted_answers": [
+        "低い"
+      ],
+      "explanation": "冬至は昼が短く、太陽の通り道が低くなります。",
+      "difficulty": "advanced",
+      "tags": [
+        "天体",
+        "季節"
+      ]
+    },
+    {
+      "id": "sc191",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "月が新月に見えるのは、月が地球から見て太陽とどのような位置にあるとき？",
+      "answer": "太陽と同じ方向",
+      "accepted_answers": [
+        "太陽と同じ方向",
+        "太陽の方向"
+      ],
+      "explanation": "照らされた面が地球から見えにくいため新月になります。",
+      "difficulty": "advanced",
+      "tags": [
+        "月",
+        "天体"
+      ]
+    },
+    {
+      "id": "sc192",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "上弦の月が南中するのは、朝・夕方・真夜中のどれに近い？",
+      "answer": "夕方",
+      "accepted_answers": [
+        "夕方"
+      ],
+      "explanation": "上弦の月は夕方ごろ南中し、夜半ごろ沈みます。",
+      "difficulty": "advanced",
+      "tags": [
+        "月",
+        "天体"
+      ]
+    },
+    {
+      "id": "sc193",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "金星が夕方の西の空に見えるとき、金星を何という？",
+      "answer": "宵の明星",
+      "accepted_answers": [
+        "宵の明星"
+      ],
+      "explanation": "夕方に見える金星を宵の明星、明け方に見える金星を明けの明星といいます。",
+      "difficulty": "advanced",
+      "tags": [
+        "金星",
+        "天体"
+      ]
+    },
+    {
+      "id": "sc194",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "金星の見かけの大きさが変わる理由は？",
+      "answer": "地球との距離が変わるから",
+      "accepted_answers": [
+        "地球との距離が変わるから",
+        "距離が変わるから"
+      ],
+      "explanation": "金星は地球より内側を公転するため、地球との距離が大きく変わります。",
+      "difficulty": "advanced",
+      "tags": [
+        "金星",
+        "理由説明"
+      ]
+    },
+    {
+      "id": "sc195",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "太陽の表面に見える黒い部分を何という？",
+      "answer": "黒点",
+      "accepted_answers": [
+        "黒点"
+      ],
+      "explanation": "周囲より温度が低いため黒く見えます。",
+      "difficulty": "standard",
+      "tags": [
+        "太陽",
+        "天体"
+      ]
+    },
+    {
+      "id": "sc196",
+      "stage_id": "sci_earth_02",
+      "type": "short_answer",
+      "prompt": "黒点の動きから分かる太陽の運動は？",
+      "answer": "自転",
+      "accepted_answers": [
+        "自転"
+      ],
+      "explanation": "黒点の位置が日ごとに変わることから、太陽が自転していると分かります。",
+      "difficulty": "advanced",
+      "tags": [
+        "太陽",
+        "天体"
+      ]
+    }
+  ]
+}

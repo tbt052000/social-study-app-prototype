@@ -4,11 +4,11 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#f6f3ee" />
-    <title>社会10問</title>
+    <title>受験10問トレーナー</title>
     <link rel="manifest" href="./manifest.json" />
     <link rel="icon" href="./icons/icon-192.png" />
     <link rel="apple-touch-icon" href="./icons/icon-192.png" />
-    <link rel="stylesheet" href="./styles.css?v=4" />
+    <link rel="stylesheet" href="./styles.css?v=6" />
   </head>
   <body>
     <main class="app-shell">
@@ -46,6 +46,10 @@
         <div class="metric">
           <span id="stageNumber">1</span>
           <small>Stage</small>
+        </div>
+        <div class="metric">
+          <span id="gradeName">G1</span>
+          <small>Grade</small>
         </div>
       </section>
 
@@ -86,6 +90,28 @@
         <p class="mini-note" id="algorithmNote">間違い・自信なし・復習期限・未出題を優先します。</p>
       </section>
 
+      <section class="loop-panel" aria-label="学習ループ">
+        <div class="section-title">
+          <h2>合格ループ</h2>
+          <span id="monthlyStatus">月例テスト未実施</span>
+        </div>
+        <div class="loop-grid">
+          <div>
+            <strong id="gradeDetail">基礎固め</strong>
+            <span id="gradeRule">月例80%以上で昇級、60%未満で降級</span>
+          </div>
+          <div>
+            <strong id="spiralStatus">7日前の類題</strong>
+            <span>忘れる前提で、同じタグの問題を混ぜます</span>
+          </div>
+          <div>
+            <strong id="alertStatus">アラート待機</strong>
+            <span>通知許可中は24時間未学習で端末に通知</span>
+          </div>
+        </div>
+        <button class="primary-button" id="buildMonthlyButton" type="button">月例テスト20問を作る</button>
+      </section>
+
       <section class="study-panel" aria-label="問題">
         <div class="question-head">
           <span id="questionMode">今日の問題</span>
@@ -104,11 +130,16 @@
           <p class="answer-label">正解</p>
           <p class="answer-text" id="correctAnswer"></p>
           <p class="explanation" id="explanation"></p>
+          <div class="solution-box hidden" id="solutionBox">
+            <p class="answer-label">解き方</p>
+            <ol id="solutionSteps"></ol>
+          </div>
           <div class="grade-row">
             <button class="grade-button is-good" data-grade="correct" type="button">正解</button>
             <button class="grade-button is-unsure" data-grade="unsure" type="button">自信なし</button>
             <button class="grade-button is-bad" data-grade="wrong" type="button">不正解</button>
           </div>
+          <button class="ghost-button hidden" id="retryVariantButton" type="button">聞き方を変えた類題を解く</button>
         </div>
       </section>
 
@@ -124,6 +155,6 @@
       </section>
     </main>
 
-    <script src="./app-v2.js?v=3" type="module"></script>
+    <script src="./app-v2.js?v=5" type="module"></script>
   </body>
 </html>
